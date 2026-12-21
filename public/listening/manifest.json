@@ -1,0 +1,5752 @@
+{
+  "ocean:P1-001": {
+    "src": "/listening/p1-001.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.697,
+        "text": "A woman is writing on a whiteboard.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.297,
+        "end": 6.876,
+        "text": "Several people are gathered around a conference table.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.476,
+        "end": 10.127,
+        "text": "Some office chairs are being stacked.",
+        "speaker": "C"
+      },
+      {
+        "start": 10.727,
+        "end": 13.493,
+        "text": "A man is repairing a computer.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-002": {
+    "src": "/listening/p1-002.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.709,
+        "text": "Workers are standing between shelves of boxes.",
+        "speaker": "A"
+      },
+      {
+        "start": 4.309,
+        "end": 8.142,
+        "text": "Boxes are being loaded onto a delivery truck.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.742,
+        "end": 12.025,
+        "text": "The warehouse shelves are completely empty.",
+        "speaker": "C"
+      },
+      {
+        "start": 12.625,
+        "end": 15.376,
+        "text": "A worker is climbing a ladder.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-003": {
+    "src": "/listening/p1-003.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.081,
+        "text": "Passengers are boarding a bus outdoors.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.681,
+        "end": 6.562,
+        "text": "The terminal seats have all been removed.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.162,
+        "end": 10.935,
+        "text": "Travelers are waiting in an airport terminal with luggage.",
+        "speaker": "C"
+      },
+      {
+        "start": 11.535,
+        "end": 14.701,
+        "text": "A pilot is checking an aircraft engine.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-004": {
+    "src": "/listening/p1-004.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.13,
+        "text": "Customers are entering a supermarket.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.73,
+        "end": 7.101,
+        "text": "The workers are painting the side of a building.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.701,
+        "end": 11.262,
+        "text": "Several bicycles are parked beside the road.",
+        "speaker": "C"
+      },
+      {
+        "start": 11.862,
+        "end": 16.239,
+        "text": "Construction workers are standing behind a roadside barrier.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-005": {
+    "src": "/listening/p1-005.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.674,
+        "text": "The dining room is being swept.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.274,
+        "end": 6.245,
+        "text": "A server is carrying a tray of food.",
+        "speaker": "B"
+      },
+      {
+        "start": 6.845,
+        "end": 10.446,
+        "text": "Customers are reading menus at an empty table.",
+        "speaker": "C"
+      },
+      {
+        "start": 11.046,
+        "end": 14.18,
+        "text": "A chef is washing dishes in a kitchen.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-006": {
+    "src": "/listening/p1-006.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.792,
+        "text": "A man is operating an office printer.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.392,
+        "end": 6.162,
+        "text": "A man is carrying a stack of folders.",
+        "speaker": "B"
+      },
+      {
+        "start": 6.762,
+        "end": 9.759,
+        "text": "The printer is being moved through a doorway.",
+        "speaker": "C"
+      },
+      {
+        "start": 10.359,
+        "end": 13.46,
+        "text": "Some documents are being posted on a wall.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-007": {
+    "src": "/listening/p1-007.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.247,
+        "text": "A vehicle is being washed.",
+        "speaker": "A"
+      },
+      {
+        "start": 2.847,
+        "end": 5.929,
+        "text": "The boxes have been placed beside the road.",
+        "speaker": "B"
+      },
+      {
+        "start": 6.529,
+        "end": 9.832,
+        "text": "A worker is placing a box inside a van.",
+        "speaker": "C"
+      },
+      {
+        "start": 10.432,
+        "end": 13.285,
+        "text": "A customer is signing for a package.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-008": {
+    "src": "/listening/p1-008.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.123,
+        "text": "The railway tracks are being repaired.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.723,
+        "end": 6.616,
+        "text": "A train is crossing a bridge.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.216,
+        "end": 10.565,
+        "text": "Every platform is completely empty.",
+        "speaker": "C"
+      },
+      {
+        "start": 11.165,
+        "end": 14.928,
+        "text": "Passengers are waiting on a train platform.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-009": {
+    "src": "/listening/p1-009.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.481,
+        "text": "A visitor is signing a form.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.081,
+        "end": 6.834,
+        "text": "A woman is speaking on the phone at a reception desk.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.434,
+        "end": 10.675,
+        "text": "Some chairs are being carried through the lobby.",
+        "speaker": "C"
+      },
+      {
+        "start": 11.275,
+        "end": 14.447,
+        "text": "A computer is being packed into a box.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-010": {
+    "src": "/listening/p1-010.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.685,
+        "text": "A technician is inspecting a row of solar panels.",
+        "speaker": "A"
+      },
+      {
+        "start": 4.285,
+        "end": 6.885,
+        "text": "The panels are covered with snow.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.485,
+        "end": 10.031,
+        "text": "A worker is painting the roof.",
+        "speaker": "C"
+      },
+      {
+        "start": 10.631,
+        "end": 13.854,
+        "text": "Some equipment is being loaded into a truck.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-011": {
+    "src": "/listening/p1-011.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.977,
+        "text": "A worker is stacking some empty pallets.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.577,
+        "end": 6.39,
+        "text": "A package is being wrapped with a ribbon.",
+        "speaker": "B"
+      },
+      {
+        "start": 6.99,
+        "end": 10.115,
+        "text": "A worker is scanning a label on a package.",
+        "speaker": "C"
+      },
+      {
+        "start": 10.715,
+        "end": 14.244,
+        "text": "Some boxes are displayed in a refrigerator.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-012": {
+    "src": "/listening/p1-012.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.818,
+        "text": "Some furniture is being polished.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.418,
+        "end": 6.516,
+        "text": "A tree is being planted outdoors.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.116,
+        "end": 10.63,
+        "text": "Several people are waiting for an elevator.",
+        "speaker": "C"
+      },
+      {
+        "start": 11.23,
+        "end": 14.832,
+        "text": "A woman is watering potted plants in a lobby.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-013": {
+    "src": "/listening/p1-013.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.559,
+        "text": "A charging cable is being connected to a vehicle.",
+        "speaker": "A"
+      },
+      {
+        "start": 4.159,
+        "end": 6.77,
+        "text": "The windshield is being washed.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.37,
+        "end": 10.184,
+        "text": "A mechanic is replacing a tire.",
+        "speaker": "C"
+      },
+      {
+        "start": 10.784,
+        "end": 14.18,
+        "text": "Some boxes are being unloaded from the trunk.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-014": {
+    "src": "/listening/p1-014.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.051,
+        "text": "A bed is being moved through the hallway.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.651,
+        "end": 7.239,
+        "text": "A housekeeper is folding towels beside a cart.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.839,
+        "end": 11.43,
+        "text": "The cart has been loaded with cardboard boxes.",
+        "speaker": "C"
+      },
+      {
+        "start": 12.03,
+        "end": 14.818,
+        "text": "Someone is vacuuming the carpet.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-015": {
+    "src": "/listening/p1-015.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.195,
+        "text": "The storage shelves are completely empty.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.795,
+        "end": 6.936,
+        "text": "A ladder has been folded against a wall.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.536,
+        "end": 11.023,
+        "text": "A worker is placing a box on a high shelf.",
+        "speaker": "C"
+      },
+      {
+        "start": 11.623,
+        "end": 14.876,
+        "text": "Some boxes are being carried outdoors.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-016": {
+    "src": "/listening/p1-016.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.37,
+        "text": "Passengers are boarding a train.",
+        "speaker": "A"
+      },
+      {
+        "start": 2.97,
+        "end": 6.162,
+        "text": "A traveler is buying a ticket from a machine.",
+        "speaker": "B"
+      },
+      {
+        "start": 6.762,
+        "end": 9.924,
+        "text": "The transit shelter is completely empty.",
+        "speaker": "C"
+      },
+      {
+        "start": 10.524,
+        "end": 13.664,
+        "text": "Two commuters are comparing transit maps.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-017": {
+    "src": "/listening/p1-017.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.565,
+        "text": "A worker is measuring the width of a window frame.",
+        "speaker": "A"
+      },
+      {
+        "start": 4.165,
+        "end": 6.496,
+        "text": "Some curtains are being hung.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.096,
+        "end": 9.314,
+        "text": "The glass is being cleaned.",
+        "speaker": "C"
+      },
+      {
+        "start": 9.914,
+        "end": 12.64,
+        "text": "The window frame is being painted.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-018": {
+    "src": "/listening/p1-018.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.585,
+        "text": "Customers are being served at the tables.",
+        "speaker": "A"
+      },
+      {
+        "start": 4.185,
+        "end": 7.852,
+        "text": "The tables have been covered with tablecloths.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.452,
+        "end": 12.576,
+        "text": "Several chairs have been stacked beside cafe tables.",
+        "speaker": "C"
+      },
+      {
+        "start": 13.176,
+        "end": 16.901,
+        "text": "The awning has been folded above the entrance.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-019": {
+    "src": "/listening/p1-019.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.815,
+        "text": "A receptionist is arranging flowers on a counter.",
+        "speaker": "A"
+      },
+      {
+        "start": 4.415,
+        "end": 8.402,
+        "text": "A woman is tapping an access card on a turnstile reader.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.002,
+        "end": 11.609,
+        "text": "The glass doors are being cleaned.",
+        "speaker": "C"
+      },
+      {
+        "start": 12.209,
+        "end": 15.555,
+        "text": "Some luggage is being carried through the lobby.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-020": {
+    "src": "/listening/p1-020.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.834,
+        "text": "The worker is scanning a shipping label.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.434,
+        "end": 6.595,
+        "text": "Several boxes are being placed on a shelf.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.195,
+        "end": 10.139,
+        "text": "A worker is sealing a package with tape.",
+        "speaker": "C"
+      },
+      {
+        "start": 10.739,
+        "end": 14.14,
+        "text": "Packing material is being removed from a box.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-021": {
+    "src": "/listening/p1-021.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.644,
+        "text": "A worker is adjusting a wall-mounted thermostat.",
+        "speaker": "A"
+      },
+      {
+        "start": 4.244,
+        "end": 6.982,
+        "text": "A picture is being hung in a hallway.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.582,
+        "end": 9.901,
+        "text": "The wall is being painted.",
+        "speaker": "C"
+      },
+      {
+        "start": 10.501,
+        "end": 13.99,
+        "text": "Some wiring is being removed from the ceiling.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-022": {
+    "src": "/listening/p1-022.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.01,
+        "text": "The chairs have been stacked beside the wall.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.61,
+        "end": 7.103,
+        "text": "Several people are watching a presentation.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.703,
+        "end": 11.302,
+        "text": "Tables are arranged around the edge of the room.",
+        "speaker": "C"
+      },
+      {
+        "start": 11.902,
+        "end": 15.938,
+        "text": "Rows of chairs are facing a presentation screen.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-023": {
+    "src": "/listening/p1-023.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.154,
+        "text": "A bicycle is being loaded onto a vehicle.",
+        "speaker": "A"
+      },
+      {
+        "start": 3.754,
+        "end": 7.096,
+        "text": "A commuter is fastening a bicycle to a rack.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.696,
+        "end": 10.945,
+        "text": "The bicycle's rear tire is being replaced.",
+        "speaker": "C"
+      },
+      {
+        "start": 11.545,
+        "end": 15.01,
+        "text": "Several cyclists are riding past an office.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-024": {
+    "src": "/listening/p1-024.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.767,
+        "text": "A librarian is placing a book on a rolling cart.",
+        "speaker": "A"
+      },
+      {
+        "start": 4.367,
+        "end": 7.698,
+        "text": "Books are being packed into cardboard boxes.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.298,
+        "end": 11.265,
+        "text": "A customer is reading at a table.",
+        "speaker": "C"
+      },
+      {
+        "start": 11.865,
+        "end": 15.153,
+        "text": "The shelves are being moved across the room.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P1-025": {
+    "src": "/listening/p1-025.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.57,
+        "text": "A technician is carrying a speaker onto a stage.",
+        "speaker": "A"
+      },
+      {
+        "start": 4.17,
+        "end": 7.172,
+        "text": "The floor is being cleaned with a machine.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.772,
+        "end": 11.329,
+        "text": "A cable is being connected to a wall outlet.",
+        "speaker": "C"
+      },
+      {
+        "start": 11.929,
+        "end": 15.441,
+        "text": "A technician is coiling an electrical cable.",
+        "speaker": "D"
+      }
+    ]
+  },
+  "ocean:P2-001": {
+    "src": "/listening/p2-001.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.595,
+        "text": "Who will lead the presentation?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.195,
+        "end": 5.023,
+        "text": "Ms. Park from the sales department.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.623,
+        "end": 7.719,
+        "text": "It starts at ten.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.319,
+        "end": 10.711,
+        "text": "In the main auditorium.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-002": {
+    "src": "/listening/p2-002.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.083,
+        "text": "Where did you put the signed contracts?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.683,
+        "end": 5.334,
+        "text": "On the top shelf beside the printer.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.934,
+        "end": 7.987,
+        "text": "Yes, I signed them.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.587,
+        "end": 10.741,
+        "text": "About twenty pages.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-003": {
+    "src": "/listening/p2-003.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.738,
+        "text": "When is the maintenance crew expected to arrive?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.338,
+        "end": 5.513,
+        "text": "At the loading dock.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.113,
+        "end": 8.58,
+        "text": "Sometime before noon.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.18,
+        "end": 11.749,
+        "text": "They repaired the elevator.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-004": {
+    "src": "/listening/p2-004.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.034,
+        "text": "Why was the meeting postponed?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.634,
+        "end": 5.275,
+        "text": "The director's flight was delayed.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.875,
+        "end": 7.854,
+        "text": "For about an hour.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.454,
+        "end": 10.713,
+        "text": "In Conference Room B.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-005": {
+    "src": "/listening/p2-005.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.341,
+        "text": "How often is the equipment inspected?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.941,
+        "end": 5.176,
+        "text": "By a certified technician.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.776,
+        "end": 7.861,
+        "text": "Once every three months.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.461,
+        "end": 10.617,
+        "text": "The inspection was thorough.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-006": {
+    "src": "/listening/p2-006.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.394,
+        "text": "Would you mind sending me the revised schedule?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.994,
+        "end": 5.35,
+        "text": "It was revised yesterday.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.95,
+        "end": 8.371,
+        "text": "Yes, the schedule changed.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.971,
+        "end": 11.935,
+        "text": "Not at all. I'll send it right away.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-007": {
+    "src": "/listening/p2-007.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.998,
+        "text": "Haven't the invoices been mailed yet?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.598,
+        "end": 5.387,
+        "text": "No, the printer stopped working.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.987,
+        "end": 8.263,
+        "text": "At the post office.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.863,
+        "end": 11.315,
+        "text": "They were very expensive.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-008": {
+    "src": "/listening/p2-008.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.741,
+        "text": "Could you reserve a table for six tonight?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.341,
+        "end": 6.14,
+        "text": "Six people attended yesterday.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.74,
+        "end": 9.833,
+        "text": "Certainly. What time would you prefer?",
+        "speaker": "B"
+      },
+      {
+        "start": 10.433,
+        "end": 12.856,
+        "text": "The table is made of wood.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-009": {
+    "src": "/listening/p2-009.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.111,
+        "text": "Which route should we take to the airport?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.712,
+        "end": 5.106,
+        "text": "Our flight leaves at seven.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.706,
+        "end": 8.583,
+        "text": "The expressway is usually faster.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.183,
+        "end": 11.692,
+        "text": "I took a taxi yesterday.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-010": {
+    "src": "/listening/p2-010.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.51,
+        "text": "Do you know whether the cafeteria is still open?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.11,
+        "end": 6.286,
+        "text": "It closes at eight, so we still have time.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.886,
+        "end": 9.648,
+        "text": "The sandwiches are on the counter.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.248,
+        "end": 12.492,
+        "text": "I opened the window.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-011": {
+    "src": "/listening/p2-011.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.321,
+        "text": "Why don't we review the proposal after lunch?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.921,
+        "end": 5.442,
+        "text": "That sounds like a good idea.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.042,
+        "end": 8.194,
+        "text": "Lunch is included.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.794,
+        "end": 11.35,
+        "text": "The proposal was approved.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-012": {
+    "src": "/listening/p2-012.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.459,
+        "text": "How many copies of the report do we need?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.059,
+        "end": 5.362,
+        "text": "The copier is downstairs.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.962,
+        "end": 8.156,
+        "text": "I copied it this morning.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.756,
+        "end": 10.717,
+        "text": "Twenty should be enough.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-013": {
+    "src": "/listening/p2-013.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.512,
+        "text": "Isn't Mr. Gomez attending the trade show?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.112,
+        "end": 5.391,
+        "text": "He works in marketing.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.991,
+        "end": 8.611,
+        "text": "The trade show was successful.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.211,
+        "end": 12.022,
+        "text": "No, he has another appointment.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-014": {
+    "src": "/listening/p2-014.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.198,
+        "text": "Whose umbrella is this by the door?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.798,
+        "end": 4.881,
+        "text": "It's raining heavily.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.481,
+        "end": 7.49,
+        "text": "The door is locked.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.09,
+        "end": 10.533,
+        "text": "I think it belongs to Ms. Lee.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-015": {
+    "src": "/listening/p2-015.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.932,
+        "text": "Could I get an aisle seat, please?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.532,
+        "end": 4.417,
+        "text": "The aisle is narrow.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.017,
+        "end": 7.237,
+        "text": "I'll check what is available.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.837,
+        "end": 9.935,
+        "text": "The flight was canceled.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-016": {
+    "src": "/listening/p2-016.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.996,
+        "text": "What do you think of the new office layout?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.596,
+        "end": 4.959,
+        "text": "The office moved last month.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.559,
+        "end": 8.287,
+        "text": "It's much easier to move around now.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.887,
+        "end": 10.834,
+        "text": "On the third floor.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-017": {
+    "src": "/listening/p2-017.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.281,
+        "text": "Where can I find the warranty information?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.881,
+        "end": 5.818,
+        "text": "It's printed on the last page.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.418,
+        "end": 9.258,
+        "text": "The warranty lasts two years.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.858,
+        "end": 12.161,
+        "text": "I bought it online.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-018": {
+    "src": "/listening/p2-018.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.431,
+        "text": "Should I call the supplier now or wait until tomorrow?",
+        "speaker": "Q"
+      },
+      {
+        "start": 4.031,
+        "end": 6.603,
+        "text": "The supplier called yesterday.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.203,
+        "end": 9.56,
+        "text": "Tomorrow is a holiday.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.16,
+        "end": 13.416,
+        "text": "Call now, in case the office closes early.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-019": {
+    "src": "/listening/p2-019.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.774,
+        "text": "How was your interview this morning?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.374,
+        "end": 4.885,
+        "text": "The interviewer arrived early.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.485,
+        "end": 8.029,
+        "text": "It went better than I expected.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.629,
+        "end": 10.772,
+        "text": "At the corporate office.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-020": {
+    "src": "/listening/p2-020.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.385,
+        "text": "Has the finance department approved the budget?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.985,
+        "end": 5.734,
+        "text": "The budget meeting is upstairs.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.334,
+        "end": 8.799,
+        "text": "Yes, it was very costly.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.399,
+        "end": 12.518,
+        "text": "Not yet, but they expect to finish today.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-021": {
+    "src": "/listening/p2-021.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.082,
+        "text": "When will the new catalog be available?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.682,
+        "end": 4.644,
+        "text": "At the front desk.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.244,
+        "end": 7.42,
+        "text": "It has a blue cover.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.02,
+        "end": 10.109,
+        "text": "Early next month.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-022": {
+    "src": "/listening/p2-022.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.654,
+        "text": "Would you like me to make a copy of the receipt?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.254,
+        "end": 5.655,
+        "text": "Yes, that would be helpful.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.255,
+        "end": 8.553,
+        "text": "I paid by credit card.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.153,
+        "end": 11.238,
+        "text": "The copier was repaired.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-023": {
+    "src": "/listening/p2-023.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.631,
+        "text": "Didn't the technician replace this part yesterday?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.231,
+        "end": 6.424,
+        "text": "No, the replacement hasn't arrived yet.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.024,
+        "end": 9.777,
+        "text": "The part costs thirty dollars.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.377,
+        "end": 13.147,
+        "text": "Yesterday was very busy.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-024": {
+    "src": "/listening/p2-024.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.014,
+        "text": "Who should I contact about my travel reimbursement?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.614,
+        "end": 6.404,
+        "text": "Someone in the accounting department.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.004,
+        "end": 9.081,
+        "text": "For a three-day trip.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.681,
+        "end": 12.163,
+        "text": "The ticket was refundable.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-025": {
+    "src": "/listening/p2-025.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.605,
+        "text": "Why don't we move the display closer to the entrance?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.205,
+        "end": 5.688,
+        "text": "That might attract more customers.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.288,
+        "end": 8.625,
+        "text": "The entrance closes at nine.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.225,
+        "end": 11.558,
+        "text": "The display was expensive.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-026": {
+    "src": "/listening/p2-026.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.224,
+        "text": "How long will the software installation take?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.824,
+        "end": 5.367,
+        "text": "The installer is experienced.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.968,
+        "end": 8.325,
+        "text": "On every office computer.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.925,
+        "end": 11.311,
+        "text": "About forty-five minutes.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-027": {
+    "src": "/listening/p2-027.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.76,
+        "text": "Could you tell me where the orientation is being held?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.36,
+        "end": 5.954,
+        "text": "The new employees attended.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.554,
+        "end": 9.16,
+        "text": "It begins after lunch.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.76,
+        "end": 12.967,
+        "text": "In the auditorium on the first floor.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-028": {
+    "src": "/listening/p2-028.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.035,
+        "text": "Shouldn't we order more printer paper before the holiday?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.635,
+        "end": 6.538,
+        "text": "Yes, I'll add it to the supply order.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.138,
+        "end": 9.824,
+        "text": "The holiday lasts three days.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.424,
+        "end": 12.957,
+        "text": "The printer is near my desk.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-029": {
+    "src": "/listening/p2-029.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.962,
+        "text": "Which candidate has the most management experience?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.562,
+        "end": 5.815,
+        "text": "At the interview tomorrow.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.415,
+        "end": 8.98,
+        "text": "The one who worked in Toronto.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.58,
+        "end": 11.858,
+        "text": "About six years ago.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-030": {
+    "src": "/listening/p2-030.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.513,
+        "text": "Has the customer confirmed the delivery address?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.113,
+        "end": 5.926,
+        "text": "The delivery truck is outside.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.526,
+        "end": 9.779,
+        "text": "Not yet, so I sent another e-mail.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.379,
+        "end": 12.868,
+        "text": "Yes, the package is heavy.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-031": {
+    "src": "/listening/p2-031.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.057,
+        "text": "Where should I leave the completed forms?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.657,
+        "end": 4.931,
+        "text": "About five pages.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.531,
+        "end": 8.064,
+        "text": "In the tray beside my desk.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.664,
+        "end": 11.215,
+        "text": "They were completed yesterday.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-032": {
+    "src": "/listening/p2-032.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.484,
+        "text": "Would it be possible to extend the deadline?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.084,
+        "end": 5.547,
+        "text": "I can ask the project manager.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.147,
+        "end": 8.519,
+        "text": "We submitted three copies.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.119,
+        "end": 11.669,
+        "text": "The deadline was printed clearly.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-033": {
+    "src": "/listening/p2-033.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.709,
+        "text": "Who approved the revised advertising budget?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.309,
+        "end": 5.787,
+        "text": "It was revised twice.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.387,
+        "end": 8.957,
+        "text": "The finance director did.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.557,
+        "end": 12.138,
+        "text": "For the online campaign.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-034": {
+    "src": "/listening/p2-034.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.316,
+        "text": "Why hasn't the replacement part arrived?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.916,
+        "end": 5.112,
+        "text": "It fits this machine.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.712,
+        "end": 7.933,
+        "text": "We ordered two parts.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.533,
+        "end": 11.59,
+        "text": "The supplier shipped it to the wrong address.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-035": {
+    "src": "/listening/p2-035.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.616,
+        "text": "How much does the express delivery service cost?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.216,
+        "end": 5.237,
+        "text": "At the service counter.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.837,
+        "end": 8.103,
+        "text": "It arrives tomorrow morning.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.703,
+        "end": 11.071,
+        "text": "An additional twelve dollars.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-036": {
+    "src": "/listening/p2-036.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.51,
+        "text": "Is there enough time to review the contract today?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.11,
+        "end": 5.176,
+        "text": "I reviewed the schedule.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.777,
+        "end": 8.375,
+        "text": "The contract has ten pages.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.975,
+        "end": 11.609,
+        "text": "Yes, if we start before lunch.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-037": {
+    "src": "/listening/p2-037.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.912,
+        "text": "Didn't you reserve the conference room?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.512,
+        "end": 5.573,
+        "text": "The conference lasted two hours.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.173,
+        "end": 9.172,
+        "text": "I tried, but it was already booked.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.772,
+        "end": 12.651,
+        "text": "The room is on the fifth floor.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-038": {
+    "src": "/listening/p2-038.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.172,
+        "text": "When are the new interns starting?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.772,
+        "end": 5.271,
+        "text": "On the first Monday in June.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.871,
+        "end": 8.511,
+        "text": "In the human resources office.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.111,
+        "end": 11.458,
+        "text": "There are four interns.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-039": {
+    "src": "/listening/p2-039.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.347,
+        "text": "Why don't I send you the updated price list?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.947,
+        "end": 5.356,
+        "text": "The list is alphabetical.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.956,
+        "end": 8.415,
+        "text": "Prices rose last month.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.015,
+        "end": 11.3,
+        "text": "Thanks, that would be useful.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-040": {
+    "src": "/listening/p2-040.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.461,
+        "text": "Which elevator goes to the rooftop restaurant?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.061,
+        "end": 5.415,
+        "text": "The one on the far left.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.015,
+        "end": 8.248,
+        "text": "At seven o'clock.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.848,
+        "end": 11.301,
+        "text": "The restaurant is crowded.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-041": {
+    "src": "/listening/p2-041.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.746,
+        "text": "Could you check whether the client received our proposal?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.346,
+        "end": 5.949,
+        "text": "The proposal is well written.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.549,
+        "end": 9.05,
+        "text": "We received two packages.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.65,
+        "end": 12.364,
+        "text": "Sure, I'll call this afternoon.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-042": {
+    "src": "/listening/p2-042.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.267,
+        "text": "How did you hear about the job opening?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.867,
+        "end": 5.164,
+        "text": "A former colleague told me.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.764,
+        "end": 8.111,
+        "text": "The interview is on Friday.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.711,
+        "end": 11.121,
+        "text": "It is a full-time position.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-043": {
+    "src": "/listening/p2-043.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.943,
+        "text": "Should we print the handouts in color?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.543,
+        "end": 5.45,
+        "text": "Only the charts need to be in color.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.05,
+        "end": 8.81,
+        "text": "The printer uses less paper.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.411,
+        "end": 12.133,
+        "text": "I handed them out yesterday.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-044": {
+    "src": "/listening/p2-044.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.997,
+        "text": "Where can guests store their luggage?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.597,
+        "end": 5.191,
+        "text": "The suitcase is very heavy.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.791,
+        "end": 7.975,
+        "text": "At the reception desk.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.575,
+        "end": 10.847,
+        "text": "They arrived by train.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-045": {
+    "src": "/listening/p2-045.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.558,
+        "text": "Hasn't the maintenance inspection finished yet?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.158,
+        "end": 5.444,
+        "text": "The inspector signed the form.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.044,
+        "end": 8.942,
+        "text": "No, it will continue for another hour.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.542,
+        "end": 11.777,
+        "text": "Yes, the equipment is new.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-046": {
+    "src": "/listening/p2-046.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.245,
+        "text": "How many people registered for the workshop?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.845,
+        "end": 4.605,
+        "text": "For two days.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.205,
+        "end": 7.259,
+        "text": "In the training center.",
+        "speaker": "B"
+      },
+      {
+        "start": 7.859,
+        "end": 9.758,
+        "text": "Nearly sixty.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-047": {
+    "src": "/listening/p2-047.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.023,
+        "text": "Would you prefer a printed receipt or an e-mail copy?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.623,
+        "end": 6.146,
+        "text": "I copied the document.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.746,
+        "end": 9.426,
+        "text": "The payment was approved.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.026,
+        "end": 12.899,
+        "text": "An e-mail copy, please.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-048": {
+    "src": "/listening/p2-048.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.375,
+        "text": "Why is the front entrance closed?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.975,
+        "end": 5.403,
+        "text": "The floor is being repaired.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.003,
+        "end": 8.344,
+        "text": "Use the front entrance.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.944,
+        "end": 11.18,
+        "text": "It closes at six.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-049": {
+    "src": "/listening/p2-049.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.391,
+        "text": "May I borrow your access card for a moment?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.991,
+        "end": 5.142,
+        "text": "I borrowed a laptop.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.742,
+        "end": 8.499,
+        "text": "The card reader is downstairs.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.099,
+        "end": 11.956,
+        "text": "I'm sorry, cards can't be shared.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-050": {
+    "src": "/listening/p2-050.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.481,
+        "text": "What time does the customer service desk open?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.081,
+        "end": 5.353,
+        "text": "Near the main lobby.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.953,
+        "end": 8.127,
+        "text": "At eight thirty.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.727,
+        "end": 11.439,
+        "text": "The representative was helpful.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-051": {
+    "src": "/listening/p2-051.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.777,
+        "text": "Where is the visitor parking area?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.377,
+        "end": 4.809,
+        "text": "The visitor arrived early.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.409,
+        "end": 7.62,
+        "text": "Parking is free today.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.22,
+        "end": 10.521,
+        "text": "Behind the main building.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-052": {
+    "src": "/listening/p2-052.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.644,
+        "text": "Would you be able to review this estimate today?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.244,
+        "end": 5.455,
+        "text": "The estimate was accurate.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.055,
+        "end": 8.733,
+        "text": "It costs about two hundred dollars.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.333,
+        "end": 11.683,
+        "text": "I should have time after lunch.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-053": {
+    "src": "/listening/p2-053.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.654,
+        "text": "Who is responsible for updating the website?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.254,
+        "end": 5.874,
+        "text": "It was updated yesterday.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.474,
+        "end": 8.773,
+        "text": "On the company server.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.373,
+        "end": 11.915,
+        "text": "The digital marketing team.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-054": {
+    "src": "/listening/p2-054.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.561,
+        "text": "Why was my membership renewal rejected?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.161,
+        "end": 5.663,
+        "text": "Your membership lasts a year.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.263,
+        "end": 9.344,
+        "text": "The payment information was incomplete.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.944,
+        "end": 12.429,
+        "text": "The form is at the front desk.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-055": {
+    "src": "/listening/p2-055.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.245,
+        "text": "How soon can the repairs be completed?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.845,
+        "end": 5.088,
+        "text": "The repair shop is nearby.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.688,
+        "end": 7.81,
+        "text": "Two machines were damaged.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.41,
+        "end": 10.361,
+        "text": "By the end of the day.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-056": {
+    "src": "/listening/p2-056.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.008,
+        "text": "Haven't the conference badges been printed?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.608,
+        "end": 4.898,
+        "text": "They were on the conference table.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.498,
+        "end": 7.835,
+        "text": "The badge has a blue border.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.435,
+        "end": 11.582,
+        "text": "No, the final guest list just arrived.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-057": {
+    "src": "/listening/p2-057.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.285,
+        "text": "Which floor is the legal department on?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.885,
+        "end": 5.027,
+        "text": "The seventh floor.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.627,
+        "end": 8.416,
+        "text": "The elevator is on the right.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.016,
+        "end": 11.621,
+        "text": "There are twelve departments.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-058": {
+    "src": "/listening/p2-058.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.174,
+        "text": "Could I exchange this jacket for a larger size?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.774,
+        "end": 6.305,
+        "text": "The fitting room is occupied.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.905,
+        "end": 9.634,
+        "text": "Certainly, if you have the receipt.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.234,
+        "end": 12.634,
+        "text": "The jacket is on sale.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-059": {
+    "src": "/listening/p2-059.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.29,
+        "text": "When will the replacement chairs be delivered?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.89,
+        "end": 4.877,
+        "text": "They are more comfortable.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.477,
+        "end": 7.591,
+        "text": "Near the loading dock.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.191,
+        "end": 10.605,
+        "text": "On Thursday afternoon.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-060": {
+    "src": "/listening/p2-060.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.424,
+        "text": "Would you mind checking these figures once more?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.024,
+        "end": 5.723,
+        "text": "The figures increased last year.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.323,
+        "end": 9.643,
+        "text": "Not at all. I'll review them now.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.242,
+        "end": 12.532,
+        "text": "There are twelve figures.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-061": {
+    "src": "/listening/p2-061.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.258,
+        "text": "Where did Ms. Ito leave the visitor passes?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.858,
+        "end": 5.027,
+        "text": "The visitors signed in.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.627,
+        "end": 7.98,
+        "text": "At the reception counter.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.58,
+        "end": 10.712,
+        "text": "She left at five.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-062": {
+    "src": "/listening/p2-062.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.867,
+        "text": "Why hasn't the advertising copy been approved?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.467,
+        "end": 5.498,
+        "text": "It was copied in color.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.098,
+        "end": 8.842,
+        "text": "The advertisement starts tomorrow.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.442,
+        "end": 12.336,
+        "text": "The legal team requested a revision.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-063": {
+    "src": "/listening/p2-063.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.337,
+        "text": "How often are the fire alarms tested?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.937,
+        "end": 5.31,
+        "text": "By the safety officer.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.91,
+        "end": 8.035,
+        "text": "On every floor.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.635,
+        "end": 10.623,
+        "text": "Twice a year.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-064": {
+    "src": "/listening/p2-064.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.337,
+        "text": "Should I reserve the larger meeting room?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.937,
+        "end": 5.122,
+        "text": "The room is on the right.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.722,
+        "end": 8.707,
+        "text": "Yes, we expect about forty guests.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.307,
+        "end": 11.519,
+        "text": "I attended the meeting.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-065": {
+    "src": "/listening/p2-065.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.57,
+        "text": "Who can authorize an international transfer?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.17,
+        "end": 5.13,
+        "text": "At the downtown bank.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.73,
+        "end": 7.786,
+        "text": "The finance manager.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.386,
+        "end": 10.737,
+        "text": "It takes three business days.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-066": {
+    "src": "/listening/p2-066.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.379,
+        "text": "Didn't the courier pick up the package this morning?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.979,
+        "end": 5.199,
+        "text": "The package is lightweight.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.799,
+        "end": 8.503,
+        "text": "No, the pickup was rescheduled.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.103,
+        "end": 11.21,
+        "text": "This morning was busy.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-067": {
+    "src": "/listening/p2-067.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.276,
+        "text": "Which version of the report should I print?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.876,
+        "end": 5.366,
+        "text": "About thirty pages.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.966,
+        "end": 8.221,
+        "text": "At the copy center.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.821,
+        "end": 11.326,
+        "text": "The one marked final.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-068": {
+    "src": "/listening/p2-068.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.705,
+        "text": "Could we move the appointment to Friday morning?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.305,
+        "end": 6.106,
+        "text": "Let me check the consultant's schedule.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.706,
+        "end": 9.249,
+        "text": "The appointment lasted an hour.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.849,
+        "end": 12.305,
+        "text": "Friday is the fifth day.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-069": {
+    "src": "/listening/p2-069.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.387,
+        "text": "When will the replacement sensor be delivered?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.987,
+        "end": 6.02,
+        "text": "The vendor said it would arrive by Friday.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.62,
+        "end": 9.498,
+        "text": "I usually take the express train.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.098,
+        "end": 12.905,
+        "text": "Yes, the meeting room is upstairs.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-070": {
+    "src": "/listening/p2-070.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.776,
+        "text": "Did you still need me to update the compliance report?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.376,
+        "end": 5.932,
+        "text": "About twelve people attended.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.532,
+        "end": 9.579,
+        "text": "No, I already sent the revised file.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.18,
+        "end": 13.407,
+        "text": "It is located near the service elevator.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-071": {
+    "src": "/listening/p2-071.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.151,
+        "text": "Why was the mobile-login launch delayed?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.751,
+        "end": 5.507,
+        "text": "I can reserve a larger room.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.107,
+        "end": 9.523,
+        "text": "The new badge scanner is beside the entrance.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.123,
+        "end": 13.947,
+        "text": "Because the encryption test took longer than expected.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-072": {
+    "src": "/listening/p2-072.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.856,
+        "text": "Who is coordinating the AI ethics workshop?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.456,
+        "end": 7.054,
+        "text": "Please ask Mia; she manages the training calendar.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.654,
+        "end": 10.271,
+        "text": "The dashboard was updated twice.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.87,
+        "end": 13.925,
+        "text": "Yes, the tablet has a protective case.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-073": {
+    "src": "/listening/p2-073.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.154,
+        "text": "Did anyone restart the tablet at the registration desk?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.754,
+        "end": 6.835,
+        "text": "Yes, the report was printed yesterday.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.435,
+        "end": 10.33,
+        "text": "I reset the tablet this morning.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.93,
+        "end": 13.819,
+        "text": "The meeting room seats twelve people.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-074": {
+    "src": "/listening/p2-074.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.6,
+        "text": "When should we begin the product-demo rehearsal?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.2,
+        "end": 5.945,
+        "text": "The cafeteria is downstairs.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.545,
+        "end": 9.309,
+        "text": "It is made of recycled paper.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.909,
+        "end": 12.638,
+        "text": "Not until the consultant arrives.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-075": {
+    "src": "/listening/p2-075.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.522,
+        "text": "Do all drafts have to be reviewed by legal?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.122,
+        "end": 6.021,
+        "text": "Only the final version needs approval.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.621,
+        "end": 8.804,
+        "text": "She bought it near the station.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.404,
+        "end": 11.619,
+        "text": "I prefer the window seat.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-076": {
+    "src": "/listening/p2-076.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.372,
+        "text": "Could you send me the updated invoice template?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.972,
+        "end": 5.192,
+        "text": "Sure, I can send it now.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.792,
+        "end": 8.33,
+        "text": "No, the elevator is faster.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.93,
+        "end": 11.611,
+        "text": "The shipment weighs two kilograms.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-077": {
+    "src": "/listening/p2-077.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.114,
+        "text": "Could you forward the updated agenda to the project team?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.714,
+        "end": 7.669,
+        "text": "Certainly. I will forward it this afternoon.",
+        "speaker": "A"
+      },
+      {
+        "start": 8.269,
+        "end": 11.276,
+        "text": "The warranty lasts for two years.",
+        "speaker": "B"
+      },
+      {
+        "start": 11.876,
+        "end": 15.149,
+        "text": "No, the lobby is on the first floor.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-078": {
+    "src": "/listening/p2-078.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.473,
+        "text": "When should we reopen the training room?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.073,
+        "end": 6.167,
+        "text": "After the safety inspection is complete.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.767,
+        "end": 9.058,
+        "text": "It was printed in color.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.658,
+        "end": 11.833,
+        "text": "At the north entrance.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-079": {
+    "src": "/listening/p2-079.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.178,
+        "text": "Where are the signed vendor agreements stored?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.778,
+        "end": 5.257,
+        "text": "In the secure archive room.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.857,
+        "end": 8.628,
+        "text": "Because the contract was revised.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.228,
+        "end": 11.525,
+        "text": "She will call the supplier.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-080": {
+    "src": "/listening/p2-080.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.099,
+        "text": "Who has the latest revenue figures for the investor briefing?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.699,
+        "end": 6.488,
+        "text": "Only two boxes were delivered.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.088,
+        "end": 10.544,
+        "text": "I think Mr. Alvarez has the latest figures.",
+        "speaker": "B"
+      },
+      {
+        "start": 11.144,
+        "end": 13.975,
+        "text": "The cafeteria closes at seven.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-081": {
+    "src": "/listening/p2-081.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.623,
+        "text": "Is the webinar open to overseas employees?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.223,
+        "end": 6.222,
+        "text": "I downloaded the template yesterday.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.822,
+        "end": 10.196,
+        "text": "Yes, but only for registered attendees.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.796,
+        "end": 13.586,
+        "text": "The shuttle leaves from Gate 4.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-082": {
+    "src": "/listening/p2-082.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.536,
+        "text": "Should we book a larger conference room for the product demo?",
+        "speaker": "Q"
+      },
+      {
+        "start": 4.136,
+        "end": 7.149,
+        "text": "Good idea. I will reserve a larger one.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.749,
+        "end": 10.648,
+        "text": "It starts at 8:45 tomorrow.",
+        "speaker": "B"
+      },
+      {
+        "start": 11.248,
+        "end": 13.744,
+        "text": "The receipt is in the envelope.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-083": {
+    "src": "/listening/p2-083.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.484,
+        "text": "Why is the warehouse tracking system offline?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.084,
+        "end": 6.36,
+        "text": "Because several sensors are being replaced.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.96,
+        "end": 9.471,
+        "text": "At the west loading dock.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.071,
+        "end": 12.889,
+        "text": "No, the invoice was approved.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-084": {
+    "src": "/listening/p2-084.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.537,
+        "text": "Have the laboratory test results arrived?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.137,
+        "end": 6.058,
+        "text": "The printer is next to the elevator.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.658,
+        "end": 9.523,
+        "text": "I chose the vegetarian option.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.123,
+        "end": 13.324,
+        "text": "Not yet, but I expect them before noon.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-085": {
+    "src": "/listening/p2-085.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.039,
+        "text": "Do you prefer the printed manual or the digital version?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.639,
+        "end": 6.651,
+        "text": "The digital version is easier to update.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.251,
+        "end": 9.474,
+        "text": "I spoke with the technician.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.074,
+        "end": 12.415,
+        "text": "It was installed last spring.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-086": {
+    "src": "/listening/p2-086.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.283,
+        "text": "Isn't the marketing proposal due tomorrow?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.883,
+        "end": 6.151,
+        "text": "No, the deadline was extended to Friday.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.751,
+        "end": 9.667,
+        "text": "The client uses a different password.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.267,
+        "end": 13.184,
+        "text": "Yes, the projector is very bright.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-087": {
+    "src": "/listening/p2-087.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.26,
+        "text": "Who approved the revised travel policy?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.86,
+        "end": 5.993,
+        "text": "The trip takes about three hours.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.593,
+        "end": 9.505,
+        "text": "Ms. Delgado said she would.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.105,
+        "end": 13.127,
+        "text": "It is available on the intranet.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-088": {
+    "src": "/listening/p2-088.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.117,
+        "text": "Why hasn't the courier arrived yet?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.717,
+        "end": 4.914,
+        "text": "At the reception desk.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.514,
+        "end": 8.317,
+        "text": "The highway is closed for repairs.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.917,
+        "end": 11.232,
+        "text": "Two large envelopes.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-089": {
+    "src": "/listening/p2-089.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.286,
+        "text": "Where should I store the replacement filters?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.886,
+        "end": 5.735,
+        "text": "The air conditioner is quieter now.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.335,
+        "end": 9.296,
+        "text": "On the shelf beside the maintenance office.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.896,
+        "end": 12.35,
+        "text": "They were replaced yesterday.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-090": {
+    "src": "/listening/p2-090.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.299,
+        "text": "Could you send me the revised seating chart?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.899,
+        "end": 5.814,
+        "text": "The auditorium seats two hundred.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.414,
+        "end": 9.033,
+        "text": "No, the meeting starts at nine.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.633,
+        "end": 12.352,
+        "text": "I'll attach it to an email now.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-091": {
+    "src": "/listening/p2-091.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.964,
+        "text": "Isn't the copier warranty still valid?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.564,
+        "end": 5.172,
+        "text": "A technician fixed the scanner.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.772,
+        "end": 8.526,
+        "text": "No, it expired last month.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.126,
+        "end": 11.648,
+        "text": "The copies are on my desk.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-092": {
+    "src": "/listening/p2-092.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.303,
+        "text": "How often are the laboratory scales recalibrated?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.903,
+        "end": 6.088,
+        "text": "In the equipment cabinet.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.688,
+        "end": 8.679,
+        "text": "Every six months.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.279,
+        "end": 11.61,
+        "text": "By a certified technician.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-093": {
+    "src": "/listening/p2-093.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.73,
+        "text": "Which loading dock is the produce shipment going to?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.33,
+        "end": 6.186,
+        "text": "The one behind Warehouse B.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.786,
+        "end": 9.561,
+        "text": "It arrived before sunrise.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.161,
+        "end": 12.441,
+        "text": "About forty crates.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-094": {
+    "src": "/listening/p2-094.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.655,
+        "text": "When will the auditors meet with the finance team?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.255,
+        "end": 6.032,
+        "text": "In the finance director's office.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.632,
+        "end": 9.173,
+        "text": "They reviewed the annual report.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.773,
+        "end": 11.812,
+        "text": "Right after lunch.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-095": {
+    "src": "/listening/p2-095.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.813,
+        "text": "The east entrance will be closed during the renovation.",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.413,
+        "end": 6.317,
+        "text": "Then I'll use the parking-garage entrance.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.917,
+        "end": 9.605,
+        "text": "The contractor submitted an estimate.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.205,
+        "end": 12.926,
+        "text": "It closes at seven on weekdays.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-096": {
+    "src": "/listening/p2-096.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.431,
+        "text": "Would you mind checking these sales figures again?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.031,
+        "end": 5.976,
+        "text": "Sales increased in the northern region.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.576,
+        "end": 9.281,
+        "text": "Sure, which quarter should I start with?",
+        "speaker": "B"
+      },
+      {
+        "start": 9.881,
+        "end": 12.39,
+        "text": "The figures are printed in blue.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-097": {
+    "src": "/listening/p2-097.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.279,
+        "text": "Should we postpone the software demonstration?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.878,
+        "end": 6.197,
+        "text": "Let's wait for the client's reply first.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.797,
+        "end": 9.86,
+        "text": "The software license is renewable.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.46,
+        "end": 13.527,
+        "text": "It was demonstrated in the lobby.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-098": {
+    "src": "/listening/p2-098.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.943,
+        "text": "How long is the conference room reserved for?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.543,
+        "end": 5.614,
+        "text": "On the twelfth floor.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.214,
+        "end": 8.446,
+        "text": "Until four thirty.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.046,
+        "end": 11.579,
+        "text": "For the regional managers.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-099": {
+    "src": "/listening/p2-099.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.085,
+        "text": "What time does the airport shuttle leave?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.685,
+        "end": 4.922,
+        "text": "At a quarter past six.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.522,
+        "end": 8.031,
+        "text": "From the main hotel entrance.",
+        "speaker": "B"
+      },
+      {
+        "start": 8.631,
+        "end": 11.187,
+        "text": "It holds twelve passengers.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-100": {
+    "src": "/listening/p2-100.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.486,
+        "text": "Who's giving the orientation to the new interns?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.086,
+        "end": 5.288,
+        "text": "In the training suite.",
+        "speaker": "A"
+      },
+      {
+        "start": 5.888,
+        "end": 8.528,
+        "text": "The session lasts all morning.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.128,
+        "end": 11.989,
+        "text": "Daniel from human resources is.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-101": {
+    "src": "/listening/p2-101.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.562,
+        "text": "Why don't we move tomorrow's training session online?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.162,
+        "end": 6.052,
+        "text": "The training manual is on my desk.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.652,
+        "end": 9.257,
+        "text": "That would solve the room shortage.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.857,
+        "end": 12.639,
+        "text": "Because the network was upgraded.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-102": {
+    "src": "/listening/p2-102.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.212,
+        "text": "Haven't the revised invoices been sent to the clients?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.812,
+        "end": 7.186,
+        "text": "They're still waiting for the director's signature.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.786,
+        "end": 10.951,
+        "text": "The clients requested itemized bills.",
+        "speaker": "B"
+      },
+      {
+        "start": 11.551,
+        "end": 14.575,
+        "text": "We sent three sales representatives.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-103": {
+    "src": "/listening/p2-103.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.103,
+        "text": "Where did you put the inspection forms?",
+        "speaker": "Q"
+      },
+      {
+        "start": 2.703,
+        "end": 5.502,
+        "text": "The inspection took two hours.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.102,
+        "end": 8.828,
+        "text": "I filled out all six forms.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.428,
+        "end": 12.553,
+        "text": "In the top drawer of the filing cabinet.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-104": {
+    "src": "/listening/p2-104.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.792,
+        "text": "Can I borrow the barcode scanner for a few minutes?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.392,
+        "end": 5.809,
+        "text": "It takes only a few minutes.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.409,
+        "end": 9.551,
+        "text": "As soon as I finish this inventory check.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.151,
+        "end": 13.15,
+        "text": "The barcodes were printed yesterday.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-105": {
+    "src": "/listening/p2-105.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.4,
+        "text": "The data migration will take two hours longer than expected.",
+        "speaker": "Q"
+      },
+      {
+        "start": 4.0,
+        "end": 6.822,
+        "text": "It was expected by the technical team.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.422,
+        "end": 10.543,
+        "text": "The database contains customer records.",
+        "speaker": "B"
+      },
+      {
+        "start": 11.143,
+        "end": 14.178,
+        "text": "Then let's notify the evening-shift staff.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-106": {
+    "src": "/listening/p2-106.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.981,
+        "text": "How many candidates have confirmed their interview times?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.581,
+        "end": 6.003,
+        "text": "The interviews begin on Monday.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.603,
+        "end": 9.166,
+        "text": "In the human resources office.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.767,
+        "end": 12.346,
+        "text": "Six have confirmed so far.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-107": {
+    "src": "/listening/p2-107.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.409,
+        "text": "Didn't the supplier agree to cover the rush fee?",
+        "speaker": "Q"
+      },
+      {
+        "start": 3.009,
+        "end": 6.031,
+        "text": "Only if we ordered before noon.",
+        "speaker": "A"
+      },
+      {
+        "start": 6.631,
+        "end": 8.788,
+        "text": "At the loading dock.",
+        "speaker": "B"
+      },
+      {
+        "start": 9.388,
+        "end": 12.708,
+        "text": "The invoice was printed yesterday.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-108": {
+    "src": "/listening/p2-108.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.717,
+        "text": "Who's taking minutes while Lena presents the quarterly forecast?",
+        "speaker": "Q"
+      },
+      {
+        "start": 4.317,
+        "end": 6.758,
+        "text": "In the main conference room.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.358,
+        "end": 10.812,
+        "text": "I can, unless Martin has already volunteered.",
+        "speaker": "B"
+      },
+      {
+        "start": 11.412,
+        "end": 14.282,
+        "text": "The forecast was revised twice.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:P2-109": {
+    "src": "/listening/p2-109.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.48,
+        "text": "The backup server still hasn't synchronized with the billing system.",
+        "speaker": "Q"
+      },
+      {
+        "start": 4.08,
+        "end": 6.822,
+        "text": "It is stored in the supply cabinet.",
+        "speaker": "A"
+      },
+      {
+        "start": 7.421,
+        "end": 9.96,
+        "text": "The invoice includes tax.",
+        "speaker": "B"
+      },
+      {
+        "start": 10.56,
+        "end": 13.317,
+        "text": "I'll postpone the switchover, then.",
+        "speaker": "C"
+      }
+    ]
+  },
+  "ocean:p3:P3-G01": {
+    "src": "/listening/p3-g01.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 0.936,
+        "text": "Hi, Daniel.",
+        "speaker": "W"
+      },
+      {
+        "start": 1.236,
+        "end": 5.641,
+        "text": "The client moved tomorrow's product presentation from 10 A.M. to 2 P.M.",
+        "speaker": "W"
+      },
+      {
+        "start": 5.941,
+        "end": 7.428,
+        "text": "Thanks for letting me know.",
+        "speaker": "M"
+      },
+      {
+        "start": 7.728,
+        "end": 11.614,
+        "text": "I'll update the room reservation and notify the design team.",
+        "speaker": "M"
+      },
+      {
+        "start": 11.914,
+        "end": 12.615,
+        "text": "Great.",
+        "speaker": "W"
+      },
+      {
+        "start": 12.915,
+        "end": 15.465,
+        "text": "Please ask them to bring the revised brochures.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G02": {
+    "src": "/listening/p3-g02.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.253,
+        "text": "Good afternoon.",
+        "speaker": "M"
+      },
+      {
+        "start": 1.553,
+        "end": 5.896,
+        "text": "I have a reservation under the name Chen, but my flight arrives after midnight.",
+        "speaker": "M"
+      },
+      {
+        "start": 6.196,
+        "end": 7.032,
+        "text": "That's fine.",
+        "speaker": "W"
+      },
+      {
+        "start": 7.332,
+        "end": 9.789,
+        "text": "I'll mark your reservation for late arrival.",
+        "speaker": "W"
+      },
+      {
+        "start": 10.089,
+        "end": 13.214,
+        "text": "Would you also like us to arrange airport transportation?",
+        "speaker": "W"
+      },
+      {
+        "start": 13.514,
+        "end": 14.596,
+        "text": "Yes, please.",
+        "speaker": "M"
+      },
+      {
+        "start": 14.896,
+        "end": 16.372,
+        "text": "That would be very helpful.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-G03": {
+    "src": "/listening/p3-g03.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.414,
+        "text": "We received a message from our shipping company.",
+        "speaker": "W"
+      },
+      {
+        "start": 2.714,
+        "end": 6.075,
+        "text": "The office chairs won't arrive until Friday because of a storm.",
+        "speaker": "W"
+      },
+      {
+        "start": 6.375,
+        "end": 7.594,
+        "text": "That's a problem.",
+        "speaker": "M"
+      },
+      {
+        "start": 7.894,
+        "end": 10.038,
+        "text": "The new employees start on Thursday.",
+        "speaker": "M"
+      },
+      {
+        "start": 10.338,
+        "end": 13.275,
+        "text": "We can move some chairs from the training room temporarily.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G04": {
+    "src": "/listening/p3-g04.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.608,
+        "text": "Ms. Owens, your résumé shows extensive experience in international sales.",
+        "speaker": "M"
+      },
+      {
+        "start": 4.908,
+        "end": 7.441,
+        "text": "Could you tell me about your work in Singapore?",
+        "speaker": "M"
+      },
+      {
+        "start": 7.74,
+        "end": 8.611,
+        "text": "Certainly.",
+        "speaker": "W"
+      },
+      {
+        "start": 8.911,
+        "end": 13.433,
+        "text": "I managed a team of twelve and helped increase regional revenue by eighteen percent.",
+        "speaker": "W"
+      },
+      {
+        "start": 13.733,
+        "end": 14.814,
+        "text": "Impressive.",
+        "speaker": "M"
+      },
+      {
+        "start": 15.114,
+        "end": 18.254,
+        "text": "The next step is a video interview with our vice president.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-G05": {
+    "src": "/listening/p3-g05.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.106,
+        "text": "The coffee machine in the employee lounge is leaking again.",
+        "speaker": "W"
+      },
+      {
+        "start": 3.406,
+        "end": 7.15,
+        "text": "I'll call the repair company, but they may not come until tomorrow.",
+        "speaker": "M"
+      },
+      {
+        "start": 7.45,
+        "end": 11.749,
+        "text": "In that case, let's put up a sign and move the smaller machine from the second floor.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G06": {
+    "src": "/listening/p3-g06.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 5.95,
+        "text": "The online advertisement attracted more visitors than expected, but few of them completed a purchase.",
+        "speaker": "M"
+      },
+      {
+        "start": 6.25,
+        "end": 9.041,
+        "text": "Perhaps the checkout process is too complicated.",
+        "speaker": "W"
+      },
+      {
+        "start": 9.341,
+        "end": 11.264,
+        "text": "We should ask the Web team to review it.",
+        "speaker": "W"
+      },
+      {
+        "start": 11.564,
+        "end": 12.31,
+        "text": "Agreed.",
+        "speaker": "M"
+      },
+      {
+        "start": 12.61,
+        "end": 15.895,
+        "text": "I'll also compare our prices with those of our competitors.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-G07": {
+    "src": "/listening/p3-g07.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.073,
+        "text": "Hello, I'm calling about order 7615.",
+        "speaker": "W"
+      },
+      {
+        "start": 3.373,
+        "end": 5.676,
+        "text": "We need thirty notebooks instead of twenty.",
+        "speaker": "W"
+      },
+      {
+        "start": 5.976,
+        "end": 10.73,
+        "text": "I can update the quantity, but the delivery date may move from Tuesday to Wednesday.",
+        "speaker": "M"
+      },
+      {
+        "start": 11.03,
+        "end": 14.579,
+        "text": "Wednesday is fine, as long as the boxes arrive before noon.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G08": {
+    "src": "/listening/p3-g08.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.81,
+        "text": "I tested the projector in Conference Room C, but the image is still too dark.",
+        "speaker": "M"
+      },
+      {
+        "start": 5.11,
+        "end": 7.729,
+        "text": "The larger projector is available in Room A.",
+        "speaker": "W"
+      },
+      {
+        "start": 8.029,
+        "end": 10.04,
+        "text": "We could move the presentation there.",
+        "speaker": "W"
+      },
+      {
+        "start": 10.34,
+        "end": 11.46,
+        "text": "Good idea.",
+        "speaker": "M"
+      },
+      {
+        "start": 11.761,
+        "end": 14.521,
+        "text": "I'll tell the attendees about the room change.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-G09": {
+    "src": "/listening/p3-g09.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.623,
+        "text": "The customer service workshop is almost full.",
+        "speaker": "W"
+      },
+      {
+        "start": 2.923,
+        "end": 4.958,
+        "text": "Should we add a second session next week?",
+        "speaker": "W"
+      },
+      {
+        "start": 5.258,
+        "end": 5.97,
+        "text": "Yes.",
+        "speaker": "M"
+      },
+      {
+        "start": 6.27,
+        "end": 8.953,
+        "text": "Wednesday afternoon is open in the training room.",
+        "speaker": "M"
+      },
+      {
+        "start": 9.253,
+        "end": 10.018,
+        "text": "Great.",
+        "speaker": "W"
+      },
+      {
+        "start": 10.318,
+        "end": 13.281,
+        "text": "I'll ask Human Resources to send another announcement.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G10": {
+    "src": "/listening/p3-g10.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.278,
+        "text": "The refrigerator in the restaurant kitchen isn't maintaining the correct temperature.",
+        "speaker": "M"
+      },
+      {
+        "start": 4.578,
+        "end": 8.627,
+        "text": "I called the service company, but their technician cannot come until Friday.",
+        "speaker": "W"
+      },
+      {
+        "start": 8.927,
+        "end": 12.8,
+        "text": "Then we should move the dairy products to the smaller refrigerator in the bakery.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-G11": {
+    "src": "/listening/p3-g11.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.17,
+        "text": "I found a morning flight to Osaka, but it leaves at six ten.",
+        "speaker": "W"
+      },
+      {
+        "start": 3.47,
+        "end": 4.484,
+        "text": "That's early.",
+        "speaker": "M"
+      },
+      {
+        "start": 4.784,
+        "end": 8.125,
+        "text": "Is there a later flight that arrives before the conference dinner?",
+        "speaker": "M"
+      },
+      {
+        "start": 8.425,
+        "end": 10.995,
+        "text": "Yes, one leaves at nine and arrives at noon.",
+        "speaker": "W"
+      },
+      {
+        "start": 11.295,
+        "end": 12.842,
+        "text": "It costs thirty dollars more.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G12": {
+    "src": "/listening/p3-g12.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.874,
+        "text": "The product photos on our website look blurry on mobile phones.",
+        "speaker": "M"
+      },
+      {
+        "start": 4.175,
+        "end": 6.828,
+        "text": "I can resize the image files this afternoon.",
+        "speaker": "W"
+      },
+      {
+        "start": 7.128,
+        "end": 10.259,
+        "text": "We should also test the pages on several screen sizes.",
+        "speaker": "W"
+      },
+      {
+        "start": 10.559,
+        "end": 11.219,
+        "text": "Good.",
+        "speaker": "M"
+      },
+      {
+        "start": 11.519,
+        "end": 14.938,
+        "text": "Please finish before the online sale begins tomorrow.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-G13": {
+    "src": "/listening/p3-g13.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.013,
+        "text": "The accounting team is moving to the sixth floor on Monday.",
+        "speaker": "W"
+      },
+      {
+        "start": 3.312,
+        "end": 6.061,
+        "text": "Then we need to update the directory in the lobby.",
+        "speaker": "M"
+      },
+      {
+        "start": 6.361,
+        "end": 9.699,
+        "text": "I'll also send a message to our regular delivery companies.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G14": {
+    "src": "/listening/p3-g14.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 5.183,
+        "text": "The photos for the winter catalog are scheduled for Thursday, but the sample coats haven't arrived.",
+        "speaker": "M"
+      },
+      {
+        "start": 5.483,
+        "end": 8.591,
+        "text": "The supplier says they will be delivered tomorrow morning.",
+        "speaker": "W"
+      },
+      {
+        "start": 8.891,
+        "end": 9.706,
+        "text": "Good.",
+        "speaker": "M"
+      },
+      {
+        "start": 10.006,
+        "end": 13.146,
+        "text": "Please check every item as soon as the boxes arrive.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-G15": {
+    "src": "/listening/p3-g15.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.936,
+        "text": "The brochures for Monday's event arrived, but the company logo is missing from the back page.",
+        "speaker": "W"
+      },
+      {
+        "start": 5.236,
+        "end": 7.064,
+        "text": "I'll contact the printer immediately.",
+        "speaker": "M"
+      },
+      {
+        "start": 7.364,
+        "end": 9.716,
+        "text": "Do we have time for a corrected delivery?",
+        "speaker": "M"
+      },
+      {
+        "start": 10.016,
+        "end": 12.881,
+        "text": "Yes, as long as it arrives by Friday afternoon.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G16": {
+    "src": "/listening/p3-g16.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.829,
+        "text": "The client wants us to demonstrate the reporting feature during tomorrow's video call.",
+        "speaker": "M"
+      },
+      {
+        "start": 5.129,
+        "end": 8.555,
+        "text": "Then we should use the test account rather than real customer data.",
+        "speaker": "W"
+      },
+      {
+        "start": 8.854,
+        "end": 9.601,
+        "text": "Agreed.",
+        "speaker": "M"
+      },
+      {
+        "start": 9.901,
+        "end": 13.468,
+        "text": "I'll prepare a sample report and send you the login information.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-G17": {
+    "src": "/listening/p3-g17.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.001,
+        "text": "The summer display near the entrance is blocking the view of the new arrivals.",
+        "speaker": "W"
+      },
+      {
+        "start": 4.301,
+        "end": 6.696,
+        "text": "We could move it beside the escalator.",
+        "speaker": "M"
+      },
+      {
+        "start": 6.996,
+        "end": 8.544,
+        "text": "There's more space there.",
+        "speaker": "M"
+      },
+      {
+        "start": 8.844,
+        "end": 9.443,
+        "text": "Good.",
+        "speaker": "W"
+      },
+      {
+        "start": 9.743,
+        "end": 12.986,
+        "text": "I'll ask the evening staff to relocate it after closing.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-052": {
+    "src": "/listening/p3-052.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.489,
+        "text": "Did the security update finish on the reception tablets?",
+        "speaker": "M"
+      },
+      {
+        "start": 3.789,
+        "end": 4.745,
+        "text": "Not yet.",
+        "speaker": "W"
+      },
+      {
+        "start": 5.045,
+        "end": 8.713,
+        "text": "The network team found a compatibility issue with the older models.",
+        "speaker": "W"
+      },
+      {
+        "start": 9.013,
+        "end": 12.005,
+        "text": "We have visitors arriving at nine tomorrow.",
+        "speaker": "M"
+      },
+      {
+        "start": 12.305,
+        "end": 14.832,
+        "text": "Can we use the backup login page?",
+        "speaker": "M"
+      },
+      {
+        "start": 15.132,
+        "end": 18.261,
+        "text": "Yes, but I will ask the team to test it again this afternoon.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G18": {
+    "src": "/listening/p3-g18.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.08,
+        "text": "Did the security update finish on the reception tablets?",
+        "speaker": "M"
+      },
+      {
+        "start": 3.38,
+        "end": 4.318,
+        "text": "Not yet.",
+        "speaker": "W"
+      },
+      {
+        "start": 4.618,
+        "end": 8.257,
+        "text": "The network team found a compatibility issue with the older models.",
+        "speaker": "W"
+      },
+      {
+        "start": 8.557,
+        "end": 10.989,
+        "text": "We have visitors arriving at nine tomorrow.",
+        "speaker": "M"
+      },
+      {
+        "start": 11.289,
+        "end": 13.447,
+        "text": "Can we use the backup login page?",
+        "speaker": "M"
+      },
+      {
+        "start": 13.747,
+        "end": 17.113,
+        "text": "Yes, but I will ask the team to test it again this afternoon.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-053": {
+    "src": "/listening/p3-053.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.111,
+        "text": "The safety training video is ready, but the captions are not matching the audio.",
+        "speaker": "M"
+      },
+      {
+        "start": 4.411,
+        "end": 5.688,
+        "text": "Thanks for checking.",
+        "speaker": "W"
+      },
+      {
+        "start": 5.988,
+        "end": 8.551,
+        "text": "The vendor sent a corrected file this morning.",
+        "speaker": "W"
+      },
+      {
+        "start": 8.851,
+        "end": 11.163,
+        "text": "Should I upload it to the learning portal now?",
+        "speaker": "M"
+      },
+      {
+        "start": 11.463,
+        "end": 12.477,
+        "text": "Please do.",
+        "speaker": "W"
+      },
+      {
+        "start": 12.777,
+        "end": 15.764,
+        "text": "The warehouse staff need to complete the course by Friday.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-054": {
+    "src": "/listening/p3-054.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.821,
+        "text": "The webinar test looks clear, but the captions are appearing about five seconds late.",
+        "speaker": "M"
+      },
+      {
+        "start": 5.121,
+        "end": 6.278,
+        "text": "I noticed that too.",
+        "speaker": "W"
+      },
+      {
+        "start": 6.578,
+        "end": 9.339,
+        "text": "The streaming platform has a sync setting we can adjust.",
+        "speaker": "W"
+      },
+      {
+        "start": 9.639,
+        "end": 10.299,
+        "text": "Good.",
+        "speaker": "M"
+      },
+      {
+        "start": 10.599,
+        "end": 14.44,
+        "text": "Can you fix it before the Australian office joins the rehearsal?",
+        "speaker": "M"
+      },
+      {
+        "start": 14.74,
+        "end": 17.996,
+        "text": "Yes, I will update it and run another test in ten minutes.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-055": {
+    "src": "/listening/p3-055.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.217,
+        "text": "I just checked the support dashboard, and three tickets are missing customer names.",
+        "speaker": "W"
+      },
+      {
+        "start": 4.517,
+        "end": 8.562,
+        "text": "That usually happens when the mobile form is submitted too quickly.",
+        "speaker": "M"
+      },
+      {
+        "start": 8.862,
+        "end": 12.812,
+        "text": "Can you add a required-field warning before today's update goes live?",
+        "speaker": "W"
+      },
+      {
+        "start": 13.113,
+        "end": 13.797,
+        "text": "Yes.",
+        "speaker": "M"
+      },
+      {
+        "start": 14.097,
+        "end": 16.814,
+        "text": "I will add it and test the form within the hour.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-056": {
+    "src": "/listening/p3-056.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.624,
+        "text": "The analytics team is relocating to the fourth floor on Monday.",
+        "speaker": "M"
+      },
+      {
+        "start": 3.925,
+        "end": 7.266,
+        "text": "I reserved twelve desks, but only eight monitors have arrived.",
+        "speaker": "W"
+      },
+      {
+        "start": 7.566,
+        "end": 11.16,
+        "text": "We can borrow four from the training room until the shipment comes in.",
+        "speaker": "M"
+      },
+      {
+        "start": 11.46,
+        "end": 12.07,
+        "text": "Great.",
+        "speaker": "W"
+      },
+      {
+        "start": 12.37,
+        "end": 16.336,
+        "text": "I will label the desks and ask facilities to install the docking stations.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-057": {
+    "src": "/listening/p3-057.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.731,
+        "text": "Hi, this is Daniel from Northstar Supplies.",
+        "speaker": "M"
+      },
+      {
+        "start": 3.031,
+        "end": 5.883,
+        "text": "I cannot open the presentation file you sent.",
+        "speaker": "M"
+      },
+      {
+        "start": 6.184,
+        "end": 7.409,
+        "text": "Sorry about that.",
+        "speaker": "W"
+      },
+      {
+        "start": 7.709,
+        "end": 10.175,
+        "text": "It may be too large for your email server.",
+        "speaker": "W"
+      },
+      {
+        "start": 10.475,
+        "end": 13.208,
+        "text": "Could you upload it to the vendor portal instead?",
+        "speaker": "M"
+      },
+      {
+        "start": 13.508,
+        "end": 14.398,
+        "text": "Of course.",
+        "speaker": "W"
+      },
+      {
+        "start": 14.698,
+        "end": 17.586,
+        "text": "I will upload it now and send you a temporary password.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G19": {
+    "src": "/listening/p3-g19.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.795,
+        "text": "Did you enable automatic transcription for tomorrow's client briefing?",
+        "speaker": "W"
+      },
+      {
+        "start": 4.095,
+        "end": 4.864,
+        "text": "Not yet.",
+        "speaker": "M"
+      },
+      {
+        "start": 5.164,
+        "end": 9.227,
+        "text": "The legal department says we need each guest's consent before recording.",
+        "speaker": "M"
+      },
+      {
+        "start": 9.527,
+        "end": 14.906,
+        "text": "Then I'll add a consent notice to the invitation and ask the account manager to confirm with the guests.",
+        "speaker": "W"
+      },
+      {
+        "start": 15.206,
+        "end": 15.761,
+        "text": "Good.",
+        "speaker": "M"
+      },
+      {
+        "start": 16.061,
+        "end": 20.999,
+        "text": "Once she replies, I can set the assistant to delete the recording after thirty days.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-G20": {
+    "src": "/listening/p3-g20.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.736,
+        "text": "The facilities dashboard shows that two chargers in the parking garage are offline.",
+        "speaker": "M"
+      },
+      {
+        "start": 5.036,
+        "end": 8.278,
+        "text": "The contractor found water damage in the control cabinet.",
+        "speaker": "W"
+      },
+      {
+        "start": 8.578,
+        "end": 11.19,
+        "text": "A replacement part will arrive Thursday morning.",
+        "speaker": "W"
+      },
+      {
+        "start": 11.49,
+        "end": 17.584,
+        "text": "Our finance workshop starts at ten that day, and several visitors said they will drive electric cars.",
+        "speaker": "M"
+      },
+      {
+        "start": 17.884,
+        "end": 23.213,
+        "text": "I'll reserve four spaces at the public charging lot across the street and include a map in the reminder.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G21": {
+    "src": "/listening/p3-g21.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.758,
+        "text": "Are the warehouse tablets ready for passkey sign-in?",
+        "speaker": "W"
+      },
+      {
+        "start": 3.058,
+        "end": 9.096,
+        "text": "The pilot worked on the newer devices, but twelve older scanners cannot install the security update.",
+        "speaker": "M"
+      },
+      {
+        "start": 9.396,
+        "end": 12.387,
+        "text": "The leased replacements are scheduled to arrive Tuesday.",
+        "speaker": "W"
+      },
+      {
+        "start": 12.687,
+        "end": 14.784,
+        "text": "What should the night shift use until then?",
+        "speaker": "W"
+      },
+      {
+        "start": 15.084,
+        "end": 20.015,
+        "text": "I'll issue temporary security keys and leave a sign-out sheet with the supervisor.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-G22": {
+    "src": "/listening/p3-g22.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.995,
+        "text": "The visitor badges for tomorrow's supplier tour still show the old entrance.",
+        "speaker": "W"
+      },
+      {
+        "start": 4.295,
+        "end": 9.274,
+        "text": "That's because the lobby scanners were moved while the security desk is being renovated.",
+        "speaker": "M"
+      },
+      {
+        "start": 9.574,
+        "end": 12.342,
+        "text": "Guests should use the east entrance this week.",
+        "speaker": "M"
+      },
+      {
+        "start": 12.642,
+        "end": 14.419,
+        "text": "I already sent the itinerary.",
+        "speaker": "W"
+      },
+      {
+        "start": 14.719,
+        "end": 16.637,
+        "text": "Should I send a corrected version?",
+        "speaker": "W"
+      },
+      {
+        "start": 16.937,
+        "end": 19.979,
+        "text": "Yes, and please add the temporary access code.",
+        "speaker": "M"
+      },
+      {
+        "start": 20.279,
+        "end": 23.29,
+        "text": "It expires at noon, just after the tour ends.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p3:P3-G23": {
+    "src": "/listening/p3-g23.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.558,
+        "text": "Have we confirmed live captions for Friday's product demonstration?",
+        "speaker": "M"
+      },
+      {
+        "start": 3.858,
+        "end": 6.133,
+        "text": "Two clients will join from overseas.",
+        "speaker": "M"
+      },
+      {
+        "start": 6.433,
+        "end": 10.09,
+        "text": "The captioning vendor is available, but its quote covers English only.",
+        "speaker": "W"
+      },
+      {
+        "start": 10.39,
+        "end": 13.252,
+        "text": "One client requested Japanese translation.",
+        "speaker": "W"
+      },
+      {
+        "start": 13.552,
+        "end": 16.199,
+        "text": "Our Tokyo office has an interpreter on staff.",
+        "speaker": "M"
+      },
+      {
+        "start": 16.499,
+        "end": 19.533,
+        "text": "Could she join remotely for the question-and-answer session?",
+        "speaker": "M"
+      },
+      {
+        "start": 19.833,
+        "end": 20.794,
+        "text": "I'll ask her.",
+        "speaker": "W"
+      },
+      {
+        "start": 21.094,
+        "end": 26.288,
+        "text": "If she is available, we can keep the vendor for the main presentation and avoid changing the schedule.",
+        "speaker": "W"
+      }
+    ]
+  },
+  "ocean:p3:P3-G24": {
+    "src": "/listening/p3-g24.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 7.198,
+        "text": "The phishing-simulation report says the finance team clicked fewer test links this month, but more employees entered passwords after clicking.",
+        "speaker": "W"
+      },
+      {
+        "start": 7.498,
+        "end": 11.172,
+        "text": "So the click rate improved, but the risky behavior became more serious.",
+        "speaker": "M"
+      },
+      {
+        "start": 11.472,
+        "end": 13.637,
+        "text": "Should we still end the pilot on Friday?",
+        "speaker": "M"
+      },
+      {
+        "start": 13.937,
+        "end": 14.924,
+        "text": "Not yet.",
+        "speaker": "W"
+      },
+      {
+        "start": 15.223,
+        "end": 20.307,
+        "text": "The report covers only two weeks, and several new hires have not taken the security workshop.",
+        "speaker": "W"
+      },
+      {
+        "start": 20.607,
+        "end": 25.966,
+        "text": "I'll extend the pilot through the workshop next Wednesday and ask the analyst to separate new-hire results.",
+        "speaker": "M"
+      }
+    ]
+  },
+  "ocean:p4:P4-G01": {
+    "src": "/listening/p4-g01.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.492,
+        "text": "Attention passengers.",
+        "speaker": ""
+      },
+      {
+        "start": 1.792,
+        "end": 7.986,
+        "text": "The 8:15 train to Riverside will depart twenty minutes late because maintenance crews are inspecting the tracks.",
+        "speaker": ""
+      },
+      {
+        "start": 8.286,
+        "end": 13.574,
+        "text": "Passengers may use their current tickets on the 8:30 express train at no additional charge.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G02": {
+    "src": "/listening/p4-g02.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.139,
+        "text": "Hello, this is Karen from Apex Office Supplies.",
+        "speaker": ""
+      },
+      {
+        "start": 3.439,
+        "end": 6.008,
+        "text": "I'm calling about order 5842.",
+        "speaker": ""
+      },
+      {
+        "start": 6.308,
+        "end": 13.467,
+        "text": "The blue folders are temporarily out of stock, so we can send green ones today or ship the blue folders next Monday.",
+        "speaker": ""
+      },
+      {
+        "start": 13.767,
+        "end": 18.187,
+        "text": "Please call me before 4 P.M. to let me know which option you prefer.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G03": {
+    "src": "/listening/p4-g03.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.109,
+        "text": "Welcome to the City Design Museum.",
+        "speaker": ""
+      },
+      {
+        "start": 2.409,
+        "end": 6.082,
+        "text": "The photography exhibit on the second floor opens at 10:30.",
+        "speaker": ""
+      },
+      {
+        "start": 6.382,
+        "end": 9.203,
+        "text": "Guided tours begin every hour in the main lobby.",
+        "speaker": ""
+      },
+      {
+        "start": 9.503,
+        "end": 13.361,
+        "text": "Please note that food and beverages are not permitted inside the galleries.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G04": {
+    "src": "/listening/p4-g04.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 6.543,
+        "text": "This is a reminder that the west stairwell will be closed tomorrow from 9 A.M. until 1 P.M. for safety inspections.",
+        "speaker": ""
+      },
+      {
+        "start": 6.843,
+        "end": 11.639,
+        "text": "During that time, employees should use the elevators near the cafeteria or the east stairwell.",
+        "speaker": ""
+      },
+      {
+        "start": 11.939,
+        "end": 15.235,
+        "text": "Deliveries should enter through the loading dock on Pine Street.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G05": {
+    "src": "/listening/p4-g05.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.611,
+        "text": "Good morning, shoppers.",
+        "speaker": ""
+      },
+      {
+        "start": 1.911,
+        "end": 7.707,
+        "text": "Beginning today, the home appliance department has moved from the third floor to the newly renovated second floor.",
+        "speaker": ""
+      },
+      {
+        "start": 8.007,
+        "end": 12.561,
+        "text": "To celebrate, all small kitchen appliances are fifteen percent off through Sunday.",
+        "speaker": ""
+      },
+      {
+        "start": 12.861,
+        "end": 15.528,
+        "text": "Please ask a sales associate for assistance.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G06": {
+    "src": "/listening/p4-g06.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 6.519,
+        "text": "Before we begin today's safety workshop, please sign the attendance sheet near the entrance and collect a training booklet.",
+        "speaker": ""
+      },
+      {
+        "start": 6.819,
+        "end": 11.862,
+        "text": "The morning session will end at eleven forty-five, followed by lunch in the cafeteria.",
+        "speaker": ""
+      },
+      {
+        "start": 12.162,
+        "end": 17.993,
+        "text": "The afternoon demonstration will take place outdoors, so please bring your identification badge.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G07": {
+    "src": "/listening/p4-g07.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 8.144,
+        "text": "Employees on the fourth floor should be aware that the water supply will be turned off tomorrow from ten A.M. until noon while a pipe is replaced.",
+        "speaker": ""
+      },
+      {
+        "start": 8.444,
+        "end": 11.737,
+        "text": "Restrooms on the third and fifth floors will remain available.",
+        "speaker": ""
+      },
+      {
+        "start": 12.037,
+        "end": 15.212,
+        "text": "Please direct any questions to the facilities department.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G08": {
+    "src": "/listening/p4-g08.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.802,
+        "text": "Thank you for attending the Regional Entrepreneurs Conference.",
+        "speaker": ""
+      },
+      {
+        "start": 4.102,
+        "end": 7.693,
+        "text": "The keynote speech will begin in the Grand Hall at nine thirty.",
+        "speaker": ""
+      },
+      {
+        "start": 7.993,
+        "end": 12.148,
+        "text": "After the speech, participants may choose from three smaller workshops.",
+        "speaker": ""
+      },
+      {
+        "start": 12.448,
+        "end": 16.692,
+        "text": "A schedule and room map are included inside your name badge holder.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G09": {
+    "src": "/listening/p4-g09.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.091,
+        "text": "Thank you for calling Martin's Furniture.",
+        "speaker": ""
+      },
+      {
+        "start": 2.391,
+        "end": 5.829,
+        "text": "Our showroom is open Monday through Saturday from nine to six.",
+        "speaker": ""
+      },
+      {
+        "start": 6.129,
+        "end": 9.188,
+        "text": "For information about an existing delivery, press one.",
+        "speaker": ""
+      },
+      {
+        "start": 9.488,
+        "end": 12.271,
+        "text": "To schedule a design consultation, press two.",
+        "speaker": ""
+      },
+      {
+        "start": 12.571,
+        "end": 15.619,
+        "text": "To speak with a billing representative, remain on the line.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G10": {
+    "src": "/listening/p4-g10.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.531,
+        "text": "Passengers traveling on Flight 482 to Vancouver should proceed to Gate 16.",
+        "speaker": ""
+      },
+      {
+        "start": 4.831,
+        "end": 9.481,
+        "text": "Boarding will begin at five forty instead of five twenty because the aircraft arrived late.",
+        "speaker": ""
+      },
+      {
+        "start": 9.781,
+        "end": 14.798,
+        "text": "Passengers requiring assistance may speak with an agent at the service desk beside the gate.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G11": {
+    "src": "/listening/p4-g11.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.327,
+        "text": "The main lobby information desk will close at four o'clock today for staff training.",
+        "speaker": ""
+      },
+      {
+        "start": 4.627,
+        "end": 9.577,
+        "text": "Visitors arriving after four should check in with the security officer at the south entrance.",
+        "speaker": ""
+      },
+      {
+        "start": 9.877,
+        "end": 13.758,
+        "text": "The information desk will reopen at its normal time tomorrow morning.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G12": {
+    "src": "/listening/p4-g12.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.763,
+        "text": "Thank you for purchasing the CleanAir 500 purifier.",
+        "speaker": ""
+      },
+      {
+        "start": 4.063,
+        "end": 11.149,
+        "text": "Before first use, remove the protective covering from the filter and place the unit at least thirty centimeters from a wall.",
+        "speaker": ""
+      },
+      {
+        "start": 11.449,
+        "end": 15.728,
+        "text": "The indicator light will turn orange when the filter needs to be replaced.",
+        "speaker": ""
+      },
+      {
+        "start": 16.028,
+        "end": 19.104,
+        "text": "Replacement filters can be ordered through our website.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G13": {
+    "src": "/listening/p4-g13.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 5.596,
+        "text": "The second-floor study area will be unavailable from one to three this afternoon while new lighting is installed.",
+        "speaker": ""
+      },
+      {
+        "start": 5.896,
+        "end": 9.47,
+        "text": "Visitors may use the quiet room on the first floor during that period.",
+        "speaker": ""
+      },
+      {
+        "start": 9.77,
+        "end": 12.919,
+        "text": "Group study rooms are not affected and will remain open.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G14": {
+    "src": "/listening/p4-g14.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.399,
+        "text": "Welcome to the Grand Meridian Hotel.",
+        "speaker": ""
+      },
+      {
+        "start": 2.699,
+        "end": 6.484,
+        "text": "Breakfast is served in the Garden Restaurant from six thirty to ten.",
+        "speaker": ""
+      },
+      {
+        "start": 6.784,
+        "end": 12.341,
+        "text": "Guests who have booked an airport shuttle should meet the driver in the east lobby ten minutes before departure.",
+        "speaker": ""
+      },
+      {
+        "start": 12.641,
+        "end": 16.743,
+        "text": "For late checkout requests, please contact the front desk before eleven A.M.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G15": {
+    "src": "/listening/p4-g15.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.92,
+        "text": "This Friday's employee volunteer event will begin at eight thirty in the north parking lot.",
+        "speaker": ""
+      },
+      {
+        "start": 5.22,
+        "end": 9.102,
+        "text": "Buses will transport participants to the Riverside Park cleanup site.",
+        "speaker": ""
+      },
+      {
+        "start": 9.402,
+        "end": 15.19,
+        "text": "Gloves and trash bags will be provided, but volunteers should bring drinking water and wear comfortable shoes.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-046": {
+    "src": "/listening/p4-046.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 0.831,
+        "text": "Good morning.",
+        "speaker": ""
+      },
+      {
+        "start": 1.131,
+        "end": 8.014,
+        "text": "Beginning Monday, employees who visit the client center may use the company mobile app to check in at the lobby kiosk.",
+        "speaker": ""
+      },
+      {
+        "start": 8.314,
+        "end": 14.056,
+        "text": "After opening the app, select Client Center Visit and scan the code displayed on the kiosk screen.",
+        "speaker": ""
+      },
+      {
+        "start": 14.356,
+        "end": 19.477,
+        "text": "A printed badge will still be required, so please pick it up before entering the meeting area.",
+        "speaker": ""
+      },
+      {
+        "start": 19.777,
+        "end": 23.58,
+        "text": "If you have trouble with the app, ask the reception team for assistance.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-047": {
+    "src": "/listening/p4-047.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.533,
+        "text": "Attention hotel guests.",
+        "speaker": ""
+      },
+      {
+        "start": 1.833,
+        "end": 7.906,
+        "text": "Due to construction near the main entrance, airport shuttle pickup will move to the north entrance beginning this evening.",
+        "speaker": ""
+      },
+      {
+        "start": 8.206,
+        "end": 14.062,
+        "text": "Please follow the blue signs through the lobby and arrive at least five minutes before your scheduled departure.",
+        "speaker": ""
+      },
+      {
+        "start": 14.362,
+        "end": 17.744,
+        "text": "Staff members will be available to assist guests with luggage.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-048": {
+    "src": "/listening/p4-048.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.036,
+        "text": "Attention all employees.",
+        "speaker": ""
+      },
+      {
+        "start": 2.336,
+        "end": 7.378,
+        "text": "The lobby check-in kiosk will be offline tomorrow while a software patch is installed.",
+        "speaker": ""
+      },
+      {
+        "start": 7.678,
+        "end": 12.72,
+        "text": "During this time, visitors should check in at the security desk and show a photo ID.",
+        "speaker": ""
+      },
+      {
+        "start": 13.02,
+        "end": 18.489,
+        "text": "Employees expecting guests should send the guest list to reception by 5 P.M. today.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-049": {
+    "src": "/listening/p4-049.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 3.322,
+        "text": "Hello, this is Marisa from BrightLine Office Equipment.",
+        "speaker": ""
+      },
+      {
+        "start": 3.622,
+        "end": 8.289,
+        "text": "I am calling to let you know that your color printer has been repaired and is ready for pickup.",
+        "speaker": ""
+      },
+      {
+        "start": 8.589,
+        "end": 12.534,
+        "text": "The technician also replaced the paper tray at no additional charge.",
+        "speaker": ""
+      },
+      {
+        "start": 12.834,
+        "end": 15.824,
+        "text": "Please bring your service receipt when you come to our store.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-050": {
+    "src": "/listening/p4-050.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.813,
+        "text": "Registration is now open for the Saturday workshop, Managing Remote Project Teams.",
+        "speaker": ""
+      },
+      {
+        "start": 5.113,
+        "end": 12.375,
+        "text": "The session is designed for new project managers and will include practical exercises on scheduling, feedback, and conflict resolution.",
+        "speaker": ""
+      },
+      {
+        "start": 12.675,
+        "end": 17.028,
+        "text": "Register by Friday to receive a 15 percent discount and a digital workbook.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G16": {
+    "src": "/listening/p4-g16.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.915,
+        "text": "Attention, distribution staff.",
+        "speaker": ""
+      },
+      {
+        "start": 2.215,
+        "end": 6.954,
+        "text": "Starting Monday, small indoor drones will scan shelf labels after the warehouse closes.",
+        "speaker": ""
+      },
+      {
+        "start": 7.254,
+        "end": 10.293,
+        "text": "Please keep the main aisles clear by eight thirty P.M.",
+        "speaker": ""
+      },
+      {
+        "start": 10.593,
+        "end": 14.163,
+        "text": "During the first week, technicians will be on site to monitor each flight.",
+        "speaker": ""
+      },
+      {
+        "start": 14.463,
+        "end": 17.037,
+        "text": "If a drone stops unexpectedly, do not move it.",
+        "speaker": ""
+      },
+      {
+        "start": 17.337,
+        "end": 19.661,
+        "text": "Submit an incident through the operations app.",
+        "speaker": ""
+      },
+      {
+        "start": 19.961,
+        "end": 25.486,
+        "text": "Manual cycle counts will continue in the refrigerated zone until its safety test is complete.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G17": {
+    "src": "/listening/p4-g17.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.786,
+        "text": "This message is for suppliers enrolled in our reusable-packaging program.",
+        "speaker": ""
+      },
+      {
+        "start": 5.086,
+        "end": 10.177,
+        "text": "Beginning August first, eligible deliveries should arrive in the blue tracking totes.",
+        "speaker": ""
+      },
+      {
+        "start": 10.477,
+        "end": 16.985,
+        "text": "Scan the barcode on each tote when it is received, and return the empty container within ten business days.",
+        "speaker": ""
+      },
+      {
+        "start": 17.285,
+        "end": 21.909,
+        "text": "Report damaged containers through the supplier portal rather than sending them back.",
+        "speaker": ""
+      },
+      {
+        "start": 22.209,
+        "end": 26.87,
+        "text": "A packaging discount will appear on the invoice following each completed return.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G18": {
+    "src": "/listening/p4-g18.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 7.378,
+        "text": "Please note that the MetroLink mobile ticketing app will be unavailable this Sunday from one to four A.M. while we install a security upgrade.",
+        "speaker": ""
+      },
+      {
+        "start": 7.678,
+        "end": 10.75,
+        "text": "Ticket kiosks at all stations will remain in service.",
+        "speaker": ""
+      },
+      {
+        "start": 11.05,
+        "end": 16.039,
+        "text": "Tickets purchased before the outage and saved on a device can still be displayed to station staff.",
+        "speaker": ""
+      },
+      {
+        "start": 16.339,
+        "end": 19.248,
+        "text": "Monthly-pass users do not need to take any action.",
+        "speaker": ""
+      },
+      {
+        "start": 19.548,
+        "end": 25.26,
+        "text": "When the updated app returns on Monday, it will also provide alerts when a train's departure platform changes.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G19": {
+    "src": "/listening/p4-g19.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 4.902,
+        "text": "Travelers arriving on Flight 482 should collect checked luggage at Carousel Six.",
+        "speaker": ""
+      },
+      {
+        "start": 5.202,
+        "end": 11.297,
+        "text": "Because one scanning station is being repaired, the airline's mobile app may show a baggage update several minutes late.",
+        "speaker": ""
+      },
+      {
+        "start": 11.597,
+        "end": 15.856,
+        "text": "Please rely on the display above the carousel for the most current information.",
+        "speaker": ""
+      },
+      {
+        "start": 16.156,
+        "end": 23.143,
+        "text": "Oversized items, including bicycles and musical instruments, will be delivered to the service counter beside Carousel Eight.",
+        "speaker": ""
+      },
+      {
+        "start": 23.443,
+        "end": 27.043,
+        "text": "Keep your baggage receipt until you have collected all of your items.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G20": {
+    "src": "/listening/p4-g20.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 1.795,
+        "text": "Good morning, store managers.",
+        "speaker": ""
+      },
+      {
+        "start": 2.095,
+        "end": 9.174,
+        "text": "The energy-monitoring portal will be offline tonight from nine until midnight while technicians recalibrate the rooftop solar meters.",
+        "speaker": ""
+      },
+      {
+        "start": 9.474,
+        "end": 12.365,
+        "text": "This work will not interrupt electricity in any store.",
+        "speaker": ""
+      },
+      {
+        "start": 12.665,
+        "end": 18.482,
+        "text": "However, automated energy reports scheduled during that period will be generated tomorrow morning instead.",
+        "speaker": ""
+      },
+      {
+        "start": 18.782,
+        "end": 24.624,
+        "text": "Managers do not need to submit manual readings unless an alert remains visible after the portal returns.",
+        "speaker": ""
+      },
+      {
+        "start": 24.924,
+        "end": 29.972,
+        "text": "A short guide to the updated dashboard will be posted in the operations library on Friday.",
+        "speaker": ""
+      }
+    ]
+  },
+  "ocean:p4:P4-G21": {
+    "src": "/listening/p4-g21.mp3",
+    "lines": [
+      {
+        "start": 0.0,
+        "end": 2.654,
+        "text": "Attention, visitors to the Harbor Design Fair.",
+        "speaker": ""
+      },
+      {
+        "start": 2.954,
+        "end": 11.937,
+        "text": "Because the pedestrian tunnel beneath Central Avenue is closed for an inspection, the west entrance cannot be reached from the Metro station by the usual route.",
+        "speaker": ""
+      },
+      {
+        "start": 12.237,
+        "end": 18.689,
+        "text": "Complimentary shuttle buses will leave the station's north exit every twelve minutes and stop beside Hall C.",
+        "speaker": ""
+      },
+      {
+        "start": 18.989,
+        "end": 25.436,
+        "text": "The digital map in yesterday's confirmation e-mail still shows the tunnel route, so please disregard it.",
+        "speaker": ""
+      },
+      {
+        "start": 25.736,
+        "end": 31.805,
+        "text": "Visitors who already have printed tickets may board the shuttle without checking in at the information desk.",
+        "speaker": ""
+      }
+    ]
+  }
+}

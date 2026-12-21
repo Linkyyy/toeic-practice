@@ -18,11 +18,15 @@
         "7": 357
       },
       "answerCounts": {
-        "A": 920,
-        "B": 144,
-        "C": 119,
+        "A": 864,
+        "B": 171,
+        "C": 148,
         "D": 24
-      }
+      },
+      "adaptations": [
+        "Part 2 response order was rebalanced before voice generation. Answer text is unchanged.",
+        "Part 6 groups G17 and G18 now mask the fourth blank. G19 and G29–31 combine four single-gap variants into one text to avoid revealing the other answers."
+      ]
     },
     "reading": {
       "repository": "https://github.com/maximcuynat/toeic-practice",
@@ -70,7 +74,7 @@
     {
       "file": "data/ocean-part-2.json",
       "records": 109,
-      "sha256": "3bafaf1c58498be266eafb23d12101b227a8748df2807bc79b204e4207737e84"
+      "sha256": "f211b728177e94b1c9f0de6009fead9dfe47b819f50ca587b9158424dd97146f"
     },
     {
       "file": "data/ocean-part-3.json",
@@ -90,7 +94,7 @@
     {
       "file": "data/ocean-part-6.json",
       "records": 120,
-      "sha256": "62f447ed8e060f3e93bc4f9b338e92877358d9659cd1c1c8e909cf31f3dc0842"
+      "sha256": "9d1a1f8a667754fc0a169929b1dc4566bc75bcee7d7760832ded8afefcb49c5e"
     },
     {
       "file": "data/ocean-part-7.json",
@@ -151,11 +155,7 @@
     "ocean:p6:P6-G04",
     "ocean:p6:P6-G05",
     "ocean:p6:P6-G06",
-    "ocean:p6:P6-G07",
-    "ocean:p6:P6-G29",
-    "ocean:p6:P6-G30",
-    "ocean:p6:P6-G31",
-    "ocean:p6:P6-G19"
+    "ocean:p6:P6-G07"
   ],
   "possibleDuplicateIds": []
 }

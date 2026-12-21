@@ -83,18 +83,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Sometime before noon."
+        "text": "At the loading dock."
       },
       {
         "id": "B",
-        "text": "They repaired the elevator."
+        "text": "Sometime before noon."
       },
       {
         "id": "C",
-        "text": "At the loading dock."
+        "text": "They repaired the elevator."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "问 When，应回答时间。"
     ],
@@ -124,11 +124,11 @@
       },
       {
         "id": "B",
-        "text": "In Conference Room B."
+        "text": "For about an hour."
       },
       {
         "id": "C",
-        "text": "For about an hour."
+        "text": "In Conference Room B."
       }
     ],
     "correctOptionId": "A",
@@ -157,18 +157,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Once every three months."
+        "text": "By a certified technician."
       },
       {
         "id": "B",
-        "text": "By a certified technician."
+        "text": "Once every three months."
       },
       {
         "id": "C",
         "text": "The inspection was thorough."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "How often 问频率。"
     ],
@@ -194,7 +194,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Not at all. I'll send it right away."
+        "text": "It was revised yesterday."
       },
       {
         "id": "B",
@@ -202,10 +202,10 @@
       },
       {
         "id": "C",
-        "text": "It was revised yesterday."
+        "text": "Not at all. I'll send it right away."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Would you mind...? 接受请求可回答 Not at all。"
     ],
@@ -235,11 +235,11 @@
       },
       {
         "id": "B",
-        "text": "They were very expensive."
+        "text": "At the post office."
       },
       {
         "id": "C",
-        "text": "At the post office."
+        "text": "They were very expensive."
       }
     ],
     "correctOptionId": "A",
@@ -268,18 +268,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Certainly. What time would you prefer?"
+        "text": "Six people attended yesterday."
       },
       {
         "id": "B",
-        "text": "The table is made of wood."
+        "text": "Certainly. What time would you prefer?"
       },
       {
         "id": "C",
-        "text": "Six people attended yesterday."
+        "text": "The table is made of wood."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "对请求最自然的回应是答应并确认时间。"
     ],
@@ -305,18 +305,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The expressway is usually faster."
+        "text": "Our flight leaves at seven."
       },
       {
         "id": "B",
-        "text": "Our flight leaves at seven."
+        "text": "The expressway is usually faster."
       },
       {
         "id": "C",
         "text": "I took a taxi yesterday."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Which route 问路线选择。"
     ],
@@ -383,11 +383,11 @@
       },
       {
         "id": "B",
-        "text": "The proposal was approved."
+        "text": "Lunch is included."
       },
       {
         "id": "C",
-        "text": "Lunch is included."
+        "text": "The proposal was approved."
       }
     ],
     "correctOptionId": "A",
@@ -416,18 +416,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Twenty should be enough."
-      },
-      {
-        "id": "B",
         "text": "The copier is downstairs."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "I copied it this morning."
+      },
+      {
+        "id": "C",
+        "text": "Twenty should be enough."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "How many 问数量。"
     ],
@@ -453,7 +453,7 @@
     "options": [
       {
         "id": "A",
-        "text": "No, he has another appointment."
+        "text": "He works in marketing."
       },
       {
         "id": "B",
@@ -461,10 +461,10 @@
       },
       {
         "id": "C",
-        "text": "He works in marketing."
+        "text": "No, he has another appointment."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "依事实回答否定疑问句。"
     ],
@@ -490,18 +490,18 @@
     "options": [
       {
         "id": "A",
-        "text": "I think it belongs to Ms. Lee."
-      },
-      {
-        "id": "B",
         "text": "It's raining heavily."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "The door is locked."
+      },
+      {
+        "id": "C",
+        "text": "I think it belongs to Ms. Lee."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Whose 问所有人。"
     ],
@@ -527,18 +527,18 @@
     "options": [
       {
         "id": "A",
-        "text": "I'll check what is available."
+        "text": "The aisle is narrow."
       },
       {
         "id": "B",
-        "text": "The flight was canceled."
+        "text": "I'll check what is available."
       },
       {
         "id": "C",
-        "text": "The aisle is narrow."
+        "text": "The flight was canceled."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "服务情境中应确认座位供应状况。"
     ],
@@ -564,18 +564,18 @@
     "options": [
       {
         "id": "A",
-        "text": "It's much easier to move around now."
+        "text": "The office moved last month."
       },
       {
         "id": "B",
-        "text": "The office moved last month."
+        "text": "It's much easier to move around now."
       },
       {
         "id": "C",
         "text": "On the third floor."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "What do you think of...? 问意见。"
     ],
@@ -638,18 +638,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Call now, in case the office closes early."
-      },
-      {
-        "id": "B",
         "text": "The supplier called yesterday."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "Tomorrow is a holiday."
+      },
+      {
+        "id": "C",
+        "text": "Call now, in case the office closes early."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "选择问句应直接给建议。"
     ],
@@ -675,18 +675,18 @@
     "options": [
       {
         "id": "A",
-        "text": "It went better than I expected."
+        "text": "The interviewer arrived early."
       },
       {
         "id": "B",
-        "text": "At the corporate office."
+        "text": "It went better than I expected."
       },
       {
         "id": "C",
-        "text": "The interviewer arrived early."
+        "text": "At the corporate office."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "How was...? 问经验或感受。"
     ],
@@ -712,18 +712,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Not yet, but they expect to finish today."
-      },
-      {
-        "id": "B",
         "text": "The budget meeting is upstairs."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "Yes, it was very costly."
+      },
+      {
+        "id": "C",
+        "text": "Not yet, but they expect to finish today."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "现在完成式 Yes/No 问句，回答目前状态。"
     ],
@@ -749,18 +749,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Early next month."
-      },
-      {
-        "id": "B",
         "text": "At the front desk."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "It has a blue cover."
+      },
+      {
+        "id": "C",
+        "text": "Early next month."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "When 问时间，应回答下个月初。"
     ],
@@ -790,11 +790,11 @@
       },
       {
         "id": "B",
-        "text": "The copier was repaired."
+        "text": "I paid by credit card."
       },
       {
         "id": "C",
-        "text": "I paid by credit card."
+        "text": "The copier was repaired."
       }
     ],
     "correctOptionId": "A",
@@ -934,7 +934,7 @@
     "options": [
       {
         "id": "A",
-        "text": "About forty-five minutes."
+        "text": "The installer is experienced."
       },
       {
         "id": "B",
@@ -942,10 +942,10 @@
       },
       {
         "id": "C",
-        "text": "The installer is experienced."
+        "text": "About forty-five minutes."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "How long 问持续时间。"
     ],
@@ -971,7 +971,7 @@
     "options": [
       {
         "id": "A",
-        "text": "In the auditorium on the first floor."
+        "text": "The new employees attended."
       },
       {
         "id": "B",
@@ -979,10 +979,10 @@
       },
       {
         "id": "C",
-        "text": "The new employees attended."
+        "text": "In the auditorium on the first floor."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "where 问地点。"
     ],
@@ -1045,18 +1045,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The one who worked in Toronto."
+        "text": "At the interview tomorrow."
       },
       {
         "id": "B",
-        "text": "At the interview tomorrow."
+        "text": "The one who worked in Toronto."
       },
       {
         "id": "C",
         "text": "About six years ago."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Which candidate 问特定候选人。"
     ],
@@ -1082,18 +1082,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Not yet, so I sent another e-mail."
+        "text": "The delivery truck is outside."
       },
       {
         "id": "B",
-        "text": "The delivery truck is outside."
+        "text": "Not yet, so I sent another e-mail."
       },
       {
         "id": "C",
         "text": "Yes, the package is heavy."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "现在完成式问目前是否已完成；回答尚未并说明后续行动。"
     ],
@@ -1119,18 +1119,18 @@
     "options": [
       {
         "id": "A",
-        "text": "In the tray beside my desk."
+        "text": "About five pages."
       },
       {
         "id": "B",
-        "text": "They were completed yesterday."
+        "text": "In the tray beside my desk."
       },
       {
         "id": "C",
-        "text": "About five pages."
+        "text": "They were completed yesterday."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Where 问放置地点。"
     ],
@@ -1160,11 +1160,11 @@
       },
       {
         "id": "B",
-        "text": "The deadline was printed clearly."
+        "text": "We submitted three copies."
       },
       {
         "id": "C",
-        "text": "We submitted three copies."
+        "text": "The deadline was printed clearly."
       }
     ],
     "correctOptionId": "A",
@@ -1193,18 +1193,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The finance director did."
+        "text": "It was revised twice."
       },
       {
         "id": "B",
-        "text": "It was revised twice."
+        "text": "The finance director did."
       },
       {
         "id": "C",
         "text": "For the online campaign."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Who 问执行核准的人。"
     ],
@@ -1230,18 +1230,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The supplier shipped it to the wrong address."
-      },
-      {
-        "id": "B",
         "text": "It fits this machine."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "We ordered two parts."
+      },
+      {
+        "id": "C",
+        "text": "The supplier shipped it to the wrong address."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Why 问尚未抵达的原因。"
     ],
@@ -1267,7 +1267,7 @@
     "options": [
       {
         "id": "A",
-        "text": "An additional twelve dollars."
+        "text": "At the service counter."
       },
       {
         "id": "B",
@@ -1275,10 +1275,10 @@
       },
       {
         "id": "C",
-        "text": "At the service counter."
+        "text": "An additional twelve dollars."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "How much 问价格。"
     ],
@@ -1304,7 +1304,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Yes, if we start before lunch."
+        "text": "I reviewed the schedule."
       },
       {
         "id": "B",
@@ -1312,10 +1312,10 @@
       },
       {
         "id": "C",
-        "text": "I reviewed the schedule."
+        "text": "Yes, if we start before lunch."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Yes/No 问时间是否足够，回答条件最自然。"
     ],
@@ -1341,18 +1341,18 @@
     "options": [
       {
         "id": "A",
-        "text": "I tried, but it was already booked."
+        "text": "The conference lasted two hours."
       },
       {
         "id": "B",
-        "text": "The conference lasted two hours."
+        "text": "I tried, but it was already booked."
       },
       {
         "id": "C",
         "text": "The room is on the fifth floor."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "否定疑问句依事实回答，并说明没有订到的原因。"
     ],
@@ -1415,7 +1415,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Thanks, that would be useful."
+        "text": "The list is alphabetical."
       },
       {
         "id": "B",
@@ -1423,10 +1423,10 @@
       },
       {
         "id": "C",
-        "text": "The list is alphabetical."
+        "text": "Thanks, that would be useful."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Why don't I...? 在此表示主动提议协助，应接受或婉拒。"
     ],
@@ -1489,18 +1489,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Sure, I'll call this afternoon."
-      },
-      {
-        "id": "B",
         "text": "The proposal is well written."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "We received two packages."
+      },
+      {
+        "id": "C",
+        "text": "Sure, I'll call this afternoon."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Could you...? 是请求，应承诺采取行动。"
     ],
@@ -1600,18 +1600,18 @@
     "options": [
       {
         "id": "A",
-        "text": "At the reception desk."
+        "text": "The suitcase is very heavy."
       },
       {
         "id": "B",
-        "text": "The suitcase is very heavy."
+        "text": "At the reception desk."
       },
       {
         "id": "C",
         "text": "They arrived by train."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Where 问寄放行李的地点。"
     ],
@@ -1637,18 +1637,18 @@
     "options": [
       {
         "id": "A",
-        "text": "No, it will continue for another hour."
+        "text": "The inspector signed the form."
       },
       {
         "id": "B",
-        "text": "The inspector signed the form."
+        "text": "No, it will continue for another hour."
       },
       {
         "id": "C",
         "text": "Yes, the equipment is new."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "尚未完成，并补充还需一小时。"
     ],
@@ -1674,18 +1674,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Nearly sixty."
-      },
-      {
-        "id": "B",
         "text": "For two days."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "In the training center."
+      },
+      {
+        "id": "C",
+        "text": "Nearly sixty."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "How many 问人数。"
     ],
@@ -1711,7 +1711,7 @@
     "options": [
       {
         "id": "A",
-        "text": "An e-mail copy, please."
+        "text": "I copied the document."
       },
       {
         "id": "B",
@@ -1719,10 +1719,10 @@
       },
       {
         "id": "C",
-        "text": "I copied the document."
+        "text": "An e-mail copy, please."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "选择问句应直接选择其中一项。"
     ],
@@ -1752,11 +1752,11 @@
       },
       {
         "id": "B",
-        "text": "It closes at six."
+        "text": "Use the front entrance."
       },
       {
         "id": "C",
-        "text": "Use the front entrance."
+        "text": "It closes at six."
       }
     ],
     "correctOptionId": "A",
@@ -1785,7 +1785,7 @@
     "options": [
       {
         "id": "A",
-        "text": "I'm sorry, cards can't be shared."
+        "text": "I borrowed a laptop."
       },
       {
         "id": "B",
@@ -1793,10 +1793,10 @@
       },
       {
         "id": "C",
-        "text": "I borrowed a laptop."
+        "text": "I'm sorry, cards can't be shared."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "对借用门禁卡的请求，依安全规定婉拒。"
     ],
@@ -1822,18 +1822,18 @@
     "options": [
       {
         "id": "A",
-        "text": "At eight thirty."
+        "text": "Near the main lobby."
       },
       {
         "id": "B",
-        "text": "Near the main lobby."
+        "text": "At eight thirty."
       },
       {
         "id": "C",
         "text": "The representative was helpful."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "What time 问营业时间。"
     ],
@@ -1859,18 +1859,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Behind the main building."
-      },
-      {
-        "id": "B",
         "text": "The visitor arrived early."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "Parking is free today."
+      },
+      {
+        "id": "C",
+        "text": "Behind the main building."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Where 问地点。"
     ],
@@ -1896,18 +1896,18 @@
     "options": [
       {
         "id": "A",
-        "text": "I should have time after lunch."
-      },
-      {
-        "id": "B",
         "text": "The estimate was accurate."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "It costs about two hundred dollars."
+      },
+      {
+        "id": "C",
+        "text": "I should have time after lunch."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Would you be able to...? 是请求，应说明能否完成。"
     ],
@@ -1933,18 +1933,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The digital marketing team."
-      },
-      {
-        "id": "B",
         "text": "It was updated yesterday."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "On the company server."
+      },
+      {
+        "id": "C",
+        "text": "The digital marketing team."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Who 问负责人。"
     ],
@@ -1970,18 +1970,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The payment information was incomplete."
+        "text": "Your membership lasts a year."
       },
       {
         "id": "B",
-        "text": "Your membership lasts a year."
+        "text": "The payment information was incomplete."
       },
       {
         "id": "C",
         "text": "The form is at the front desk."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Why 问遭拒原因。"
     ],
@@ -2007,18 +2007,18 @@
     "options": [
       {
         "id": "A",
-        "text": "By the end of the day."
-      },
-      {
-        "id": "B",
         "text": "The repair shop is nearby."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "Two machines were damaged."
+      },
+      {
+        "id": "C",
+        "text": "By the end of the day."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "How soon 问多久之内能完成。"
     ],
@@ -2044,7 +2044,7 @@
     "options": [
       {
         "id": "A",
-        "text": "No, the final guest list just arrived."
+        "text": "They were on the conference table."
       },
       {
         "id": "B",
@@ -2052,10 +2052,10 @@
       },
       {
         "id": "C",
-        "text": "They were on the conference table."
+        "text": "No, the final guest list just arrived."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "否定疑问句依事实回答，并解释尚未列印的原因。"
     ],
@@ -2118,18 +2118,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Certainly, if you have the receipt."
+        "text": "The fitting room is occupied."
       },
       {
         "id": "B",
-        "text": "The jacket is on sale."
+        "text": "Certainly, if you have the receipt."
       },
       {
         "id": "C",
-        "text": "The fitting room is occupied."
+        "text": "The jacket is on sale."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "退换货请求最自然的回应是说明可办理的条件。"
     ],
@@ -2155,7 +2155,7 @@
     "options": [
       {
         "id": "A",
-        "text": "On Thursday afternoon."
+        "text": "They are more comfortable."
       },
       {
         "id": "B",
@@ -2163,10 +2163,10 @@
       },
       {
         "id": "C",
-        "text": "They are more comfortable."
+        "text": "On Thursday afternoon."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "When 问时间。"
     ],
@@ -2192,18 +2192,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Not at all. I'll review them now."
+        "text": "The figures increased last year."
       },
       {
         "id": "B",
-        "text": "The figures increased last year."
+        "text": "Not at all. I'll review them now."
       },
       {
         "id": "C",
         "text": "There are twelve figures."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Would you mind...? 接受请求可回答 Not at all。"
     ],
@@ -2229,18 +2229,18 @@
     "options": [
       {
         "id": "A",
-        "text": "At the reception counter."
+        "text": "The visitors signed in."
       },
       {
         "id": "B",
-        "text": "She left at five."
+        "text": "At the reception counter."
       },
       {
         "id": "C",
-        "text": "The visitors signed in."
+        "text": "She left at five."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Where 问放置地点。"
     ],
@@ -2266,18 +2266,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The legal team requested a revision."
-      },
-      {
-        "id": "B",
         "text": "It was copied in color."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "The advertisement starts tomorrow."
+      },
+      {
+        "id": "C",
+        "text": "The legal team requested a revision."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Why 问尚未核准的原因。"
     ],
@@ -2303,18 +2303,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Twice a year."
-      },
-      {
-        "id": "B",
         "text": "By the safety officer."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "On every floor."
+      },
+      {
+        "id": "C",
+        "text": "Twice a year."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "How often 问频率。"
     ],
@@ -2340,18 +2340,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Yes, we expect about forty guests."
+        "text": "The room is on the right."
       },
       {
         "id": "B",
-        "text": "The room is on the right."
+        "text": "Yes, we expect about forty guests."
       },
       {
         "id": "C",
         "text": "I attended the meeting."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Should I...? 是询问是否采取行动。"
     ],
@@ -2377,18 +2377,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The finance manager."
+        "text": "At the downtown bank."
       },
       {
         "id": "B",
-        "text": "It takes three business days."
+        "text": "The finance manager."
       },
       {
         "id": "C",
-        "text": "At the downtown bank."
+        "text": "It takes three business days."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Who 问具有授权权限的人。"
     ],
@@ -2414,18 +2414,18 @@
     "options": [
       {
         "id": "A",
-        "text": "No, the pickup was rescheduled."
+        "text": "The package is lightweight."
       },
       {
         "id": "B",
-        "text": "The package is lightweight."
+        "text": "No, the pickup was rescheduled."
       },
       {
         "id": "C",
         "text": "This morning was busy."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "否定疑问句依事实回答，并说明重新排程。"
     ],
@@ -2451,7 +2451,7 @@
     "options": [
       {
         "id": "A",
-        "text": "The one marked final."
+        "text": "About thirty pages."
       },
       {
         "id": "B",
@@ -2459,10 +2459,10 @@
       },
       {
         "id": "C",
-        "text": "About thirty pages."
+        "text": "The one marked final."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Which version 问特定版本。"
     ],
@@ -2492,11 +2492,11 @@
       },
       {
         "id": "B",
-        "text": "Friday is the fifth day."
+        "text": "The appointment lasted an hour."
       },
       {
         "id": "C",
-        "text": "The appointment lasted an hour."
+        "text": "Friday is the fifth day."
       }
     ],
     "correctOptionId": "A",
@@ -2529,11 +2529,11 @@
       },
       {
         "id": "B",
-        "text": "Yes, the meeting room is upstairs."
+        "text": "I usually take the express train."
       },
       {
         "id": "C",
-        "text": "I usually take the express train."
+        "text": "Yes, the meeting room is upstairs."
       }
     ],
     "correctOptionId": "A",
@@ -2563,18 +2563,18 @@
     "options": [
       {
         "id": "A",
-        "text": "No, I already sent the revised file."
+        "text": "About twelve people attended."
       },
       {
         "id": "B",
-        "text": "It is located near the service elevator."
+        "text": "No, I already sent the revised file."
       },
       {
         "id": "C",
-        "text": "About twelve people attended."
+        "text": "It is located near the service elevator."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Did you still need...? 是询问是否仍需要动作，回答已寄出修正版最符合。"
     ],
@@ -2601,7 +2601,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Because the encryption test took longer than expected."
+        "text": "I can reserve a larger room."
       },
       {
         "id": "B",
@@ -2609,10 +2609,10 @@
       },
       {
         "id": "C",
-        "text": "I can reserve a larger room."
+        "text": "Because the encryption test took longer than expected."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Why was the launch delayed? 要回答原因，encryption test took longer 是原因句。"
     ],
@@ -2643,11 +2643,11 @@
       },
       {
         "id": "B",
-        "text": "Yes, the tablet has a protective case."
+        "text": "The dashboard was updated twice."
       },
       {
         "id": "C",
-        "text": "The dashboard was updated twice."
+        "text": "Yes, the tablet has a protective case."
       }
     ],
     "correctOptionId": "A",
@@ -2677,18 +2677,18 @@
     "options": [
       {
         "id": "A",
-        "text": "I reset the tablet this morning."
+        "text": "Yes, the report was printed yesterday."
       },
       {
         "id": "B",
-        "text": "The meeting room seats twelve people."
+        "text": "I reset the tablet this morning."
       },
       {
         "id": "C",
-        "text": "Yes, the report was printed yesterday."
+        "text": "The meeting room seats twelve people."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "问句若在询问装置故障或登录问题，I reset the tablet this morning 是自然回应；其余选项转到会议室或报告，不符合情境。"
     ],
@@ -2716,7 +2716,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Not until the consultant arrives."
+        "text": "The cafeteria is downstairs."
       },
       {
         "id": "B",
@@ -2724,10 +2724,10 @@
       },
       {
         "id": "C",
-        "text": "The cafeteria is downstairs."
+        "text": "Not until the consultant arrives."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Not until... 可回应 When 类型问题，表示要等顾问抵达后才开始或处理。"
     ],
@@ -2759,11 +2759,11 @@
       },
       {
         "id": "B",
-        "text": "I prefer the window seat."
+        "text": "She bought it near the station."
       },
       {
         "id": "C",
-        "text": "She bought it near the station."
+        "text": "I prefer the window seat."
       }
     ],
     "correctOptionId": "A",
@@ -2798,11 +2798,11 @@
       },
       {
         "id": "B",
-        "text": "The shipment weighs two kilograms."
+        "text": "No, the elevator is faster."
       },
       {
         "id": "C",
-        "text": "No, the elevator is faster."
+        "text": "The shipment weighs two kilograms."
       }
     ],
     "correctOptionId": "A",
@@ -2876,11 +2876,11 @@
       },
       {
         "id": "B",
-        "text": "At the north entrance."
+        "text": "It was printed in color."
       },
       {
         "id": "C",
-        "text": "It was printed in color."
+        "text": "At the north entrance."
       }
     ],
     "correctOptionId": "A",
@@ -2950,18 +2950,18 @@
     "options": [
       {
         "id": "A",
-        "text": "I think Mr. Alvarez has the latest figures."
+        "text": "Only two boxes were delivered."
       },
       {
         "id": "B",
-        "text": "Only two boxes were delivered."
+        "text": "I think Mr. Alvarez has the latest figures."
       },
       {
         "id": "C",
         "text": "The cafeteria closes at seven."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Who has...? 询问谁有最新数字，I think Mr. Alvarez... 是自然的间接回答。"
     ],
@@ -2989,18 +2989,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Yes, but only for registered attendees."
+        "text": "I downloaded the template yesterday."
       },
       {
         "id": "B",
-        "text": "The shuttle leaves from Gate 4."
+        "text": "Yes, but only for registered attendees."
       },
       {
         "id": "C",
-        "text": "I downloaded the template yesterday."
+        "text": "The shuttle leaves from Gate 4."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Is the webinar open...? 是 yes/no 问句，Yes, but... 提供限制条件，最自然。"
     ],
@@ -3106,18 +3106,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Not yet, but I expect them before noon."
-      },
-      {
-        "id": "B",
         "text": "The printer is next to the elevator."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "I chose the vegetarian option."
+      },
+      {
+        "id": "C",
+        "text": "Not yet, but I expect them before noon."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "explanation": [
       "Have the results arrived? 问结果到了没，Not yet, but... 是自然且信息完整的回答。"
     ],
@@ -3149,11 +3149,11 @@
       },
       {
         "id": "B",
-        "text": "It was installed last spring."
+        "text": "I spoke with the technician."
       },
       {
         "id": "C",
-        "text": "I spoke with the technician."
+        "text": "It was installed last spring."
       }
     ],
     "correctOptionId": "A",
@@ -3267,14 +3267,14 @@
       },
       {
         "id": "B",
-        "text": "Two large envelopes."
+        "text": "The highway is closed for repairs."
       },
       {
         "id": "C",
-        "text": "The highway is closed for repairs."
+        "text": "Two large envelopes."
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "B",
     "explanation": [
       "Why hasn't...? 询问尚未抵达的原因；道路施工封闭可合理解释延误。"
     ],
@@ -3303,18 +3303,18 @@
     "options": [
       {
         "id": "A",
-        "text": "On the shelf beside the maintenance office."
+        "text": "The air conditioner is quieter now."
       },
       {
         "id": "B",
-        "text": "They were replaced yesterday."
+        "text": "On the shelf beside the maintenance office."
       },
       {
         "id": "C",
-        "text": "The air conditioner is quieter now."
+        "text": "They were replaced yesterday."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Where 询问存放地点；on the shelf... 提供明确位置。"
     ],
@@ -3347,14 +3347,14 @@
       },
       {
         "id": "B",
-        "text": "I'll attach it to an email now."
+        "text": "No, the meeting starts at nine."
       },
       {
         "id": "C",
-        "text": "No, the meeting starts at nine."
+        "text": "I'll attach it to an email now."
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "explanation": [
       "Could you...? 是请求；I'll attach it... 表示立刻配合。"
     ],
@@ -3383,18 +3383,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The copies are on my desk."
-      },
-      {
-        "id": "B",
         "text": "A technician fixed the scanner."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "No, it expired last month."
+      },
+      {
+        "id": "C",
+        "text": "The copies are on my desk."
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "B",
     "explanation": [
       "否定问句是在确认保固状态；No, it expired... 直接修正原先假设。"
     ],
@@ -3423,18 +3423,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Every six months."
+        "text": "In the equipment cabinet."
       },
       {
         "id": "B",
-        "text": "By a certified technician."
+        "text": "Every six months."
       },
       {
         "id": "C",
-        "text": "In the equipment cabinet."
+        "text": "By a certified technician."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "How often 询问频率；every six months 是频率回答。"
     ],
@@ -3463,18 +3463,18 @@
     "options": [
       {
         "id": "A",
-        "text": "About forty crates."
-      },
-      {
-        "id": "B",
         "text": "The one behind Warehouse B."
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "It arrived before sunrise."
+      },
+      {
+        "id": "C",
+        "text": "About forty crates."
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "explanation": [
       "Which 询问特定码头；the one behind Warehouse B 指出选定地点。"
     ],
@@ -3623,18 +3623,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The software license is renewable."
+        "text": "Let's wait for the client's reply first."
       },
       {
         "id": "B",
-        "text": "It was demonstrated in the lobby."
+        "text": "The software license is renewable."
       },
       {
         "id": "C",
-        "text": "Let's wait for the client's reply first."
+        "text": "It was demonstrated in the lobby."
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "explanation": [
       "Should we...? 提出决策；先等客户回复是保留式、但自然的间接回答。"
     ],
@@ -3663,18 +3663,18 @@
     "options": [
       {
         "id": "A",
-        "text": "Until four thirty."
+        "text": "On the twelfth floor."
       },
       {
         "id": "B",
-        "text": "For the regional managers."
+        "text": "Until four thirty."
       },
       {
         "id": "C",
-        "text": "On the twelfth floor."
+        "text": "For the regional managers."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "How long 询问持续时间；until four thirty 表示预约到何时。"
     ],
@@ -3703,18 +3703,18 @@
     "options": [
       {
         "id": "A",
-        "text": "From the main hotel entrance."
+        "text": "At a quarter past six."
       },
       {
         "id": "B",
-        "text": "It holds twelve passengers."
+        "text": "From the main hotel entrance."
       },
       {
         "id": "C",
-        "text": "At a quarter past six."
+        "text": "It holds twelve passengers."
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "explanation": [
       "What time 询问时刻；at a quarter past six 表示六点十五分。"
     ],
@@ -3743,18 +3743,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The session lasts all morning."
+        "text": "In the training suite."
       },
       {
         "id": "B",
-        "text": "Daniel from human resources is."
+        "text": "The session lasts all morning."
       },
       {
         "id": "C",
-        "text": "In the training suite."
+        "text": "Daniel from human resources is."
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "explanation": [
       "Who's giving...? 询问负责人；Daniel... is 省略 giving the orientation。"
     ],
@@ -3783,18 +3783,18 @@
     "options": [
       {
         "id": "A",
-        "text": "That would solve the room shortage."
+        "text": "The training manual is on my desk."
       },
       {
         "id": "B",
-        "text": "The training manual is on my desk."
+        "text": "That would solve the room shortage."
       },
       {
         "id": "C",
         "text": "Because the network was upgraded."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Why don't we...? 是提议而非问原因；That would solve... 表示赞成。"
     ],
@@ -3823,18 +3823,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The clients requested itemized bills."
+        "text": "They're still waiting for the director's signature."
       },
       {
         "id": "B",
-        "text": "They're still waiting for the director's signature."
+        "text": "The clients requested itemized bills."
       },
       {
         "id": "C",
         "text": "We sent three sales representatives."
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "explanation": [
       "问发票是否已寄出；still waiting for... 间接表示尚未寄出并说明原因。"
     ],
@@ -3903,18 +3903,18 @@
     "options": [
       {
         "id": "A",
-        "text": "As soon as I finish this inventory check."
+        "text": "It takes only a few minutes."
       },
       {
         "id": "B",
-        "text": "The barcodes were printed yesterday."
+        "text": "As soon as I finish this inventory check."
       },
       {
         "id": "C",
-        "text": "It takes only a few minutes."
+        "text": "The barcodes were printed yesterday."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "explanation": [
       "Can I borrow...? 是许可请求；as soon as... 表示稍后可以借，是自然间接回答。"
     ],
@@ -3943,11 +3943,11 @@
     "options": [
       {
         "id": "A",
-        "text": "The database contains customer records."
+        "text": "It was expected by the technical team."
       },
       {
         "id": "B",
-        "text": "It was expected by the technical team."
+        "text": "The database contains customer records."
       },
       {
         "id": "C",
@@ -3987,14 +3987,14 @@
       },
       {
         "id": "B",
-        "text": "Six have confirmed so far."
+        "text": "In the human resources office."
       },
       {
         "id": "C",
-        "text": "In the human resources office."
+        "text": "Six have confirmed so far."
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "explanation": [
       "How many 询问数量；six have confirmed 提供人数。"
     ],
@@ -4067,7 +4067,7 @@
     "options": [
       {
         "id": "A",
-        "text": "The forecast was revised twice."
+        "text": "In the main conference room."
       },
       {
         "id": "B",
@@ -4075,7 +4075,7 @@
       },
       {
         "id": "C",
-        "text": "In the main conference room."
+        "text": "The forecast was revised twice."
       }
     ],
     "correctOptionId": "B",
@@ -4111,18 +4111,18 @@
     "options": [
       {
         "id": "A",
-        "text": "The invoice includes tax."
+        "text": "It is stored in the supply cabinet."
       },
       {
         "id": "B",
-        "text": "I'll postpone the switchover, then."
+        "text": "The invoice includes tax."
       },
       {
         "id": "C",
-        "text": "It is stored in the supply cabinet."
+        "text": "I'll postpone the switchover, then."
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "explanation": [
       "备援服务器尚未同步，合理后续是延后系统切换；then 表示根据前述状况采取决定。"
     ],

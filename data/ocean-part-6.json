@@ -2579,7 +2579,7 @@
     "sourceCategory": "短文填空",
     "provenance": "default-original",
     "difficulty": "600",
-    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for wider use.",
+    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for _____ use.",
     "tags": [
       "text-completion",
       "word-form",
@@ -2620,7 +2620,7 @@
     "sourceCategory": "短文填空",
     "provenance": "default-original",
     "difficulty": "800",
-    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for wider use.",
+    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for _____ use.",
     "tags": [
       "text-completion",
       "adjective",
@@ -2661,7 +2661,7 @@
     "sourceCategory": "短文填空",
     "provenance": "default-original",
     "difficulty": "800",
-    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for wider use.",
+    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for _____ use.",
     "tags": [
       "text-completion",
       "connector",
@@ -2702,7 +2702,7 @@
     "sourceCategory": "短文填空",
     "provenance": "default-original",
     "difficulty": "600",
-    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for wider use.",
+    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for _____ use.",
     "tags": [
       "text-completion",
       "word-form",
@@ -2743,7 +2743,7 @@
     "sourceCategory": "短文填空",
     "provenance": "default-original",
     "difficulty": "600",
-    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in October.",
+    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in _____.",
     "tags": [
       "text-completion",
       "verb-form",
@@ -2785,7 +2785,7 @@
     "sourceCategory": "短文填空",
     "provenance": "default-original",
     "difficulty": "600",
-    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in October.",
+    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in _____.",
     "tags": [
       "text-completion",
       "connector",
@@ -2827,7 +2827,7 @@
     "sourceCategory": "短文填空",
     "provenance": "default-original",
     "difficulty": "800",
-    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in October.",
+    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in _____.",
     "tags": [
       "text-completion",
       "adverb",
@@ -2869,7 +2869,7 @@
     "sourceCategory": "短文填空",
     "provenance": "default-original",
     "difficulty": "600",
-    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in October.",
+    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in _____.",
     "tags": [
       "text-completion",
       "date",
@@ -2912,7 +2912,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (1) 的最佳答案。",
-    "passage": "To all sales staff,\n\nThe client database is (1) _____ to be unavailable from 8 P.M. to 10 P.M. on Thursday while the IT team installs a security update. During this period, please avoid entering new customer records. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should resume by Friday morning.",
+    "passage": "To all sales staff,\n\nThe client database is (1) _____ to be unavailable from 8 P.M. to 10 P.M. on Thursday (2) _____ the IT team installs a security update. During this period, please avoid entering new customer records. (3) _____. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should (4) _____ by Friday morning.",
     "tags": [
       "part6",
       "announcement",
@@ -2920,8 +2920,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G29",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G29"
   },
   {
     "id": "ocean:P6-G16-Q2",
@@ -2956,7 +2955,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (2) 的最佳答案。",
-    "passage": "To all sales staff,\n\nThe client database is (1) scheduled to be unavailable from 8 P.M. to 10 P.M. on Thursday (2) _____ the IT team installs a security update. During this period, please avoid entering new customer records. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should resume by Friday morning.",
+    "passage": "To all sales staff,\n\nThe client database is (1) _____ to be unavailable from 8 P.M. to 10 P.M. on Thursday (2) _____ the IT team installs a security update. During this period, please avoid entering new customer records. (3) _____. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should (4) _____ by Friday morning.",
     "tags": [
       "part6",
       "announcement",
@@ -2964,8 +2963,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G29",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G29"
   },
   {
     "id": "ocean:P6-G16-Q3",
@@ -3000,7 +2998,7 @@
     "provenance": "default-original",
     "difficulty": "800",
     "translation": "选出空格 (3) 的最佳句子。",
-    "passage": "To all sales staff,\n\nThe client database is scheduled to be unavailable from 8 P.M. to 10 P.M. on Thursday while the IT team installs a security update. During this period, please avoid entering new customer records. (3) _____. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should resume by Friday morning.",
+    "passage": "To all sales staff,\n\nThe client database is (1) _____ to be unavailable from 8 P.M. to 10 P.M. on Thursday (2) _____ the IT team installs a security update. During this period, please avoid entering new customer records. (3) _____. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should (4) _____ by Friday morning.",
     "tags": [
       "part6",
       "sentence-insertion",
@@ -3008,8 +3006,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G29",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G29"
   },
   {
     "id": "ocean:P6-G16-Q4",
@@ -3044,7 +3041,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (4) 的最佳答案。",
-    "passage": "To all sales staff,\n\nThe client database is scheduled to be unavailable from 8 P.M. to 10 P.M. on Thursday while the IT team installs a security update. During this period, please avoid entering new customer records. This will prevent incomplete data from being saved. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should (4) _____ by Friday morning.",
+    "passage": "To all sales staff,\n\nThe client database is (1) _____ to be unavailable from 8 P.M. to 10 P.M. on Thursday (2) _____ the IT team installs a security update. During this period, please avoid entering new customer records. (3) _____. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should (4) _____ by Friday morning.",
     "tags": [
       "part6",
       "vocabulary",
@@ -3052,8 +3049,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G29",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G29"
   },
   {
     "id": "ocean:P6-G17-Q1",
@@ -3088,7 +3084,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (1) 的最佳答案。",
-    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you (1) _____ purchased a Model X500 air purifier from our online store. The warranty covers replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. Once we receive it, a service representative will contact you within one business day.",
+    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you (1) _____ purchased a Model X500 air purifier from our online store. The warranty (2) _____ replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. (3) _____. Once we receive it, a service representative will contact you (4) _____ one business day.",
     "tags": [
       "part6",
       "email",
@@ -3096,8 +3092,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G30",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G30"
   },
   {
     "id": "ocean:P6-G17-Q2",
@@ -3132,7 +3127,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (2) 的最佳答案。",
-    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you recently purchased a Model X500 air purifier from our online store. The warranty (2) _____ replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. Once we receive it, a service representative will contact you within one business day.",
+    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you (1) _____ purchased a Model X500 air purifier from our online store. The warranty (2) _____ replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. (3) _____. Once we receive it, a service representative will contact you (4) _____ one business day.",
     "tags": [
       "part6",
       "email",
@@ -3140,8 +3135,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G30",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G30"
   },
   {
     "id": "ocean:P6-G17-Q3",
@@ -3176,7 +3170,7 @@
     "provenance": "default-original",
     "difficulty": "800",
     "translation": "选出空格 (3) 的最佳句子。",
-    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you recently purchased a Model X500 air purifier from our online store. The warranty covers replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. (3) _____. Once we receive it, a service representative will contact you within one business day.",
+    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you (1) _____ purchased a Model X500 air purifier from our online store. The warranty (2) _____ replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. (3) _____. Once we receive it, a service representative will contact you (4) _____ one business day.",
     "tags": [
       "part6",
       "sentence-insertion",
@@ -3184,8 +3178,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G30",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G30"
   },
   {
     "id": "ocean:P6-G17-Q4",
@@ -3220,7 +3213,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (4) 的最佳答案。",
-    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you recently purchased a Model X500 air purifier from our online store. The warranty covers replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. This information is required before we can arrange a repair. Once we receive it, a service representative will contact you (4) _____ one business day.",
+    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you (1) _____ purchased a Model X500 air purifier from our online store. The warranty (2) _____ replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. (3) _____. Once we receive it, a service representative will contact you (4) _____ one business day.",
     "tags": [
       "part6",
       "preposition",
@@ -3228,8 +3221,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G30",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G30"
   },
   {
     "id": "ocean:P6-G18-Q1",
@@ -3264,7 +3256,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (1) 的最佳答案。",
-    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory (1) _____ in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be anonymous, and results will be shared only in summary form. Supervisors who complete the survey by Wednesday will receive early access to the new coaching toolkit.",
+    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory (1) _____ in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be (2) _____, and results will be shared only in summary form. (3) _____. Supervisors who complete the survey by Wednesday will receive early (4) _____ to the new coaching toolkit.",
     "tags": [
       "part6",
       "notice",
@@ -3272,8 +3264,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G31",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G31"
   },
   {
     "id": "ocean:P6-G18-Q2",
@@ -3308,7 +3299,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (2) 的最佳答案。",
-    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory participation in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be (2) _____, and results will be shared only in summary form. Supervisors who complete the survey by Wednesday will receive early access to the new coaching toolkit.",
+    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory (1) _____ in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be (2) _____, and results will be shared only in summary form. (3) _____. Supervisors who complete the survey by Wednesday will receive early (4) _____ to the new coaching toolkit.",
     "tags": [
       "part6",
       "notice",
@@ -3316,8 +3307,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G31",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G31"
   },
   {
     "id": "ocean:P6-G18-Q3",
@@ -3352,7 +3342,7 @@
     "provenance": "default-original",
     "difficulty": "800",
     "translation": "选出空格 (3) 的最佳句子。",
-    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory participation in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be anonymous, and results will be shared only in summary form. (3) _____. Supervisors who complete the survey by Wednesday will receive early access to the new coaching toolkit.",
+    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory (1) _____ in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be (2) _____, and results will be shared only in summary form. (3) _____. Supervisors who complete the survey by Wednesday will receive early (4) _____ to the new coaching toolkit.",
     "tags": [
       "part6",
       "sentence-insertion",
@@ -3360,8 +3350,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G31",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G31"
   },
   {
     "id": "ocean:P6-G18-Q4",
@@ -3396,7 +3385,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (4) 的最佳答案。",
-    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory participation in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be anonymous, and results will be shared only in summary form. This approach is intended to encourage honest feedback. Supervisors who complete the survey by Wednesday will receive early (4) _____ to the new coaching toolkit.",
+    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory (1) _____ in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be (2) _____, and results will be shared only in summary form. (3) _____. Supervisors who complete the survey by Wednesday will receive early (4) _____ to the new coaching toolkit.",
     "tags": [
       "part6",
       "collocation",
@@ -3404,8 +3393,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G31",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G31"
   },
   {
     "id": "ocean:P6-G19-Q1",
@@ -3440,7 +3428,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (1) 的最佳答案。",
-    "passage": "Dear Colleagues,\n\nWe are (1) _____ to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program will focus on sustainable packaging and faster delivery tracking. Because seating is limited, each department may send no more than two representatives. Please register by May 30 so that we can prepare name badges and meal vouchers.",
+    "passage": "Dear Colleagues,\n\nWe are (1) _____ to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program (2) _____ on sustainable packaging and faster delivery tracking. (3) _____. Because seating is limited, each department may send no more than two representatives. Please register by May 30 (4) _____ we can prepare name badges and meal vouchers.",
     "tags": [
       "part6",
       "invitation",
@@ -3448,8 +3436,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G19",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G19"
   },
   {
     "id": "ocean:P6-G19-Q2",
@@ -3484,7 +3471,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (2) 的最佳答案。",
-    "passage": "Dear Colleagues,\n\nWe are pleased to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program (2) _____ on sustainable packaging and faster delivery tracking. Because seating is limited, each department may send no more than two representatives. Please register by May 30 so that we can prepare name badges and meal vouchers.",
+    "passage": "Dear Colleagues,\n\nWe are (1) _____ to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program (2) _____ on sustainable packaging and faster delivery tracking. (3) _____. Because seating is limited, each department may send no more than two representatives. Please register by May 30 (4) _____ we can prepare name badges and meal vouchers.",
     "tags": [
       "part6",
       "verb",
@@ -3492,8 +3479,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G19",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G19"
   },
   {
     "id": "ocean:P6-G19-Q3",
@@ -3528,7 +3514,7 @@
     "provenance": "default-original",
     "difficulty": "800",
     "translation": "选出空格 (3) 的最佳句子。",
-    "passage": "Dear Colleagues,\n\nWe are pleased to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program will focus on sustainable packaging and faster delivery tracking. (3) _____. Because seating is limited, each department may send no more than two representatives. Please register by May 30 so that we can prepare name badges and meal vouchers.",
+    "passage": "Dear Colleagues,\n\nWe are (1) _____ to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program (2) _____ on sustainable packaging and faster delivery tracking. (3) _____. Because seating is limited, each department may send no more than two representatives. Please register by May 30 (4) _____ we can prepare name badges and meal vouchers.",
     "tags": [
       "part6",
       "sentence-insertion",
@@ -3536,8 +3522,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G19",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G19"
   },
   {
     "id": "ocean:P6-G19-Q4",
@@ -3572,7 +3557,7 @@
     "provenance": "default-original",
     "difficulty": "600",
     "translation": "选出空格 (4) 的最佳答案。",
-    "passage": "Dear Colleagues,\n\nWe are pleased to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program will focus on sustainable packaging and faster delivery tracking. Several logistics experts will also join a panel discussion. Because seating is limited, each department may send no more than two representatives. Please register by May 30 (4) _____ we can prepare name badges and meal vouchers.",
+    "passage": "Dear Colleagues,\n\nWe are (1) _____ to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program (2) _____ on sustainable packaging and faster delivery tracking. (3) _____. Because seating is limited, each department may send no more than two representatives. Please register by May 30 (4) _____ we can prepare name badges and meal vouchers.",
     "tags": [
       "part6",
       "connector",
@@ -3580,8 +3565,7 @@
     ],
     "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
     "formatType": "part6-text-completion",
-    "groupId": "ocean:p6:P6-G19",
-    "materialPerQuestion": true
+    "groupId": "ocean:p6:P6-G19"
   },
   {
     "id": "ocean:P6-G28-Q1",

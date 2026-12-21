@@ -1,0 +1,71 @@
+import type { Theme } from "./display-config";
+
+export type Part = 1 | 2 | 3 | 4 | 5 | 6 | 7;
+export type Choice = "A" | "B" | "C" | "D";
+export type Question = {
+  id: string;
+  source: "ocean" | "reading" | "quest";
+  part: Part;
+  section: "reading" | "listening";
+  prompt: string;
+  options: { id: Choice; text: string }[];
+  correctOptionId: Choice;
+  explanation: string[];
+  tags: string[];
+  groupId?: string;
+  sourceCategory?: string;
+  paperId?: string;
+  sourceQuestionNumber?: number;
+  passage?: string;
+  passages?: { label?: string; type: string; content: string }[];
+  materialPerQuestion?: boolean;
+  audioText?: string;
+  audioTranslation?: string;
+  imagePath?: string;
+  translation?: string;
+  vocabulary?: string;
+  vocabularyZh?: string;
+  hint?: string;
+  context?: string;
+  answerTranslation?: string;
+  evidence?: string;
+  difficulty?: string;
+};
+export type Settings = {
+  theme: Theme;
+  fontSize: number;
+  lookup: boolean;
+  pen: boolean;
+  swipe: boolean;
+  autoplay: boolean;
+  shuffle: boolean;
+};
+export type Mode = "practice" | "exam";
+export type Session = {
+  id: string;
+  title: string;
+  ids: string[];
+  mode: Mode;
+  seed: number;
+  shuffle: boolean;
+  started: number;
+  finished?: number;
+  elapsed: number;
+  deadline?: number;
+  limit?: number;
+  // A full timed mock has separately timed Listening and Reading sections.
+  split?: number;
+  readingStarted?: number;
+  index: number;
+  answers: Record<string, Choice>;
+  checked: Record<string, number>;
+  marked: string[];
+};
+export type StudyState = {
+  version: 1;
+  settings: Settings;
+  favorites: string[];
+  mastered: string[];
+  sessions: Session[];
+  knownWords: string[];
+};

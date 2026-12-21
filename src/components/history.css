@@ -1,0 +1,551 @@
+.hist-page {
+  --hist-highlight: var(--accent-text, var(--primary));
+  --hist-missed: color-mix(in srgb, var(--bad) 72%, var(--surface));
+  display: grid;
+  gap: 20px;
+  color: var(--text);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.hist-page :is(h1, h2, h3, h4, p) {
+  margin: 0;
+}
+.hist-page :is(h1, h2) {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  letter-spacing: -0.02em;
+}
+.hist-page h1 {
+  font-size: 24px;
+}
+.hist-page h2 {
+  font-size: 19px;
+}
+.hist-page :is(h1, h2) svg {
+  color: var(--hist-highlight);
+}
+.hist-page h3 {
+  font-size: 15px;
+}
+.hist-page button:not(.btn, .icon-btn) {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.hist-page button:disabled {
+  cursor: default;
+}
+.hist-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.hist-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+.hist-stat {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.hist-stat > span {
+  display: grid;
+  place-items: center;
+  background: var(--soft);
+  color: var(--hist-highlight);
+  border-radius: 15px;
+  width: 46px;
+  height: 46px;
+}
+.hist-stat:nth-child(2) > span {
+  color: var(--good);
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+.hist-stat:nth-child(3) > span {
+  color: light-dark(#2779bd, #85c9ff);
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+.hist-stat:nth-child(4) > span {
+  color: light-dark(#c66718, #ffbe89);
+  background: color-mix(in srgb, currentColor 11%, transparent);
+}
+.hist-stat > div {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.hist-stat small {
+  font-size: inherit;
+}
+.hist-stat strong {
+  color: var(--text);
+  font-size: 26px;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-right: 5px;
+}
+
+.hist-report {
+  padding: 20px 24px 24px;
+  min-width: 0;
+}
+.hist-tabs {
+  display: flex;
+  background: var(--surface-muted);
+  padding: 4px;
+  border-radius: 13px;
+  gap: 2px;
+}
+.hist-page .hist-tabs button {
+  min-height: 34px;
+  padding-inline: 18px;
+  border-radius: 10px;
+  color: var(--muted);
+  font-weight: 600;
+}
+.hist-page .hist-tabs button[aria-pressed="true"] {
+  background: var(--primary);
+  color: var(--on-solid, #fff);
+}
+.hist-navigate {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.hist-page button.hist-range {
+  font-size: 13px;
+  color: var(--hist-highlight);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+  height: 38px;
+}
+.hist-page button.hist-range:disabled {
+  color: var(--muted);
+  opacity: 1;
+  cursor: default;
+}
+.hist-page .hist-navigate .icon-btn {
+  height: 34px;
+  width: 34px;
+}
+.hist-charts {
+  display: grid;
+  grid-template-columns: minmax(0, 1.13fr) minmax(0, 1fr);
+  gap: 32px;
+  margin-top: 22px;
+}
+.hist-daily {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.hist-key {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+.hist-key i {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+}
+.hist-key i:first-child,
+.hist-stack i:first-child {
+  background: var(--primary);
+}
+.hist-key i:last-child,
+.hist-stack i:last-child {
+  background: var(--hist-missed);
+}
+.hist-key i:last-child {
+  margin-left: 8px;
+}
+.hist-days {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+.hist-page .hist-days button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 0;
+  gap: 6px;
+  border-radius: 10px;
+}
+.hist-page .hist-days button:enabled:hover,
+.hist-page .hist-days button[aria-pressed="true"] {
+  background: var(--soft);
+  color: var(--hist-highlight);
+}
+.hist-stack {
+  display: flex;
+  flex: 1;
+  flex-direction: column-reverse;
+  width: 50%;
+  max-width: 34px;
+  min-height: 104px;
+  overflow: hidden;
+  border-radius: 7px;
+  background: var(--soft-surface, var(--line));
+}
+.hist-stack i {
+  width: 100%;
+}
+.hist-days-month {
+  row-gap: 4px;
+}
+.hist-page .hist-days-month button {
+  padding-block: 4px;
+  gap: 4px;
+}
+.hist-days-month .hist-stack {
+  min-height: 22px;
+  border-radius: 4px;
+}
+.hist-caption {
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+.hist-topics {
+  border-left: 1px solid var(--line);
+  padding-left: 32px;
+  display: grid;
+  gap: 10px;
+}
+.hist-part {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.hist-part > span:first-child {
+  min-width: 110px;
+}
+.hist-part span span {
+  color: var(--muted);
+  font-weight: 400;
+  margin-left: 8px;
+}
+.hist-part b {
+  text-align: right;
+  width: 3.5em;
+  color: var(--muted);
+}
+.hist-track {
+  border-radius: 20px;
+  background: var(--soft-surface, var(--line));
+  height: 7px;
+  overflow: hidden;
+  flex: 1;
+}
+.hist-track i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--primary);
+}
+
+.hist-list {
+  scroll-margin-top: 85px;
+  display: grid;
+  gap: 14px;
+  margin-top: 4px;
+}
+.hist-page button.hist-delete,
+.hist-page button.hist-resume,
+.hist-page .hist-details button[aria-expanded] {
+  color: var(--hist-highlight);
+  font-weight: 600;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 38px;
+  white-space: nowrap;
+}
+.hist-page button.hist-delete {
+  color: var(--muted);
+  font-weight: 500;
+}
+.hist-page button.hist-delete:hover,
+.hist-page .hist-details button.icon-btn:hover {
+  color: var(--bad);
+}
+.hist-filter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+}
+.hist-filter label,
+.hist-page select {
+  display: flex;
+  align-items: center;
+  padding: 0 13px;
+  height: 42px;
+  gap: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 12px;
+  color: var(--muted);
+}
+.hist-filter input {
+  background: transparent;
+  border: 0;
+  color: var(--text);
+  flex: 1;
+  font: inherit;
+  padding: 0;
+  min-width: 0;
+  height: 100%;
+}
+.hist-filter input:focus-visible {
+  outline: none;
+}
+.hist-filter label:focus-within {
+  outline: 2px solid var(--primary);
+}
+.hist-page select {
+  font-size: 14px;
+  color: var(--text);
+  cursor: pointer;
+}
+.hist-columns {
+  display: flex;
+  gap: 14px;
+}
+.hist-column {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 14px;
+  align-content: start;
+  grid-template-columns: minmax(0, 1fr);
+}
+.hist-card {
+  padding: 18px 20px 8px;
+}
+.hist-record-text {
+  overflow-wrap: anywhere;
+}
+.hist-record-text p {
+  font-size: 12px;
+  margin: 6px 0 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.hist-card > .hist-track {
+  height: 4px;
+  margin: 14px 0 4px;
+}
+.hist-page .hist-details .icon-btn {
+  color: var(--muted);
+  border: 0;
+  width: 38px;
+  height: 38px;
+}
+.hist-details [aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+.hist-sheets {
+  display: grid;
+  gap: 12px;
+  padding: 13px 0;
+  margin-top: 4px;
+  border-top: 1px solid var(--line);
+}
+.hist-sheets h4 {
+  font-size: 12px;
+  margin: 0 0 8px;
+  color: var(--muted);
+}
+.hist-answers {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+  gap: 7px;
+}
+.hist-page .hist-answers button {
+  --status: var(--muted);
+  min-height: 38px;
+  border: 1px solid color-mix(in srgb, var(--status) 18%, transparent);
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--status);
+  background: color-mix(in srgb, var(--status) 8%, transparent);
+}
+.hist-page .hist-answers button[data-status="correct"] {
+  --status: var(--good);
+}
+.hist-page .hist-answers button[data-status="wrong"] {
+  --status: var(--bad);
+}
+.hist-page .hist-answers button[data-status="selected"] {
+  --status: var(--hist-highlight);
+}
+.hist-page .hist-answers button:enabled:hover {
+  border-color: currentColor;
+}
+.hist-pages {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+}
+.hist-empty {
+  text-align: center;
+  padding: 36px 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.hist-confirm p {
+  overflow-wrap: anywhere;
+  color: var(--muted);
+  margin-block: 14px 20px;
+  line-height: 1.7;
+}
+.hist-confirm > div {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.hist-confirm > div .btn:last-child {
+  color: var(--bad);
+  background: color-mix(in srgb, currentColor 9%, transparent);
+  border-color: transparent;
+}
+
+@media (max-width: 960px) {
+  .hist-stat {
+    padding: 15px;
+    gap: 10px;
+  }
+  .hist-charts {
+    gap: 20px;
+  }
+  .hist-topics {
+    padding-left: 20px;
+  }
+}
+@media (max-width: 810px) {
+  .hist-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .hist-charts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hist-topics {
+    border: 0;
+    border-top: 1px solid var(--line);
+    padding: 18px 0 0;
+  }
+}
+@media (max-width: 560px) {
+  .hist-page {
+    gap: 14px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hist-page h1 {
+    font-size: 21px;
+  }
+  .hist-stat {
+    padding: 14px 12px;
+    gap: 8px;
+  }
+  .hist-stat > span {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    border-radius: 11px;
+  }
+  .hist-stat svg {
+    width: 18px;
+  }
+  .hist-stat > div {
+    font-size: 12px;
+  }
+  .hist-stat strong {
+    font-size: 22px;
+  }
+  .hist-report {
+    padding: 14px 16px 18px;
+  }
+  .hist-report-top {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .hist-tabs,
+  .hist-tabs button {
+    width: 100%;
+  }
+  .hist-navigate {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0;
+  }
+  .hist-charts {
+    margin-top: 12px;
+  }
+  .hist-list,
+  .hist-column {
+    gap: 10px;
+  }
+  .hist-card {
+    padding: 16px 14px 6px;
+  }
+  .hist-key,
+  .hist-caption {
+    font-size: 12px;
+  }
+  .hist-filter label,
+  .hist-filter select {
+    padding-inline: 10px;
+  }
+  .hist-filter input {
+    font-size: 16px;
+  }
+  .hist-filter input::placeholder {
+    font-size: 14px;
+  }
+  .hist-confirm > div .btn {
+    flex: 1;
+  }
+}
+@media (max-width: 380px) {
+  .hist-range svg {
+    display: none;
+  }
+  .hist-page button.hist-range {
+    font-size: 12px;
+  }
+  .hist-stat {
+    padding-inline: 10px;
+  }
+  .hist-stat > span {
+    width: 28px;
+    height: 28px;
+  }
+  .hist-stat > div {
+    font-size: 11px;
+  }
+}

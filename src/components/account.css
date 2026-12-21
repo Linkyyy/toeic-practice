@@ -1,0 +1,102 @@
+.account-panel,
+.account-panel section,
+.account-panel fieldset,
+.account-panel label {
+  display: grid;
+  min-width: 0;
+  gap: 14px;
+}
+.account-panel section + section {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.account-panel p,
+.account-panel fieldset,
+.account-panel h3 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow-wrap: anywhere;
+}
+.account-panel h3,
+.account-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.account-panel h3 {
+  font-size: 16px;
+  color: var(--text);
+  min-width: 0;
+}
+.account-panel h3 svg {
+  flex-shrink: 0;
+  color: var(--primary);
+}
+.account-panel p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+.account-panel .account-note {
+  background: var(--soft);
+  padding: 12px 14px;
+  border-radius: 12px;
+}
+.account-row {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.account-row > .btn {
+  padding-inline: 10px;
+}
+.account-row > .btn:first-child,
+.account-row > .btn:first-child + .btn {
+  flex: 1;
+}
+.account-password {
+  position: relative;
+}
+.account-password .icon-btn {
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  height: 38px;
+}
+.account-panel label {
+  font-size: 14px;
+  font-weight: 600;
+  gap: 8px;
+}
+.account-panel label input {
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 400;
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 10px;
+  height: 44px;
+  padding-inline: 12px;
+}
+.account-password label input {
+  padding-right: 46px;
+}
+.account-tabs {
+  border-radius: 12px;
+  padding: 4px;
+  background: var(--soft);
+}
+.account-tabs button {
+  flex: 1;
+  height: 40px;
+  border: 0;
+  border-radius: 9px;
+  font-weight: 600;
+  background: transparent;
+  color: var(--muted);
+}
+.account-tabs button[aria-pressed="true"] {
+  color: var(--primary);
+  background: var(--surface);
+}

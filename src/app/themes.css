@@ -1,0 +1,252 @@
+/* Each palette supplies the same roles to pages, controls, dialogs and previews. */
+
+:root,
+html[data-theme="light"],
+[data-palette="light"] {
+  color-scheme: light;
+  --surface: #fff;
+  --surface-muted: #f7f9fc;
+  --soft-surface: #edf2f8;
+  --line: #dfe6ef;
+  --line-strong: #c5d0df;
+  --ink: #142033;
+  --muted: #56667e;
+  --subtle: #36465c;
+  --accent-surface: #edf0ff;
+  --accent-soft: #dfe4ff;
+  --accent-line: #c3ccf9;
+  --accent-border: #9ca9e5;
+  --accent-text: #4338ca;
+  --accent-solid: #4f46e5;
+  --accent-hover: #3730a3;
+  --accent-focus: #6366f1;
+  --overlay: #182033;
+  --annotation-ink: #b84821;
+}
+
+html[data-theme="dark"],
+[data-palette="dark"] {
+  color-scheme: dark;
+  --surface: #202a2e;
+  --surface-muted: #141c20;
+  --soft-surface: #29363b;
+  --line: #3b4a50;
+  --line-strong: #57676d;
+  --ink: #e4ebe5;
+  --muted: #afbfbd;
+  --subtle: #ced9d4;
+  --accent-surface: #303247;
+  --accent-soft: #3b3e55;
+  --accent-line: #565772;
+  --accent-border: #8c85aa;
+  --accent-text: #d4c7f1;
+  --accent-solid: #685992;
+  --accent-hover: #594c7e;
+  --accent-focus: #a79acb;
+  --overlay: #090d10;
+  --annotation-ink: #ffac79;
+}
+
+html[data-theme="green"],
+[data-palette="green"] {
+  color-scheme: light;
+  --surface: #f4f8f0;
+  --surface-muted: #e9f1e5;
+  --soft-surface: #e0ebda;
+  --line: #cfddc9;
+  --line-strong: #b5c9b2;
+  --ink: #22362b;
+  --muted: #526657;
+  --subtle: #3e5346;
+  --accent-surface: #e0eee8;
+  --accent-soft: #d2e6da;
+  --accent-line: #b4d1c4;
+  --accent-border: #9cbfac;
+  --accent-text: #27563f;
+  --accent-solid: #2d654c;
+  --accent-hover: #244d38;
+  --accent-focus: #42795e;
+  --overlay: #23372d;
+  --annotation-ink: #b94d2b;
+}
+
+html[data-theme="warm"],
+[data-palette="warm"] {
+  color-scheme: light;
+  --surface: #fff9ee;
+  --surface-muted: #f5eddf;
+  --soft-surface: #eee4d3;
+  --line: #e0d3be;
+  --line-strong: #cdbda2;
+  --ink: #382b22;
+  --muted: #6b594a;
+  --subtle: #514236;
+  --accent-surface: #f4e6d2;
+  --accent-soft: #efdfc7;
+  --accent-line: #dabe9d;
+  --accent-border: #cbaa85;
+  --accent-text: #704422;
+  --accent-solid: #774b2b;
+  --accent-hover: #633c24;
+  --accent-focus: #916442;
+  --overlay: #3b2a20;
+  --annotation-ink: #aa4222;
+}
+
+html[data-theme="monochrome"],
+[data-palette="monochrome"] {
+  color-scheme: light;
+  --surface: #fff;
+  --surface-muted: #f4f4f4;
+  --soft-surface: #ededed;
+  --line: #dedede;
+  --line-strong: #c5c5c5;
+  --ink: #202020;
+  --muted: #595959;
+  --subtle: #424242;
+  --accent-surface: #ededed;
+  --accent-soft: #e5e5e5;
+  --accent-line: #cecece;
+  --accent-border: #aaa;
+  --accent-text: #202020;
+  --accent-solid: #202020;
+  --accent-hover: #373737;
+  --accent-focus: #525252;
+  --overlay: #222;
+  --annotation-ink: #b34829;
+}
+
+/* Map the app's utility colors once. Feedback colors retain their meaning in each palette. */
+:root {
+  --background: var(--surface-muted);
+  --foreground: var(--ink);
+  --on-solid: #fff;
+  --color-white: var(--surface);
+  --color-slate-50: var(--surface-muted);
+  --color-slate-100: var(--soft-surface);
+  --color-slate-200: var(--line);
+  --color-slate-300: var(--line-strong);
+  --color-slate-400: var(--muted);
+  --color-slate-500: var(--muted);
+  --color-slate-600: var(--subtle);
+  --color-slate-700: var(--subtle);
+  --color-slate-800: var(--ink);
+  --color-slate-900: var(--ink);
+  --color-slate-950: var(--overlay);
+  --color-indigo-50: var(--accent-surface);
+  --color-indigo-100: var(--accent-soft);
+  --color-indigo-200: var(--accent-line);
+  --color-indigo-300: var(--accent-border);
+  --color-indigo-400: var(--accent-focus);
+  --color-indigo-500: var(--accent-focus);
+  --color-indigo-600: var(--accent-solid);
+  --color-indigo-700: var(--accent-hover);
+  --color-indigo-800: var(--accent-text);
+  --color-indigo-900: var(--accent-text);
+}
+
+.text-white {
+  color: var(--on-solid);
+}
+.border-white {
+  border-color: var(--on-solid);
+}
+html[data-theme="dark"]
+  :is(
+    .text-indigo-400,
+    .text-indigo-500,
+    .text-indigo-600,
+    .text-indigo-700,
+    .hover\:text-indigo-600:hover,
+    .first\:text-indigo-600:first-child
+  ) {
+  color: var(--accent-text);
+}
+
+html[data-theme="dark"] {
+  --color-emerald-50: #20382e;
+  --color-emerald-100: #20382e;
+  --color-emerald-200: #3d6a50;
+  --color-emerald-300: #588568;
+  --color-emerald-500: #699978;
+  --color-emerald-700: #a9d7b4;
+  --color-rose-50: #3b272b;
+  --color-rose-100: #462b32;
+  --color-rose-200: #67434d;
+  --color-rose-300: #8d5867;
+  --color-rose-400: #bd8090;
+  --color-rose-700: #ecadbb;
+  --color-amber-50: #39321f;
+  --color-amber-100: #463c25;
+  --color-amber-200: #675735;
+  --color-amber-300: #967d47;
+  --color-amber-500: #dfbb73;
+  --color-amber-800: #e1c896;
+  --color-amber-900: #e9d5ad;
+  --color-emerald-800: #c7e6d0;
+  --color-rose-500: #da9eab;
+  --color-rose-600: #ae465c;
+}
+
+dialog:modal::backdrop {
+  background: color-mix(in srgb, var(--overlay) 50%, transparent);
+}
+dialog[data-fullscreen]::backdrop {
+  background: rgb(0 0 0 / 90%);
+}
+::selection {
+  background: var(--accent-line);
+  color: var(--ink);
+}
+.passage-ink {
+  stroke: var(--annotation-ink);
+}
+
+.theme-preview {
+  flex: 1;
+  position: relative;
+  display: block;
+  min-width: 0;
+  height: 28px;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: 5px;
+  background: linear-gradient(to bottom, var(--surface) 37%, var(--line) 37% 41%, var(--surface-muted) 41%);
+}
+.theme-preview-line,
+.theme-preview-action {
+  position: absolute;
+  left: 16%;
+  border-radius: 2px;
+}
+.theme-preview-line {
+  top: 17%;
+  width: 46%;
+  height: 2px;
+  background: var(--ink);
+}
+.theme-preview-action {
+  top: 58%;
+  width: 42%;
+  height: 6px;
+  background: var(--accent-solid);
+}
+
+.display-settings {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+.session-topline .display-settings > .floating-settings > .settings-toggle {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+}
+@media (max-width: 1023px) {
+  html[lang="en"] .answer-actions button {
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+  html[lang="en"] .favorite-preview {
+    font-size: 12px;
+  }
+}

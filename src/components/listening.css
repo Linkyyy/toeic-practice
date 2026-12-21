@@ -1,0 +1,292 @@
+.listen-panel {
+  --listen-accent: var(--accent-text, var(--primary));
+  --listen-soft: var(--accent-surface, var(--soft));
+  --listen-action: var(--accent-solid, var(--primary));
+  width: 100%;
+  min-width: 0;
+  container-type: inline-size;
+  color: var(--ink, var(--text));
+}
+.listen-panel button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: 0;
+  padding: 0;
+  border-radius: 8px;
+  min-height: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.listen-panel button:disabled {
+  opacity: 0.5;
+  cursor: progress;
+}
+.listen-panel .listen-photo {
+  display: block;
+  position: relative;
+  margin: 0 auto 12px;
+  max-width: 100%;
+}
+.listen-photo img,
+.listen-lightbox img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: min(36dvh, 340px);
+  object-fit: contain;
+  border-radius: 12px;
+}
+.listen-photo svg,
+.listen-panel .listen-lightbox button {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  background: #111a;
+  color: white;
+  border-radius: 8px;
+  padding: 6px;
+  box-sizing: content-box;
+}
+.listen-panel .listen-lightbox {
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-width: 96vw;
+  max-height: 96dvh;
+}
+.listen-lightbox::backdrop {
+  background: #080c18dc;
+}
+.listen-lightbox img {
+  max-height: 95dvh;
+}
+.listen-panel .listen-lightbox button {
+  top: 8px;
+  bottom: auto;
+  padding: 8px;
+}
+
+.listen-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface-muted, var(--soft));
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.2;
+}
+.listen-controls button {
+  flex: none;
+  width: 34px;
+  height: 34px;
+}
+.listen-controls .listen-toggle {
+  border-radius: 50%;
+  color: white;
+  background: var(--listen-action);
+}
+.listen-controls input[type="range"] {
+  display: block;
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  margin: 0;
+  height: 34px;
+  padding: 0;
+  accent-color: var(--listen-action);
+  cursor: pointer;
+}
+.listen-controls span {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  margin-inline: 4px;
+}
+.listen-controls select {
+  width: auto;
+  min-width: 0;
+  max-width: 72px;
+  height: 34px;
+  min-height: 0;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.listen-notice {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+  margin: 8px 0;
+}
+
+.listen-transcript {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface);
+  margin-top: 12px;
+}
+.listen-transcript-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 6px 10px;
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 600;
+}
+.listen-transcript-header > button {
+  height: 32px;
+  gap: 5px;
+}
+.listen-transcript-header button[aria-expanded="false"] svg {
+  transform: rotate(-90deg);
+}
+.listen-transcript-header small {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.listen-transcript-header div {
+  padding: 2px;
+  background: var(--surface-muted, var(--soft));
+  color: var(--muted);
+  border-radius: 9px;
+  font-size: 12px;
+}
+.listen-transcript-header div button {
+  padding: 5px 10px;
+  height: 28px;
+}
+.listen-transcript-header [aria-pressed="true"] {
+  background: var(--listen-action);
+  color: white;
+}
+.listen-lines {
+  position: relative;
+  font-size: var(--font-q, 1rem);
+  overflow-y: auto;
+  max-height: min(32dvh, 320px);
+  padding: 6px;
+  border-top: 1px solid var(--line);
+}
+.listen-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+}
+.listen-panel .listen-line .listen-zh {
+  color: var(--muted);
+  font-size: 12px;
+  width: 30px;
+  height: 34px;
+}
+.listen-panel .listen-line .listen-zh[aria-expanded="true"] {
+  color: var(--listen-accent);
+  font-weight: 600;
+}
+.listen-line p {
+  margin: 0 0 4px;
+  padding: 4px 10px 4px 44px;
+  font-size: 0.9em;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.listen-panel .listen-line button[aria-current] {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  align-items: baseline;
+  width: 100%;
+  padding: 7px 10px;
+  text-align: left;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.listen-lines [data-speaker] {
+  text-align: center;
+  padding: 6px 0;
+  margin: -6px 0;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 12px;
+}
+.listen-lines [data-lookup] {
+  user-select: text;
+  -webkit-user-select: text;
+}
+.listen-lines [data-speaker="W"] {
+  color: color-mix(in srgb, var(--muted), #ce5688 50%);
+}
+.listen-lines [data-speaker="M"] {
+  color: color-mix(in srgb, var(--muted), #288eca 50%);
+}
+.listen-panel .listen-lines [aria-current="true"] {
+  color: var(--listen-accent);
+  background-color: var(--listen-soft);
+  box-shadow: inset 3px 0 0 var(--listen-action);
+}
+.listen-translation {
+  padding: 9px 12px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.listen-translation summary {
+  color: var(--listen-accent);
+  cursor: pointer;
+}
+.listen-translation p {
+  margin: 6px 0 0;
+}
+@media (hover: hover) {
+  .listen-lines button:hover,
+  .listen-controls button:not(.listen-toggle):hover {
+    background: var(--listen-soft);
+    color: var(--listen-accent);
+  }
+}
+@container (max-width: 380px) {
+  .listen-controls {
+    gap: 3px;
+    padding: 5px 6px;
+    font-size: 12px;
+  }
+  .listen-controls button {
+    width: 31px;
+    height: 31px;
+  }
+  .listen-controls span {
+    margin: 0 2px;
+  }
+  .listen-transcript-header {
+    padding: 5px 6px;
+    font-size: 13px;
+  }
+  .listen-transcript-header div button {
+    padding: 4px 8px;
+  }
+  .listen-line p {
+    padding-left: 38px;
+  }
+  .listen-panel .listen-line button[aria-current] {
+    padding-inline: 7px;
+    grid-template-columns: 31px 1fr;
+  }
+}

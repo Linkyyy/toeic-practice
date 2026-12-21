@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 260" fill="none">
+<defs>
+ <linearGradient id="band" x2=".9" y2=".6"><stop stop-color="#878cff"/><stop offset=".55" stop-color="#6256ed"/><stop offset="1" stop-color="#392fb5"/></linearGradient>
+ <linearGradient id="cups" x2=".9" y2=".3"><stop stop-color="#a99aff"/><stop offset=".5" stop-color="#8171fd"/><stop offset="1" stop-color="#6353e5"/></linearGradient>
+ <linearGradient id="book" x2="0" y2="1"><stop stop-color="#726afa"/><stop offset="1" stop-color="#473ad1"/></linearGradient>
+ <linearGradient id="paper" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f9f9ff"/></linearGradient>
+ <linearGradient id="mint" x2="1" y2=".5"><stop stop-color="#42c9af"/><stop offset="1" stop-color="#73ddc9"/></linearGradient>
+ <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#9e9bf8"/></pattern>
+</defs>
+<ellipse cx="255" cy="237" rx="180" ry="10" fill="#958ee7" opacity=".25"/>
+<circle cx="266" cy="168" r="153" fill="#fff" opacity=".3"/>
+<path d="M-5 154C15 52 95 72 77 106S12 99 112 53C184 20 252 45 307 57S445 72 481 157" stroke="#a3a2ef" stroke-width="1.7" stroke-dasharray="5 6"/>
+<path d="M370 107h81v73h-81z" fill="url(#dots)" opacity=".65"/>
+<path d="M99 57c13-2 14-4 16-19 2 15 4 17 16 19-12 2-14 5-16 19-2-14-3-17-16-19Z" fill="#f7b342"/>
+<path d="M386 46c11-2 13-4 15-16 1 12 4 14 14 16-10 2-13 5-14 16-2-11-4-14-15-16Z" fill="#7970ed"/>
+<path d="M31 191c8-1 10-4 11-13 1 9 3 12 11 13-8 1-10 3-11 12-1-9-3-11-11-12Z" fill="#7c72ec"/>
+<circle cx="65" cy="142" r="5" fill="#3dc8ab"/><circle cx="451" cy="82" r="5" stroke="#a096fd" stroke-width="3"/>
+<!-- Examination sheet -->
+<g transform="rotate(11 299 120)">
+ <rect x="235" y="28" width="133" height="176" rx="10" fill="#928bdc"/>
+ <rect x="231" y="24" width="133" height="176" rx="10" fill="url(#paper)" stroke="#c1befa" stroke-width="2"/>
+ <rect x="255" y="41" width="81" height="7" rx="3.5" fill="#786df0"/>
+ <path stroke="#e2e3fd" stroke-width="3" d="M249 60h97"/>
+ <g stroke-width="5" stroke-linecap="round" stroke="#c9ccf2"><path d="M278 79h51m-51 25h62m-62 25h46m-46 25h58"/></g>
+ <g fill="#dbf7f0" stroke="#5bc7ad" stroke-width="1.5"><circle cx="259" cy="79" r="8"/><circle cx="259" cy="104" r="8"/><circle cx="259" cy="129" r="8"/></g>
+ <path d="m255 78 4 4 8-10m-12 31 4 4 8-10m-12 31 4 4 8-10" stroke="#14aa8e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<!-- Pair of textbooks -->
+<path d="M155 205h231q-10 14 0 30H146z" fill="url(#paper)"/>
+<path d="M165 201h220q6 0 5 5H225q-12 13 0 26h165q5 3 0 7H162q-19 0-19-19 0-19 22-19" fill="url(#book)"/>
+<path d="M237 216h144m-142 8h143" stroke="#d5d4f4" stroke-width="2"/>
+<path d="M206 175h149v27H206z" fill="white"/>
+<path d="M199 169h151q16 0 16 18t-16 18H193v-6h105q12-12 0-24h-99z" fill="url(#mint)"/>
+<path d="M192 183h106m-103 8h104" stroke="#cce6ec" stroke-width="2"/>
+<path d="M268 184h17v29l-8-5-9 5Z" fill="#ff9a56"/>
+<!-- Headphones -->
+<g transform="rotate(-15 167 138)">
+ <path d="M85 152v-28C85 7 248 7 248 124v33" stroke="#352a89" stroke-width="20" stroke-linecap="round"/>
+ <path d="M81 144v-25c0-117 163-117 163 0v37" stroke="url(#band)" stroke-width="18" stroke-linecap="round"/>
+ <path d="M75 124c0-127 173-125 175-5" stroke="#aba4ff" stroke-width="3" stroke-linecap="round"/>
+ <path d="M81 123v50m164-50v48" stroke="#d7d6fa" stroke-width="12"/>
+ <rect x="201" y="132" width="42" height="85" rx="19" fill="#2f287b"/>
+ <rect x="214" y="132" width="37" height="85" rx="18" fill="#483ca6"/>
+ <rect x="226" y="137" width="35" height="74" rx="17" fill="url(#cups)"/>
+ <path d="M238 152v44" stroke="#5944bd" stroke-width="5" stroke-linecap="round"/>
+ <rect x="102" y="132" width="32" height="85" rx="16" fill="#302775"/>
+ <rect x="89" y="130" width="38" height="88" rx="18" fill="#413592"/>
+ <rect x="65" y="134" width="48" height="80" rx="20" fill="url(#band)"/>
+ <rect x="60" y="138" width="40" height="70" rx="19" fill="url(#cups)"/>
+ <path d="M67 158q2-11 13-13" stroke="#cbc5ff" stroke-linecap="round" stroke-width="3"/>
+ <rect x="72" y="157" width="16" height="33" rx="8" fill="#6451d8"/>
+</g>
+<!-- Pencil -->
+<g transform="rotate(34 379 163)">
+ <path d="M370 85h18v151l-9 23-9-23z" fill="#f6a038"/>
+ <path d="M370 89h9v147h-9z" fill="#ffda80"/>
+ <rect x="370" y="79" width="18" height="17" rx="5" fill="#fd8674"/>
+ <rect x="370" y="91" width="18" height="7" fill="#fff"/>
+ <path d="m370 236 5-3 5 3 4-3 4 3-9 23z" fill="#ffe0b8"/>
+ <path d="m375 249 4 10 4-10z" fill="#343068"/>
+</g>
+</svg>

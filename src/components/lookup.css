@@ -1,0 +1,71 @@
+[data-lookup] {
+  user-select: text;
+  -webkit-user-select: text;
+}
+[data-drawing] [data-lookup] {
+  user-select: none;
+  -webkit-user-select: none;
+}
+.lookup-word {
+  z-index: 1100;
+  position: fixed;
+  width: max-content;
+  max-width: min(320px, calc(100vw - 24px));
+  max-height: 52dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-radius: 14px;
+  padding: 14px 16px 8px;
+  border: 1px solid var(--line);
+  color: var(--text);
+  background: var(--surface);
+  box-shadow: 0 10px 32px rgb(18 26 62 / 15%);
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.lookup-word > .icon-btn {
+  float: right;
+  margin: -6px -6px 0 12px;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+}
+.lookup-word strong {
+  font-size: 17px;
+}
+.lookup-word small {
+  color: var(--muted);
+  margin-left: 8px;
+  font-size: 13px;
+}
+.lookup-word > div {
+  margin-top: 6px;
+  clear: both;
+}
+.lookup-word p {
+  margin: 0;
+}
+.lookup-word .lookup-source {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+  margin-top: 6px;
+}
+.lookup-word .lookup-source span {
+  color: var(--muted);
+  font-size: 11px;
+}
+.lookup-word a {
+  min-height: 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 13px;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}

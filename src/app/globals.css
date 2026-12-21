@@ -921,6 +921,86 @@ button.chosen {
     width: 16px;
   }
 }
+/* Keep both groups in view. Unusually large text can still scroll inside the dialog. */
+.sheet:has(.prefs) {
+  max-height: calc(100dvh - 16px - env(safe-area-inset-top));
+  scrollbar-width: none;
+}
+.sheet:has(.prefs)::-webkit-scrollbar {
+  display: none;
+}
+@media (min-width: 560px) {
+  .sheet:has(.prefs) {
+    width: min(824px, 96vw);
+    margin: auto;
+    border-radius: 22px;
+  }
+  .prefs {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    --prefs-gap: clamp(12px, 2.5vw, 24px);
+    column-gap: calc(2 * var(--prefs-gap));
+  }
+  .prefs-appearance {
+    grid-row: 1 / 3;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+  .prefs-appearance::after {
+    content: "";
+    position: absolute;
+    right: calc(-1 * var(--prefs-gap));
+    inset-block: 0;
+    border-right: 1px solid var(--line);
+  }
+  .prefs .font-row {
+    margin-top: auto;
+    border-top: 1px solid var(--line);
+    padding-top: 12px;
+  }
+}
+@media (max-width: 559px) and (max-height: 780px), (max-height: 480px) {
+  .sheet:has(.prefs) .dialog-head {
+    padding: 7px 0;
+  }
+  .sheet:has(.prefs) .dialog-inner {
+    padding-bottom: max(10px, env(safe-area-inset-bottom));
+  }
+  .prefs :is(.setting-row, .font-row, .help-link) {
+    min-height: clamp(34px, 6dvh, 44px);
+    padding-top: 0;
+  }
+  .prefs small {
+    margin-bottom: 5px;
+    line-height: 1.4;
+  }
+  .prefs h4,
+  .theme-grid {
+    margin-bottom: 6px;
+  }
+  .theme-grid button {
+    padding-block: 5px;
+  }
+  .theme-preview {
+    max-width: clamp(68px, 22dvh - 60px, 112px);
+    margin-bottom: 4px;
+  }
+}
+@media (min-width: 560px) and (max-height: 400px) {
+  .prefs-appearance {
+    grid-row: 1;
+  }
+  .prefs-appearance h4 {
+    display: none;
+  }
+  .prefs-options {
+    grid-area: 1 / 2 / 3 / 3;
+  }
+  .prefs .font-row {
+    border-top: 0;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *:before,

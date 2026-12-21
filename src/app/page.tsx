@@ -59,45 +59,49 @@ function Settings({
   const patch = (p: Partial<Preferences>) => update({ ...prefs, ...p });
   return (
     <div className="prefs">
-      <h4>主题</h4>
-      <div className="theme-grid">
-        {themeOptions.map(([key, name]) => (
-          <button
-            className={prefs.theme === key ? "chosen" : ""}
-            onClick={() => patch({ theme: key })}
-            key={key}
-          >
-            <span data-palette={key} className="theme-preview">
-              <i className="theme-preview-line" />
-              <i className="theme-preview-action" />
-            </span>
-            {name}
-          </button>
-        ))}
+      <div className="prefs-appearance">
+        <h4>主题</h4>
+        <div className="theme-grid" role="group" aria-label="主题">
+          {themeOptions.map(([key, name]) => (
+            <button
+              className={prefs.theme === key ? "chosen" : ""}
+              onClick={() => patch({ theme: key })}
+              key={key}
+            >
+              <span data-palette={key} className="theme-preview">
+                <i className="theme-preview-line" />
+                <i className="theme-preview-action" />
+              </span>
+              {name}
+            </button>
+          ))}
+        </div>
+        <div className="font-row">
+          题目字号
+          <input
+            type="range"
+            min={14}
+            max={26}
+            value={prefs.fontSize}
+            onChange={(e) => patch({ fontSize: Number(e.target.value) })}
+            aria-label="题目字号"
+          />
+          {prefs.fontSize}px
+        </div>
       </div>
-      <div className="font-row">
-        题目字号
-        <input
-          type="range"
-          min={14}
-          max={26}
-          value={prefs.fontSize}
-          onChange={(e) => patch({ fontSize: Number(e.target.value) })}
-          aria-label="题目字号"
+      <div className="prefs-options">
+        <Switch label="允许左右滑动切题" checked={prefs.swipe} onChange={(swipe) => patch({ swipe })} />
+        <Switch label="自动播放听力" checked={prefs.autoplay} onChange={(autoplay) => patch({ autoplay })} />
+        <Switch label="显示画笔" checked={prefs.pen} onChange={(pen) => patch({ pen })} />
+        <Switch label="启用英文查词" checked={prefs.lookup} onChange={(lookup) => patch({ lookup })} />
+        <small>查看解析时，电脑划词，手机轻点单词。</small>
+        <Switch
+          label="打乱可随机排序的选项"
+          checked={prefs.shuffle}
+          onChange={(shuffle) => patch({ shuffle })}
         />
-        {prefs.fontSize}px
+        <small>仅限新练习，录音选项、位置题和整套阅读卷除外。</small>
       </div>
-      <Switch label="允许左右滑动切题" checked={prefs.swipe} onChange={(swipe) => patch({ swipe })} />
-      <Switch label="自动播放听力" checked={prefs.autoplay} onChange={(autoplay) => patch({ autoplay })} />
-      <Switch label="显示画笔" checked={prefs.pen} onChange={(pen) => patch({ pen })} />
-      <Switch label="启用英文查词" checked={prefs.lookup} onChange={(lookup) => patch({ lookup })} />
-      <small>查看解析时，电脑划词查询，手机轻点单词。</small>
-      <Switch
-        label="打乱可随机排序的选项"
-        checked={prefs.shuffle}
-        onChange={(shuffle) => patch({ shuffle })}
-      />
-      <small>新练习生效。保留录音选项、位置题和整套阅读卷的原始顺序。</small>
       <button className="help-link" onClick={help}>
         说明与帮助
         <ChevronRight size={16} />

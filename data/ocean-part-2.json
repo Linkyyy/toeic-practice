@@ -1,0 +1,4149 @@
+[
+  {
+    "id": "ocean:P2-001",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ms. Park from the sales department."
+      },
+      {
+        "id": "B",
+        "text": "It starts at ten."
+      },
+      {
+        "id": "C",
+        "text": "In the main auditorium."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "问 Who，应回答人。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "谁将负责这场简报？",
+    "audioText": "Who will lead the presentation?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "谁将负责这场简报？",
+    "answerTranslation": "销售部的 Park 女士。"
+  },
+  {
+    "id": "ocean:P2-002",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "On the top shelf beside the printer."
+      },
+      {
+        "id": "B",
+        "text": "Yes, I signed them."
+      },
+      {
+        "id": "C",
+        "text": "About twenty pages."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "问 Where，应回答地点。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "你把已签署的合约放在哪里？",
+    "audioText": "Where did you put the signed contracts?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "你把已签署的合约放在哪里？",
+    "answerTranslation": "放在打印机旁边的最上层架子上。"
+  },
+  {
+    "id": "ocean:P2-003",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sometime before noon."
+      },
+      {
+        "id": "B",
+        "text": "They repaired the elevator."
+      },
+      {
+        "id": "C",
+        "text": "At the loading dock."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "问 When，应回答时间。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "维修人员预计何时抵达？",
+    "audioText": "When is the maintenance crew expected to arrive?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "维修人员预计何时抵达？",
+    "answerTranslation": "中午以前的某个时间。"
+  },
+  {
+    "id": "ocean:P2-004",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The director's flight was delayed."
+      },
+      {
+        "id": "B",
+        "text": "In Conference Room B."
+      },
+      {
+        "id": "C",
+        "text": "For about an hour."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "问 Why，应回答原因。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "会议为什么延期？",
+    "audioText": "Why was the meeting postponed?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "会议为什么延期？",
+    "answerTranslation": "主管的班机延误了。"
+  },
+  {
+    "id": "ocean:P2-005",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Once every three months."
+      },
+      {
+        "id": "B",
+        "text": "By a certified technician."
+      },
+      {
+        "id": "C",
+        "text": "The inspection was thorough."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "How often 问频率。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "这套设备多久检查一次？",
+    "audioText": "How often is the equipment inspected?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "这套设备多久检查一次？",
+    "answerTranslation": "每三个月一次。"
+  },
+  {
+    "id": "ocean:P2-006",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Not at all. I'll send it right away."
+      },
+      {
+        "id": "B",
+        "text": "Yes, the schedule changed."
+      },
+      {
+        "id": "C",
+        "text": "It was revised yesterday."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Would you mind...? 接受请求可回答 Not at all。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "可以麻烦你把修订后的时程寄给我吗？",
+    "audioText": "Would you mind sending me the revised schedule?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "可以麻烦你把修订后的时程寄给我吗？",
+    "answerTranslation": "当然不介意，我会立刻寄出。"
+  },
+  {
+    "id": "ocean:P2-007",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, the printer stopped working."
+      },
+      {
+        "id": "B",
+        "text": "They were very expensive."
+      },
+      {
+        "id": "C",
+        "text": "At the post office."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "否定疑问句仍依事实回答；此处说明尚未寄出的原因。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "那些发票还没寄出去吗？",
+    "audioText": "Haven't the invoices been mailed yet?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "那些发票还没寄出去吗？",
+    "answerTranslation": "还没，因为打印机故障了。"
+  },
+  {
+    "id": "ocean:P2-008",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Certainly. What time would you prefer?"
+      },
+      {
+        "id": "B",
+        "text": "The table is made of wood."
+      },
+      {
+        "id": "C",
+        "text": "Six people attended yesterday."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "对请求最自然的回应是答应并确认时间。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "你可以帮今晚六个人订位吗？",
+    "audioText": "Could you reserve a table for six tonight?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "你可以帮今晚六个人订位吗？",
+    "answerTranslation": "当然，你希望几点？"
+  },
+  {
+    "id": "ocean:P2-009",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The expressway is usually faster."
+      },
+      {
+        "id": "B",
+        "text": "Our flight leaves at seven."
+      },
+      {
+        "id": "C",
+        "text": "I took a taxi yesterday."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Which route 问路线选择。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我们去机场应该走哪条路？",
+    "audioText": "Which route should we take to the airport?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "我们去机场应该走哪条路？",
+    "answerTranslation": "高速公路通常比较快。"
+  },
+  {
+    "id": "ocean:P2-010",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "It closes at eight, so we still have time."
+      },
+      {
+        "id": "B",
+        "text": "The sandwiches are on the counter."
+      },
+      {
+        "id": "C",
+        "text": "I opened the window."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "回答营业状态并提供时间。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "你知道员工餐厅是否还在营业吗？",
+    "audioText": "Do you know whether the cafeteria is still open?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "你知道员工餐厅是否还在营业吗？",
+    "answerTranslation": "它八点关门，所以我们还有时间。"
+  },
+  {
+    "id": "ocean:P2-011",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "That sounds like a good idea."
+      },
+      {
+        "id": "B",
+        "text": "The proposal was approved."
+      },
+      {
+        "id": "C",
+        "text": "Lunch is included."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Why don't we...? 是提议。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我们何不午餐后再审查提案？",
+    "audioText": "Why don't we review the proposal after lunch?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "我们何不午餐后再审查提案？",
+    "answerTranslation": "听起来是个好主意。"
+  },
+  {
+    "id": "ocean:P2-012",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Twenty should be enough."
+      },
+      {
+        "id": "B",
+        "text": "The copier is downstairs."
+      },
+      {
+        "id": "C",
+        "text": "I copied it this morning."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "How many 问数量。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "这份报告需要几份副本？",
+    "audioText": "How many copies of the report do we need?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "这份报告需要几份副本？",
+    "answerTranslation": "二十份应该就够了。"
+  },
+  {
+    "id": "ocean:P2-013",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, he has another appointment."
+      },
+      {
+        "id": "B",
+        "text": "The trade show was successful."
+      },
+      {
+        "id": "C",
+        "text": "He works in marketing."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "依事实回答否定疑问句。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "Gomez 先生不是要参加商展吗？",
+    "audioText": "Isn't Mr. Gomez attending the trade show?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "Gomez 先生不是要参加商展吗？",
+    "answerTranslation": "没有，他另有约会。"
+  },
+  {
+    "id": "ocean:P2-014",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "I think it belongs to Ms. Lee."
+      },
+      {
+        "id": "B",
+        "text": "It's raining heavily."
+      },
+      {
+        "id": "C",
+        "text": "The door is locked."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Whose 问所有人。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "门边这把雨伞是谁的？",
+    "audioText": "Whose umbrella is this by the door?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "门边这把雨伞是谁的？",
+    "answerTranslation": "我想它是 Lee 女士的。"
+  },
+  {
+    "id": "ocean:P2-015",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "I'll check what is available."
+      },
+      {
+        "id": "B",
+        "text": "The flight was canceled."
+      },
+      {
+        "id": "C",
+        "text": "The aisle is narrow."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "服务情境中应确认座位供应状况。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "可以给我一个走道座位吗？",
+    "audioText": "Could I get an aisle seat, please?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "可以给我一个走道座位吗？",
+    "answerTranslation": "我来查看看目前有哪些座位。"
+  },
+  {
+    "id": "ocean:P2-016",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "It's much easier to move around now."
+      },
+      {
+        "id": "B",
+        "text": "The office moved last month."
+      },
+      {
+        "id": "C",
+        "text": "On the third floor."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "What do you think of...? 问意见。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "你觉得新的办公室配置如何？",
+    "audioText": "What do you think of the new office layout?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "你觉得新的办公室配置如何？",
+    "answerTranslation": "现在走动方便多了。"
+  },
+  {
+    "id": "ocean:P2-017",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "It's printed on the last page."
+      },
+      {
+        "id": "B",
+        "text": "The warranty lasts two years."
+      },
+      {
+        "id": "C",
+        "text": "I bought it online."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "问位置，回答在最后一页。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "我在哪里可以找到保固信息？",
+    "audioText": "Where can I find the warranty information?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "我在哪里可以找到保固信息？",
+    "answerTranslation": "它印在最后一页。"
+  },
+  {
+    "id": "ocean:P2-018",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Call now, in case the office closes early."
+      },
+      {
+        "id": "B",
+        "text": "The supplier called yesterday."
+      },
+      {
+        "id": "C",
+        "text": "Tomorrow is a holiday."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "选择问句应直接给建议。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我应该现在打给供应商，还是等到明天？",
+    "audioText": "Should I call the supplier now or wait until tomorrow?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "我应该现在打给供应商，还是等到明天？",
+    "answerTranslation": "现在就打，以免办公室提早关门。"
+  },
+  {
+    "id": "ocean:P2-019",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "It went better than I expected."
+      },
+      {
+        "id": "B",
+        "text": "At the corporate office."
+      },
+      {
+        "id": "C",
+        "text": "The interviewer arrived early."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "How was...? 问经验或感受。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "你今天早上的面试如何？",
+    "audioText": "How was your interview this morning?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "你今天早上的面试如何？",
+    "answerTranslation": "比我预期的顺利。"
+  },
+  {
+    "id": "ocean:P2-020",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Not yet, but they expect to finish today."
+      },
+      {
+        "id": "B",
+        "text": "The budget meeting is upstairs."
+      },
+      {
+        "id": "C",
+        "text": "Yes, it was very costly."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "现在完成式 Yes/No 问句，回答目前状态。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "财务部已经核准预算了吗？",
+    "audioText": "Has the finance department approved the budget?",
+    "tags": [
+      "listening",
+      "response"
+    ],
+    "audioTranslation": "财务部已经核准预算了吗？",
+    "answerTranslation": "还没，不过他们预计今天完成。"
+  },
+  {
+    "id": "ocean:P2-021",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Early next month."
+      },
+      {
+        "id": "B",
+        "text": "At the front desk."
+      },
+      {
+        "id": "C",
+        "text": "It has a blue cover."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "When 问时间，应回答下个月初。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "新目录何时可以取得？",
+    "audioText": "When will the new catalog be available?",
+    "audioTranslation": "新目录何时可以取得？",
+    "answerTranslation": "下个月初。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-022",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, that would be helpful."
+      },
+      {
+        "id": "B",
+        "text": "The copier was repaired."
+      },
+      {
+        "id": "C",
+        "text": "I paid by credit card."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Would you like me to...? 是主动提供协助，最自然的是接受或婉拒。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "需要我影印一份收据吗？",
+    "audioText": "Would you like me to make a copy of the receipt?",
+    "audioTranslation": "需要我影印一份收据吗？",
+    "answerTranslation": "好的，那会很有帮助。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-023",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, the replacement hasn't arrived yet."
+      },
+      {
+        "id": "B",
+        "text": "The part costs thirty dollars."
+      },
+      {
+        "id": "C",
+        "text": "Yesterday was very busy."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "否定疑问句仍依事实回答；此处说明尚未更换的原因。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "技术人员昨天不是已经更换这个零件了吗？",
+    "audioText": "Didn't the technician replace this part yesterday?",
+    "audioTranslation": "技术人员昨天不是已经更换这个零件了吗？",
+    "answerTranslation": "没有，替换零件还没送到。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-024",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Someone in the accounting department."
+      },
+      {
+        "id": "B",
+        "text": "For a three-day trip."
+      },
+      {
+        "id": "C",
+        "text": "The ticket was refundable."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Who 问联络对象。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "关于差旅费报销，我应该联络谁？",
+    "audioText": "Who should I contact about my travel reimbursement?",
+    "audioTranslation": "关于差旅费报销，我应该联络谁？",
+    "answerTranslation": "会计部门的人。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-025",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "That might attract more customers."
+      },
+      {
+        "id": "B",
+        "text": "The entrance closes at nine."
+      },
+      {
+        "id": "C",
+        "text": "The display was expensive."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Why don't we...? 是建议，应回应是否同意。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我们何不把展示架移到入口附近？",
+    "audioText": "Why don't we move the display closer to the entrance?",
+    "audioTranslation": "我们何不把展示架移到入口附近？",
+    "answerTranslation": "那可能会吸引更多顾客。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-026",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "About forty-five minutes."
+      },
+      {
+        "id": "B",
+        "text": "On every office computer."
+      },
+      {
+        "id": "C",
+        "text": "The installer is experienced."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "How long 问持续时间。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "软件安装需要多久？",
+    "audioText": "How long will the software installation take?",
+    "audioTranslation": "软件安装需要多久？",
+    "answerTranslation": "大约四十五分钟。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-027",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the auditorium on the first floor."
+      },
+      {
+        "id": "B",
+        "text": "It begins after lunch."
+      },
+      {
+        "id": "C",
+        "text": "The new employees attended."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "where 问地点。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "你可以告诉我新人说明会在哪里举行吗？",
+    "audioText": "Could you tell me where the orientation is being held?",
+    "audioTranslation": "你可以告诉我新人说明会在哪里举行吗？",
+    "answerTranslation": "在一楼的礼堂。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-028",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, I'll add it to the supply order."
+      },
+      {
+        "id": "B",
+        "text": "The holiday lasts three days."
+      },
+      {
+        "id": "C",
+        "text": "The printer is near my desk."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Shouldn't we...? 带有建议意味，最自然的是同意并采取行动。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我们不是应该在假日前多订一些影印纸吗？",
+    "audioText": "Shouldn't we order more printer paper before the holiday?",
+    "audioTranslation": "我们不是应该在假日前多订一些影印纸吗？",
+    "answerTranslation": "是的，我会把它加进用品订单。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-029",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The one who worked in Toronto."
+      },
+      {
+        "id": "B",
+        "text": "At the interview tomorrow."
+      },
+      {
+        "id": "C",
+        "text": "About six years ago."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Which candidate 问特定候选人。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "哪位候选人的管理经验最丰富？",
+    "audioText": "Which candidate has the most management experience?",
+    "audioTranslation": "哪位候选人的管理经验最丰富？",
+    "answerTranslation": "那位曾在多伦多工作的人。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-030",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Not yet, so I sent another e-mail."
+      },
+      {
+        "id": "B",
+        "text": "The delivery truck is outside."
+      },
+      {
+        "id": "C",
+        "text": "Yes, the package is heavy."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "现在完成式问目前是否已完成；回答尚未并说明后续行动。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "顾客已经确认送货地址了吗？",
+    "audioText": "Has the customer confirmed the delivery address?",
+    "audioTranslation": "顾客已经确认送货地址了吗？",
+    "answerTranslation": "还没，所以我又寄了一封电子邮件。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-031",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the tray beside my desk."
+      },
+      {
+        "id": "B",
+        "text": "They were completed yesterday."
+      },
+      {
+        "id": "C",
+        "text": "About five pages."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Where 问放置地点。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "我应该把填好的表格放在哪里？",
+    "audioText": "Where should I leave the completed forms?",
+    "audioTranslation": "我应该把填好的表格放在哪里？",
+    "answerTranslation": "放在我桌边的文件盘里。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-032",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "I can ask the project manager."
+      },
+      {
+        "id": "B",
+        "text": "The deadline was printed clearly."
+      },
+      {
+        "id": "C",
+        "text": "We submitted three copies."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "对能否延期的询问，最自然的回应是表示会向负责人确认。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "有可能延长截止期限吗？",
+    "audioText": "Would it be possible to extend the deadline?",
+    "audioTranslation": "有可能延长截止期限吗？",
+    "answerTranslation": "我可以询问专案经理。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-033",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The finance director did."
+      },
+      {
+        "id": "B",
+        "text": "It was revised twice."
+      },
+      {
+        "id": "C",
+        "text": "For the online campaign."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Who 问执行核准的人。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "谁核准了修订后的广告预算？",
+    "audioText": "Who approved the revised advertising budget?",
+    "audioTranslation": "谁核准了修订后的广告预算？",
+    "answerTranslation": "财务主管核准的。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-034",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The supplier shipped it to the wrong address."
+      },
+      {
+        "id": "B",
+        "text": "It fits this machine."
+      },
+      {
+        "id": "C",
+        "text": "We ordered two parts."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Why 问尚未抵达的原因。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "替换零件为什么还没到？",
+    "audioText": "Why hasn't the replacement part arrived?",
+    "audioTranslation": "替换零件为什么还没到？",
+    "answerTranslation": "供应商把它寄到错误地址了。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-035",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "An additional twelve dollars."
+      },
+      {
+        "id": "B",
+        "text": "It arrives tomorrow morning."
+      },
+      {
+        "id": "C",
+        "text": "At the service counter."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "How much 问价格。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "快速配送服务要多少钱？",
+    "audioText": "How much does the express delivery service cost?",
+    "audioTranslation": "快速配送服务要多少钱？",
+    "answerTranslation": "另外加收十二美元。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-036",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, if we start before lunch."
+      },
+      {
+        "id": "B",
+        "text": "The contract has ten pages."
+      },
+      {
+        "id": "C",
+        "text": "I reviewed the schedule."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Yes/No 问时间是否足够，回答条件最自然。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "今天有足够时间审查合约吗？",
+    "audioText": "Is there enough time to review the contract today?",
+    "audioTranslation": "今天有足够时间审查合约吗？",
+    "answerTranslation": "有，只要我们午餐前开始。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-037",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "I tried, but it was already booked."
+      },
+      {
+        "id": "B",
+        "text": "The conference lasted two hours."
+      },
+      {
+        "id": "C",
+        "text": "The room is on the fifth floor."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "否定疑问句依事实回答，并说明没有订到的原因。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "你不是已经预订会议室了吗？",
+    "audioText": "Didn't you reserve the conference room?",
+    "audioTranslation": "你不是已经预订会议室了吗？",
+    "answerTranslation": "我试过了，但它已经被订走了。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-038",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "On the first Monday in June."
+      },
+      {
+        "id": "B",
+        "text": "In the human resources office."
+      },
+      {
+        "id": "C",
+        "text": "There are four interns."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "When 问开始日期。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "新实习生什么时候开始上班？",
+    "audioText": "When are the new interns starting?",
+    "audioTranslation": "新实习生什么时候开始上班？",
+    "answerTranslation": "六月的第一个星期一。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-039",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thanks, that would be useful."
+      },
+      {
+        "id": "B",
+        "text": "Prices rose last month."
+      },
+      {
+        "id": "C",
+        "text": "The list is alphabetical."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Why don't I...? 在此表示主动提议协助，应接受或婉拒。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我把更新后的价目表寄给你好吗？",
+    "audioText": "Why don't I send you the updated price list?",
+    "audioTranslation": "我把更新后的价目表寄给你好吗？",
+    "answerTranslation": "谢谢，那会很有用。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-040",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The one on the far left."
+      },
+      {
+        "id": "B",
+        "text": "At seven o'clock."
+      },
+      {
+        "id": "C",
+        "text": "The restaurant is crowded."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Which elevator 问特定电梯。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "哪一部电梯会到顶楼餐厅？",
+    "audioText": "Which elevator goes to the rooftop restaurant?",
+    "audioTranslation": "哪一部电梯会到顶楼餐厅？",
+    "answerTranslation": "最左边那一部。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-041",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sure, I'll call this afternoon."
+      },
+      {
+        "id": "B",
+        "text": "The proposal is well written."
+      },
+      {
+        "id": "C",
+        "text": "We received two packages."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Could you...? 是请求，应承诺采取行动。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "你可以确认客户是否收到我们的提案吗？",
+    "audioText": "Could you check whether the client received our proposal?",
+    "audioTranslation": "你可以确认客户是否收到我们的提案吗？",
+    "answerTranslation": "可以，我今天下午会打电话。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-042",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A former colleague told me."
+      },
+      {
+        "id": "B",
+        "text": "The interview is on Friday."
+      },
+      {
+        "id": "C",
+        "text": "It is a full-time position."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "How did you hear about...? 问信息来源。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "你是怎么得知这个职缺的？",
+    "audioText": "How did you hear about the job opening?",
+    "audioTranslation": "你是怎么得知这个职缺的？",
+    "answerTranslation": "一位以前的同事告诉我的。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-043",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the charts need to be in color."
+      },
+      {
+        "id": "B",
+        "text": "The printer uses less paper."
+      },
+      {
+        "id": "C",
+        "text": "I handed them out yesterday."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "选择如何列印，回应哪部分需要彩色最自然。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我们应该把讲义印成彩色吗？",
+    "audioText": "Should we print the handouts in color?",
+    "audioTranslation": "我们应该把讲义印成彩色吗？",
+    "answerTranslation": "只有图表需要彩色。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-044",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the reception desk."
+      },
+      {
+        "id": "B",
+        "text": "The suitcase is very heavy."
+      },
+      {
+        "id": "C",
+        "text": "They arrived by train."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Where 问寄放行李的地点。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "客人可以把行李寄放在哪里？",
+    "audioText": "Where can guests store their luggage?",
+    "audioTranslation": "客人可以把行李寄放在哪里？",
+    "answerTranslation": "在接待柜台。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-045",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, it will continue for another hour."
+      },
+      {
+        "id": "B",
+        "text": "The inspector signed the form."
+      },
+      {
+        "id": "C",
+        "text": "Yes, the equipment is new."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "尚未完成，并补充还需一小时。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "维护检查还没结束吗？",
+    "audioText": "Hasn't the maintenance inspection finished yet?",
+    "audioTranslation": "维护检查还没结束吗？",
+    "answerTranslation": "还没，还会再持续一小时。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-046",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nearly sixty."
+      },
+      {
+        "id": "B",
+        "text": "For two days."
+      },
+      {
+        "id": "C",
+        "text": "In the training center."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "How many 问人数。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "有多少人报名工作坊？",
+    "audioText": "How many people registered for the workshop?",
+    "audioTranslation": "有多少人报名工作坊？",
+    "answerTranslation": "将近六十人。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-047",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "An e-mail copy, please."
+      },
+      {
+        "id": "B",
+        "text": "The payment was approved."
+      },
+      {
+        "id": "C",
+        "text": "I copied the document."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "选择问句应直接选择其中一项。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "你想要纸本收据还是电子邮件副本？",
+    "audioText": "Would you prefer a printed receipt or an e-mail copy?",
+    "audioTranslation": "你想要纸本收据还是电子邮件副本？",
+    "answerTranslation": "请寄电子邮件副本。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-048",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The floor is being repaired."
+      },
+      {
+        "id": "B",
+        "text": "It closes at six."
+      },
+      {
+        "id": "C",
+        "text": "Use the front entrance."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Why 问关闭原因。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "正门为什么关闭？",
+    "audioText": "Why is the front entrance closed?",
+    "audioTranslation": "正门为什么关闭？",
+    "answerTranslation": "地板正在维修。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-049",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "I'm sorry, cards can't be shared."
+      },
+      {
+        "id": "B",
+        "text": "The card reader is downstairs."
+      },
+      {
+        "id": "C",
+        "text": "I borrowed a laptop."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "对借用门禁卡的请求，依安全规定婉拒。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我可以借一下你的门禁卡吗？",
+    "audioText": "May I borrow your access card for a moment?",
+    "audioTranslation": "我可以借一下你的门禁卡吗？",
+    "answerTranslation": "抱歉，门禁卡不能共用。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-050",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "At eight thirty."
+      },
+      {
+        "id": "B",
+        "text": "Near the main lobby."
+      },
+      {
+        "id": "C",
+        "text": "The representative was helpful."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "What time 问营业时间。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "客服柜台几点开始服务？",
+    "audioText": "What time does the customer service desk open?",
+    "audioTranslation": "客服柜台几点开始服务？",
+    "answerTranslation": "八点三十分。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-051",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Behind the main building."
+      },
+      {
+        "id": "B",
+        "text": "The visitor arrived early."
+      },
+      {
+        "id": "C",
+        "text": "Parking is free today."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Where 问地点。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "访客停车区在哪里？",
+    "audioText": "Where is the visitor parking area?",
+    "audioTranslation": "访客停车区在哪里？",
+    "answerTranslation": "在主建筑后方。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-052",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "I should have time after lunch."
+      },
+      {
+        "id": "B",
+        "text": "The estimate was accurate."
+      },
+      {
+        "id": "C",
+        "text": "It costs about two hundred dollars."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Would you be able to...? 是请求，应说明能否完成。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "你今天可以审查这份估价吗？",
+    "audioText": "Would you be able to review this estimate today?",
+    "audioTranslation": "你今天可以审查这份估价吗？",
+    "answerTranslation": "午餐后我应该有时间。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-053",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The digital marketing team."
+      },
+      {
+        "id": "B",
+        "text": "It was updated yesterday."
+      },
+      {
+        "id": "C",
+        "text": "On the company server."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Who 问负责人。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "谁负责更新网站？",
+    "audioText": "Who is responsible for updating the website?",
+    "audioTranslation": "谁负责更新网站？",
+    "answerTranslation": "数位行销团队。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-054",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The payment information was incomplete."
+      },
+      {
+        "id": "B",
+        "text": "Your membership lasts a year."
+      },
+      {
+        "id": "C",
+        "text": "The form is at the front desk."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Why 问遭拒原因。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我的会员续约为什么被拒绝？",
+    "audioText": "Why was my membership renewal rejected?",
+    "audioTranslation": "我的会员续约为什么被拒绝？",
+    "answerTranslation": "付款资料不完整。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-055",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "By the end of the day."
+      },
+      {
+        "id": "B",
+        "text": "The repair shop is nearby."
+      },
+      {
+        "id": "C",
+        "text": "Two machines were damaged."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "How soon 问多久之内能完成。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "修缮最快何时能完成？",
+    "audioText": "How soon can the repairs be completed?",
+    "audioTranslation": "修缮最快何时能完成？",
+    "answerTranslation": "今天结束前。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-056",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, the final guest list just arrived."
+      },
+      {
+        "id": "B",
+        "text": "The badge has a blue border."
+      },
+      {
+        "id": "C",
+        "text": "They were on the conference table."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "否定疑问句依事实回答，并解释尚未列印的原因。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "会议名牌还没印好吗？",
+    "audioText": "Haven't the conference badges been printed?",
+    "audioTranslation": "会议名牌还没印好吗？",
+    "answerTranslation": "还没，最终来宾名单才刚送达。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-057",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The seventh floor."
+      },
+      {
+        "id": "B",
+        "text": "The elevator is on the right."
+      },
+      {
+        "id": "C",
+        "text": "There are twelve departments."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Which floor 问楼层。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "法务部在哪一层？",
+    "audioText": "Which floor is the legal department on?",
+    "audioTranslation": "法务部在哪一层？",
+    "answerTranslation": "七楼。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-058",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Certainly, if you have the receipt."
+      },
+      {
+        "id": "B",
+        "text": "The jacket is on sale."
+      },
+      {
+        "id": "C",
+        "text": "The fitting room is occupied."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "退换货请求最自然的回应是说明可办理的条件。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我可以把这件外套换成大一号吗？",
+    "audioText": "Could I exchange this jacket for a larger size?",
+    "audioTranslation": "我可以把这件外套换成大一号吗？",
+    "answerTranslation": "可以，只要你有收据。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-059",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "On Thursday afternoon."
+      },
+      {
+        "id": "B",
+        "text": "Near the loading dock."
+      },
+      {
+        "id": "C",
+        "text": "They are more comfortable."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "When 问时间。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "替换椅子何时送达？",
+    "audioText": "When will the replacement chairs be delivered?",
+    "audioTranslation": "替换椅子何时送达？",
+    "answerTranslation": "星期四下午。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-060",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Not at all. I'll review them now."
+      },
+      {
+        "id": "B",
+        "text": "The figures increased last year."
+      },
+      {
+        "id": "C",
+        "text": "There are twelve figures."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Would you mind...? 接受请求可回答 Not at all。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "可以麻烦你再确认一次这些数字吗？",
+    "audioText": "Would you mind checking these figures once more?",
+    "audioTranslation": "可以麻烦你再确认一次这些数字吗？",
+    "answerTranslation": "当然可以，我现在就检查。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-061",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the reception counter."
+      },
+      {
+        "id": "B",
+        "text": "She left at five."
+      },
+      {
+        "id": "C",
+        "text": "The visitors signed in."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Where 问放置地点。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "Ito 女士把访客证放在哪里？",
+    "audioText": "Where did Ms. Ito leave the visitor passes?",
+    "audioTranslation": "Ito 女士把访客证放在哪里？",
+    "answerTranslation": "在接待柜台。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-062",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The legal team requested a revision."
+      },
+      {
+        "id": "B",
+        "text": "It was copied in color."
+      },
+      {
+        "id": "C",
+        "text": "The advertisement starts tomorrow."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Why 问尚未核准的原因。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "广告文案为什么还没核准？",
+    "audioText": "Why hasn't the advertising copy been approved?",
+    "audioTranslation": "广告文案为什么还没核准？",
+    "answerTranslation": "法务团队要求修改。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-063",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Twice a year."
+      },
+      {
+        "id": "B",
+        "text": "By the safety officer."
+      },
+      {
+        "id": "C",
+        "text": "On every floor."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "How often 问频率。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "火灾警报器多久测试一次？",
+    "audioText": "How often are the fire alarms tested?",
+    "audioTranslation": "火灾警报器多久测试一次？",
+    "answerTranslation": "一年两次。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-064",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, we expect about forty guests."
+      },
+      {
+        "id": "B",
+        "text": "The room is on the right."
+      },
+      {
+        "id": "C",
+        "text": "I attended the meeting."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Should I...? 是询问是否采取行动。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我应该预订较大的会议室吗？",
+    "audioText": "Should I reserve the larger meeting room?",
+    "audioTranslation": "我应该预订较大的会议室吗？",
+    "answerTranslation": "是的，我们预计约四十位来宾。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-065",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The finance manager."
+      },
+      {
+        "id": "B",
+        "text": "It takes three business days."
+      },
+      {
+        "id": "C",
+        "text": "At the downtown bank."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Who 问具有授权权限的人。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "谁可以核准国际汇款？",
+    "audioText": "Who can authorize an international transfer?",
+    "audioTranslation": "谁可以核准国际汇款？",
+    "answerTranslation": "财务经理。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-066",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, the pickup was rescheduled."
+      },
+      {
+        "id": "B",
+        "text": "The package is lightweight."
+      },
+      {
+        "id": "C",
+        "text": "This morning was busy."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "否定疑问句依事实回答，并说明重新排程。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "快递今天早上不是已取走包裹了吗？",
+    "audioText": "Didn't the courier pick up the package this morning?",
+    "audioTranslation": "快递今天早上不是已取走包裹了吗？",
+    "answerTranslation": "没有，取件时间重新安排了。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-067",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The one marked final."
+      },
+      {
+        "id": "B",
+        "text": "At the copy center."
+      },
+      {
+        "id": "C",
+        "text": "About thirty pages."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Which version 问特定版本。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "我应该列印哪个版本的报告？",
+    "audioText": "Which version of the report should I print?",
+    "audioTranslation": "我应该列印哪个版本的报告？",
+    "answerTranslation": "标示为 final 的那一份。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-068",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Let me check the consultant's schedule."
+      },
+      {
+        "id": "B",
+        "text": "Friday is the fifth day."
+      },
+      {
+        "id": "C",
+        "text": "The appointment lasted an hour."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "对更改预约时间的请求，先确认行程最自然。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "我们可以把预约改到星期五早上吗？",
+    "audioText": "Could we move the appointment to Friday morning?",
+    "audioTranslation": "我们可以把预约改到星期五早上吗？",
+    "answerTranslation": "我确认一下顾问的行程。",
+    "tags": [
+      "listening",
+      "response"
+    ]
+  },
+  {
+    "id": "ocean:P2-069",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is the best response to the question?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The vendor said it would arrive by Friday."
+      },
+      {
+        "id": "B",
+        "text": "Yes, the meeting room is upstairs."
+      },
+      {
+        "id": "C",
+        "text": "I usually take the express train."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "题目问交期或送达时间时，回答供应商说周五前送达最自然。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "When will the replacement sensor be delivered?",
+    "audioTranslation": "替换感测器什么时候会送达？",
+    "answerTranslation": "供应商说周五前会送达。",
+    "tags": [
+      "listening",
+      "part2",
+      "delivery",
+      "technology"
+    ]
+  },
+  {
+    "id": "ocean:P2-070",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is the best response to the question?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, I already sent the revised file."
+      },
+      {
+        "id": "B",
+        "text": "It is located near the service elevator."
+      },
+      {
+        "id": "C",
+        "text": "About twelve people attended."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Did you still need...? 是询问是否仍需要动作，回答已寄出修正版最符合。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Did you still need me to update the compliance report?",
+    "audioTranslation": "你还需要我更新合规报告吗？",
+    "answerTranslation": "不用，我已经寄出修正版了。",
+    "tags": [
+      "listening",
+      "part2",
+      "yes-no",
+      "compliance"
+    ]
+  },
+  {
+    "id": "ocean:P2-071",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is the best response to the question?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the encryption test took longer than expected."
+      },
+      {
+        "id": "B",
+        "text": "The new badge scanner is beside the entrance."
+      },
+      {
+        "id": "C",
+        "text": "I can reserve a larger room."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Why was the launch delayed? 要回答原因，encryption test took longer 是原因句。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Why was the mobile-login launch delayed?",
+    "audioTranslation": "行动登录功能为什么延后上线？",
+    "answerTranslation": "因为加密测试比预期花更久。",
+    "tags": [
+      "listening",
+      "part2",
+      "why",
+      "cybersecurity"
+    ]
+  },
+  {
+    "id": "ocean:P2-072",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is the best response to the question?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Please ask Mia; she manages the training calendar."
+      },
+      {
+        "id": "B",
+        "text": "Yes, the tablet has a protective case."
+      },
+      {
+        "id": "C",
+        "text": "The dashboard was updated twice."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Who is coordinating...? 需要回答负责人或转介对象，Mia manages the calendar 最合适。"
+    ],
+    "sourceCategory": "应答",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Who is coordinating the AI ethics workshop?",
+    "audioTranslation": "谁在协调 AI 伦理工作坊？",
+    "answerTranslation": "请问 Mia；她负责训练日历。",
+    "tags": [
+      "listening",
+      "part2",
+      "who",
+      "ai"
+    ]
+  },
+  {
+    "id": "ocean:P2-073",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "I reset the tablet this morning."
+      },
+      {
+        "id": "B",
+        "text": "The meeting room seats twelve people."
+      },
+      {
+        "id": "C",
+        "text": "Yes, the report was printed yesterday."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "问句若在询问装置故障或登录问题，I reset the tablet this morning 是自然回应；其余选项转到会议室或报告，不符合情境。"
+    ],
+    "sourceCategory": "科技支援",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出最佳回应。",
+    "audioText": "Did anyone restart the tablet at the registration desk?",
+    "answerTranslation": "我今天早上重设了那台平板。",
+    "tags": [
+      "listening",
+      "part2",
+      "technology",
+      "accent-practice"
+    ],
+    "sourceNote": "Original Part 2 item for accent-selector listening practice."
+  },
+  {
+    "id": "ocean:P2-074",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Not until the consultant arrives."
+      },
+      {
+        "id": "B",
+        "text": "It is made of recycled paper."
+      },
+      {
+        "id": "C",
+        "text": "The cafeteria is downstairs."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Not until... 可回应 When 类型问题，表示要等顾问抵达后才开始或处理。"
+    ],
+    "sourceCategory": "行程安排",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出最佳回应。",
+    "audioText": "When should we begin the product-demo rehearsal?",
+    "answerTranslation": "要等顾问抵达后才开始。",
+    "tags": [
+      "listening",
+      "part2",
+      "schedule",
+      "accent-practice"
+    ],
+    "sourceNote": "Original Part 2 item for accent-selector listening practice."
+  },
+  {
+    "id": "ocean:P2-075",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the final version needs approval."
+      },
+      {
+        "id": "B",
+        "text": "I prefer the window seat."
+      },
+      {
+        "id": "C",
+        "text": "She bought it near the station."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "问句若涉及草稿或版本是否都需核准，Only the final version needs approval 直接回应核准范围。"
+    ],
+    "sourceCategory": "办公室沟通",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "选出最佳回应。",
+    "audioText": "Do all drafts have to be reviewed by legal?",
+    "answerTranslation": "只有最终版本需要核准。",
+    "tags": [
+      "listening",
+      "part2",
+      "approval",
+      "accent-practice"
+    ],
+    "sourceNote": "Original Part 2 item for accent-selector listening practice."
+  },
+  {
+    "id": "ocean:P2-076",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sure, I can send it now."
+      },
+      {
+        "id": "B",
+        "text": "The shipment weighs two kilograms."
+      },
+      {
+        "id": "C",
+        "text": "No, the elevator is faster."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Could you send...? 是请求协助，Sure, I can send it now 是最直接自然的回应。"
+    ],
+    "sourceCategory": "请求协助",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "选出最佳回应。",
+    "audioText": "Could you send me the updated invoice template?",
+    "answerTranslation": "可以，我现在就寄给你。",
+    "tags": [
+      "listening",
+      "part2",
+      "request",
+      "accent-practice"
+    ],
+    "sourceNote": "Original Part 2 item for accent-selector listening practice."
+  },
+  {
+    "id": "ocean:P2-077",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Certainly. I will forward it this afternoon."
+      },
+      {
+        "id": "B",
+        "text": "The warranty lasts for two years."
+      },
+      {
+        "id": "C",
+        "text": "No, the lobby is on the first floor."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "题目是 Could you...? 的请求句，最自然的回应是接受请求并说明何时转寄。"
+    ],
+    "sourceCategory": "请求回应",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "请选出最佳回应。",
+    "audioText": "Could you forward the updated agenda to the project team?",
+    "answerTranslation": "当然。我今天下午会转寄。",
+    "tags": [
+      "listening",
+      "part2",
+      "request",
+      "office"
+    ],
+    "sourceNote": "Original TOEIC-style simulation item for v2.8 large-bank expansion."
+  },
+  {
+    "id": "ocean:P2-078",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "After the safety inspection is complete."
+      },
+      {
+        "id": "B",
+        "text": "At the north entrance."
+      },
+      {
+        "id": "C",
+        "text": "It was printed in color."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "When should...? 询问时间，After... 回答何时可以重新开放，语意最吻合。"
+    ],
+    "sourceCategory": "时间辨识",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "请选出最佳回应。",
+    "audioText": "When should we reopen the training room?",
+    "answerTranslation": "安全检查完成后。",
+    "tags": [
+      "listening",
+      "part2",
+      "when",
+      "facility"
+    ],
+    "sourceNote": "Original TOEIC-style simulation item for v2.8 large-bank expansion."
+  },
+  {
+    "id": "ocean:P2-079",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the secure archive room."
+      },
+      {
+        "id": "B",
+        "text": "Because the contract was revised."
+      },
+      {
+        "id": "C",
+        "text": "She will call the supplier."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Where are...? 询问地点，In the secure archive room 是直接回答地点。"
+    ],
+    "sourceCategory": "地点辨识",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "请选出最佳回应。",
+    "audioText": "Where are the signed vendor agreements stored?",
+    "answerTranslation": "在安全文件室里。",
+    "tags": [
+      "listening",
+      "part2",
+      "where",
+      "compliance"
+    ],
+    "sourceNote": "Original TOEIC-style simulation item for v2.8 large-bank expansion."
+  },
+  {
+    "id": "ocean:P2-080",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "I think Mr. Alvarez has the latest figures."
+      },
+      {
+        "id": "B",
+        "text": "Only two boxes were delivered."
+      },
+      {
+        "id": "C",
+        "text": "The cafeteria closes at seven."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Who has...? 询问谁有最新数字，I think Mr. Alvarez... 是自然的间接回答。"
+    ],
+    "sourceCategory": "间接回应",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "请选出最佳回应。",
+    "audioText": "Who has the latest revenue figures for the investor briefing?",
+    "answerTranslation": "我想 Alvarez 先生有最新数字。",
+    "tags": [
+      "listening",
+      "part2",
+      "who",
+      "business"
+    ],
+    "sourceNote": "Original TOEIC-style simulation item for v2.8 large-bank expansion."
+  },
+  {
+    "id": "ocean:P2-081",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, but only for registered attendees."
+      },
+      {
+        "id": "B",
+        "text": "The shuttle leaves from Gate 4."
+      },
+      {
+        "id": "C",
+        "text": "I downloaded the template yesterday."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Is the webinar open...? 是 yes/no 问句，Yes, but... 提供限制条件，最自然。"
+    ],
+    "sourceCategory": "是非题",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "请选出最佳回应。",
+    "audioText": "Is the webinar open to overseas employees?",
+    "answerTranslation": "是的，但只限已报名的参加者。",
+    "tags": [
+      "listening",
+      "part2",
+      "yes-no",
+      "webinar"
+    ],
+    "sourceNote": "Original TOEIC-style simulation item for v2.8 large-bank expansion."
+  },
+  {
+    "id": "ocean:P2-082",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Good idea. I will reserve a larger one."
+      },
+      {
+        "id": "B",
+        "text": "It starts at 8:45 tomorrow."
+      },
+      {
+        "id": "C",
+        "text": "The receipt is in the envelope."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Should we...? 是提出建议；Good idea 接受建议并补充行动。"
+    ],
+    "sourceCategory": "建议回应",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "请选出最佳回应。",
+    "audioText": "Should we book a larger conference room for the product demo?",
+    "answerTranslation": "好主意。我会预订一间较大的。",
+    "tags": [
+      "listening",
+      "part2",
+      "suggestion",
+      "meeting"
+    ],
+    "sourceNote": "Original TOEIC-style simulation item for v2.8 large-bank expansion."
+  },
+  {
+    "id": "ocean:P2-083",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because several sensors are being replaced."
+      },
+      {
+        "id": "B",
+        "text": "At the west loading dock."
+      },
+      {
+        "id": "C",
+        "text": "No, the invoice was approved."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Why is...? 询问原因，Because... 清楚说明系统暂停的原因。"
+    ],
+    "sourceCategory": "原因辨识",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "请选出最佳回应。",
+    "audioText": "Why is the warehouse tracking system offline?",
+    "answerTranslation": "因为几个感测器正在更换。",
+    "tags": [
+      "listening",
+      "part2",
+      "why",
+      "warehouse"
+    ],
+    "sourceNote": "Original TOEIC-style simulation item for v2.8 large-bank expansion."
+  },
+  {
+    "id": "ocean:P2-084",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Not yet, but I expect them before noon."
+      },
+      {
+        "id": "B",
+        "text": "The printer is next to the elevator."
+      },
+      {
+        "id": "C",
+        "text": "I chose the vegetarian option."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Have the results arrived? 问结果到了没，Not yet, but... 是自然且信息完整的回答。"
+    ],
+    "sourceCategory": "转折回应",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "请选出最佳回应。",
+    "audioText": "Have the laboratory test results arrived?",
+    "answerTranslation": "还没有，但我预计中午前会到。",
+    "tags": [
+      "listening",
+      "part2",
+      "status",
+      "laboratory"
+    ],
+    "sourceNote": "Original TOEIC-style simulation item for v2.8 large-bank expansion."
+  },
+  {
+    "id": "ocean:P2-085",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The digital version is easier to update."
+      },
+      {
+        "id": "B",
+        "text": "It was installed last spring."
+      },
+      {
+        "id": "C",
+        "text": "I spoke with the technician."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Do you prefer A or B? 需要在两者中选择，The digital version... 清楚表达偏好。"
+    ],
+    "sourceCategory": "选项题",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "translation": "请选出最佳回应。",
+    "audioText": "Do you prefer the printed manual or the digital version?",
+    "answerTranslation": "数位版本比较容易更新。",
+    "tags": [
+      "listening",
+      "part2",
+      "preference",
+      "manual"
+    ],
+    "sourceNote": "Original TOEIC-style simulation item for v2.8 large-bank expansion."
+  },
+  {
+    "id": "ocean:P2-086",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, the deadline was extended to Friday."
+      },
+      {
+        "id": "B",
+        "text": "The client uses a different password."
+      },
+      {
+        "id": "C",
+        "text": "Yes, the projector is very bright."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Isn't the proposal due tomorrow? 是确认截止日；No, ... extended to Friday 修正原本假设。"
+    ],
+    "sourceCategory": "确认信息",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "请选出最佳回应。",
+    "audioText": "Isn't the marketing proposal due tomorrow?",
+    "answerTranslation": "不是，截止日延到星期五了。",
+    "tags": [
+      "listening",
+      "part2",
+      "confirmation",
+      "deadline"
+    ],
+    "sourceNote": "Original TOEIC-style simulation item for v2.8 large-bank expansion."
+  },
+  {
+    "id": "ocean:P2-087",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The trip takes about three hours."
+      },
+      {
+        "id": "B",
+        "text": "Ms. Delgado said she would."
+      },
+      {
+        "id": "C",
+        "text": "It is available on the intranet."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "Who 询问核准者；Ms. Delgado said she would 省略 approve it，是自然的人物回答。"
+    ],
+    "sourceCategory": "人物辨识",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioSpeaker": "female",
+    "audioText": "Who approved the revised travel policy?",
+    "answerTranslation": "Delgado 女士说她会核准。",
+    "tags": [
+      "listening",
+      "part2",
+      "who",
+      "elliptical-response"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-088",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the reception desk."
+      },
+      {
+        "id": "B",
+        "text": "Two large envelopes."
+      },
+      {
+        "id": "C",
+        "text": "The highway is closed for repairs."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "Why hasn't...? 询问尚未抵达的原因；道路施工封闭可合理解释延误。"
+    ],
+    "sourceCategory": "原因辨识",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioSpeaker": "male",
+    "audioText": "Why hasn't the courier arrived yet?",
+    "answerTranslation": "高速公路因维修而封闭。",
+    "tags": [
+      "listening",
+      "part2",
+      "why",
+      "delay"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-089",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "On the shelf beside the maintenance office."
+      },
+      {
+        "id": "B",
+        "text": "They were replaced yesterday."
+      },
+      {
+        "id": "C",
+        "text": "The air conditioner is quieter now."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Where 询问存放地点；on the shelf... 提供明确位置。"
+    ],
+    "sourceCategory": "地点辨识",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "audioSpeaker": "female",
+    "audioText": "Where should I store the replacement filters?",
+    "answerTranslation": "放在维修办公室旁的架子上。",
+    "tags": [
+      "listening",
+      "part2",
+      "where",
+      "maintenance"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-090",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The auditorium seats two hundred."
+      },
+      {
+        "id": "B",
+        "text": "I'll attach it to an email now."
+      },
+      {
+        "id": "C",
+        "text": "No, the meeting starts at nine."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "Could you...? 是请求；I'll attach it... 表示立刻配合。"
+    ],
+    "sourceCategory": "请求回应",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "audioSpeaker": "male",
+    "audioText": "Could you send me the revised seating chart?",
+    "answerTranslation": "我现在就把它附在电子邮件里。",
+    "tags": [
+      "listening",
+      "part2",
+      "request",
+      "future-action"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-091",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The copies are on my desk."
+      },
+      {
+        "id": "B",
+        "text": "A technician fixed the scanner."
+      },
+      {
+        "id": "C",
+        "text": "No, it expired last month."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "否定问句是在确认保固状态；No, it expired... 直接修正原先假设。"
+    ],
+    "sourceCategory": "否定问句",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioSpeaker": "female",
+    "audioText": "Isn't the copier warranty still valid?",
+    "answerTranslation": "不，保固上个月到期了。",
+    "tags": [
+      "listening",
+      "part2",
+      "negative-question",
+      "warranty"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-092",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every six months."
+      },
+      {
+        "id": "B",
+        "text": "By a certified technician."
+      },
+      {
+        "id": "C",
+        "text": "In the equipment cabinet."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "How often 询问频率；every six months 是频率回答。"
+    ],
+    "sourceCategory": "频率辨识",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "audioSpeaker": "male",
+    "audioText": "How often are the laboratory scales recalibrated?",
+    "answerTranslation": "每六个月一次。",
+    "tags": [
+      "listening",
+      "part2",
+      "frequency",
+      "laboratory"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-093",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "About forty crates."
+      },
+      {
+        "id": "B",
+        "text": "The one behind Warehouse B."
+      },
+      {
+        "id": "C",
+        "text": "It arrived before sunrise."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "Which 询问特定码头；the one behind Warehouse B 指出选定地点。"
+    ],
+    "sourceCategory": "选择辨识",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioSpeaker": "female",
+    "audioText": "Which loading dock is the produce shipment going to?",
+    "answerTranslation": "B 仓库后方的那个码头。",
+    "tags": [
+      "listening",
+      "part2",
+      "which",
+      "shipping"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-094",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the finance director's office."
+      },
+      {
+        "id": "B",
+        "text": "They reviewed the annual report."
+      },
+      {
+        "id": "C",
+        "text": "Right after lunch."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "When 询问时间；right after lunch 提供明确时段。"
+    ],
+    "sourceCategory": "时间辨识",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "audioSpeaker": "male",
+    "audioText": "When will the auditors meet with the finance team?",
+    "answerTranslation": "午餐后立刻。",
+    "tags": [
+      "listening",
+      "part2",
+      "when",
+      "audit"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-095",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Then I'll use the parking-garage entrance."
+      },
+      {
+        "id": "B",
+        "text": "The contractor submitted an estimate."
+      },
+      {
+        "id": "C",
+        "text": "It closes at seven on weekdays."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "对入口封闭的陈述，改走停车场入口是最合理的后续回应。"
+    ],
+    "sourceCategory": "陈述回应",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioSpeaker": "female",
+    "audioText": "The east entrance will be closed during the renovation.",
+    "answerTranslation": "那我会改走停车场入口。",
+    "tags": [
+      "listening",
+      "part2",
+      "statement",
+      "next-action"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-096",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sales increased in the northern region."
+      },
+      {
+        "id": "B",
+        "text": "Sure, which quarter should I start with?"
+      },
+      {
+        "id": "C",
+        "text": "The figures are printed in blue."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "Would you mind...? 是委婉请求；Sure... 接受并确认工作范围。"
+    ],
+    "sourceCategory": "委婉请求",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioSpeaker": "male",
+    "audioText": "Would you mind checking these sales figures again?",
+    "answerTranslation": "当然，要从哪一季开始？",
+    "tags": [
+      "listening",
+      "part2",
+      "request",
+      "indirect-response"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-097",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The software license is renewable."
+      },
+      {
+        "id": "B",
+        "text": "It was demonstrated in the lobby."
+      },
+      {
+        "id": "C",
+        "text": "Let's wait for the client's reply first."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "Should we...? 提出决策；先等客户回复是保留式、但自然的间接回答。"
+    ],
+    "sourceCategory": "提议判断",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioSpeaker": "female",
+    "audioText": "Should we postpone the software demonstration?",
+    "answerTranslation": "我们先等客户回复吧。",
+    "tags": [
+      "listening",
+      "part2",
+      "suggestion",
+      "indirect-response"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-098",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Until four thirty."
+      },
+      {
+        "id": "B",
+        "text": "For the regional managers."
+      },
+      {
+        "id": "C",
+        "text": "On the twelfth floor."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "How long 询问持续时间；until four thirty 表示预约到何时。"
+    ],
+    "sourceCategory": "期间辨识",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "audioSpeaker": "male",
+    "audioText": "How long is the conference room reserved for?",
+    "answerTranslation": "到四点半。",
+    "tags": [
+      "listening",
+      "part2",
+      "duration",
+      "reservation"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-099",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "From the main hotel entrance."
+      },
+      {
+        "id": "B",
+        "text": "It holds twelve passengers."
+      },
+      {
+        "id": "C",
+        "text": "At a quarter past six."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "What time 询问时刻；at a quarter past six 表示六点十五分。"
+    ],
+    "sourceCategory": "时间辨识",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "audioSpeaker": "female",
+    "audioText": "What time does the airport shuttle leave?",
+    "answerTranslation": "六点十五分。",
+    "tags": [
+      "listening",
+      "part2",
+      "time",
+      "transportation"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-100",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The session lasts all morning."
+      },
+      {
+        "id": "B",
+        "text": "Daniel from human resources is."
+      },
+      {
+        "id": "C",
+        "text": "In the training suite."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "Who's giving...? 询问负责人；Daniel... is 省略 giving the orientation。"
+    ],
+    "sourceCategory": "人物辨识",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioSpeaker": "male",
+    "audioText": "Who's giving the orientation to the new interns?",
+    "answerTranslation": "人力资源部的 Daniel。",
+    "tags": [
+      "listening",
+      "part2",
+      "who",
+      "orientation"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-101",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "That would solve the room shortage."
+      },
+      {
+        "id": "B",
+        "text": "The training manual is on my desk."
+      },
+      {
+        "id": "C",
+        "text": "Because the network was upgraded."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Why don't we...? 是提议而非问原因；That would solve... 表示赞成。"
+    ],
+    "sourceCategory": "提议回应",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioSpeaker": "female",
+    "audioText": "Why don't we move tomorrow's training session online?",
+    "answerTranslation": "那样就能解决教室不足的问题。",
+    "tags": [
+      "listening",
+      "part2",
+      "suggestion",
+      "function-over-keyword"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-102",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The clients requested itemized bills."
+      },
+      {
+        "id": "B",
+        "text": "They're still waiting for the director's signature."
+      },
+      {
+        "id": "C",
+        "text": "We sent three sales representatives."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "问发票是否已寄出；still waiting for... 间接表示尚未寄出并说明原因。"
+    ],
+    "sourceCategory": "否定完成问句",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioSpeaker": "male",
+    "audioText": "Haven't the revised invoices been sent to the clients?",
+    "answerTranslation": "它们还在等主管签名。",
+    "tags": [
+      "listening",
+      "part2",
+      "negative-question",
+      "status"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-103",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The inspection took two hours."
+      },
+      {
+        "id": "B",
+        "text": "I filled out all six forms."
+      },
+      {
+        "id": "C",
+        "text": "In the top drawer of the filing cabinet."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "Where 询问表单位置；in the top drawer... 提供具体地点。"
+    ],
+    "sourceCategory": "地点辨识",
+    "provenance": "default-original",
+    "difficulty": "400",
+    "audioSpeaker": "female",
+    "audioText": "Where did you put the inspection forms?",
+    "answerTranslation": "在文件柜最上层的抽屉里。",
+    "tags": [
+      "listening",
+      "part2",
+      "where",
+      "documents"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-104",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "As soon as I finish this inventory check."
+      },
+      {
+        "id": "B",
+        "text": "The barcodes were printed yesterday."
+      },
+      {
+        "id": "C",
+        "text": "It takes only a few minutes."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Can I borrow...? 是许可请求；as soon as... 表示稍后可以借，是自然间接回答。"
+    ],
+    "sourceCategory": "许可请求",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioSpeaker": "male",
+    "audioText": "Can I borrow the barcode scanner for a few minutes?",
+    "answerTranslation": "等我完成这次库存检查就可以。",
+    "tags": [
+      "listening",
+      "part2",
+      "permission",
+      "indirect-response"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-105",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The database contains customer records."
+      },
+      {
+        "id": "B",
+        "text": "It was expected by the technical team."
+      },
+      {
+        "id": "C",
+        "text": "Then let's notify the evening-shift staff."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "移转延长会影响晚班；通知晚班员工是最合理的情境反应。"
+    ],
+    "sourceCategory": "陈述推论",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioSpeaker": "female",
+    "audioText": "The data migration will take two hours longer than expected.",
+    "answerTranslation": "那我们通知晚班员工吧。",
+    "tags": [
+      "listening",
+      "part2",
+      "statement",
+      "inference"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-106",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The interviews begin on Monday."
+      },
+      {
+        "id": "B",
+        "text": "Six have confirmed so far."
+      },
+      {
+        "id": "C",
+        "text": "In the human resources office."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "How many 询问数量；six have confirmed 提供人数。"
+    ],
+    "sourceCategory": "数量辨识",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioSpeaker": "male",
+    "audioText": "How many candidates have confirmed their interview times?",
+    "answerTranslation": "目前有六位已确认。",
+    "tags": [
+      "listening",
+      "part2",
+      "quantity",
+      "recruiting"
+    ],
+    "translation": "请选出最佳回应。",
+    "sourceNote": "Original TOEIC-style Part 2 simulation item. Public official samples were used only to study format and pacing; no official item text was copied."
+  },
+  {
+    "id": "ocean:P2-107",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only if we ordered before noon."
+      },
+      {
+        "id": "B",
+        "text": "At the loading dock."
+      },
+      {
+        "id": "C",
+        "text": "The invoice was printed yesterday."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "否定问句询问供应商是否同意负担急件费；Only if... 说明该承诺附带的条件，是最切合的回应。"
+    ],
+    "sourceCategory": "否定问句",
+    "provenance": "explicit-original",
+    "difficulty": "800",
+    "audioSpeaker": "female",
+    "audioText": "Didn't the supplier agree to cover the rush fee?",
+    "answerTranslation": "只有在我们中午前下单的情况下。",
+    "translation": "供应商不是同意负担急件费吗？",
+    "tags": [
+      "listening",
+      "part2",
+      "negative-question",
+      "condition"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied."
+  },
+  {
+    "id": "ocean:P2-108",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The forecast was revised twice."
+      },
+      {
+        "id": "B",
+        "text": "I can, unless Martin has already volunteered."
+      },
+      {
+        "id": "C",
+        "text": "In the main conference room."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "Who's taking minutes 询问由谁记录会议内容；I can 直接承接工作，unless 子句补充可能已有志愿者。"
+    ],
+    "sourceCategory": "人物与职责",
+    "provenance": "explicit-original",
+    "difficulty": "800",
+    "audioSpeaker": "male",
+    "audioText": "Who's taking minutes while Lena presents the quarterly forecast?",
+    "answerTranslation": "我可以，除非 Martin 已经自愿了。",
+    "translation": "Lena 报告季度预测时，谁要做会议记录？",
+    "tags": [
+      "listening",
+      "part2",
+      "who-question",
+      "work-assignment"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied."
+  },
+  {
+    "id": "ocean:P2-109",
+    "source": "ocean",
+    "part": 2,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Choose the best response.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The invoice includes tax."
+      },
+      {
+        "id": "B",
+        "text": "I'll postpone the switchover, then."
+      },
+      {
+        "id": "C",
+        "text": "It is stored in the supply cabinet."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "备援服务器尚未同步，合理后续是延后系统切换；then 表示根据前述状况采取决定。"
+    ],
+    "sourceCategory": "陈述推论",
+    "provenance": "explicit-original",
+    "difficulty": "800",
+    "audioSpeaker": "female",
+    "audioText": "The backup server still hasn't synchronized with the billing system.",
+    "answerTranslation": "那我就延后系统切换。",
+    "translation": "备援服务器仍未与计费系统同步。",
+    "tags": [
+      "listening",
+      "part2",
+      "statement",
+      "inference",
+      "technology"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied."
+  }
+]

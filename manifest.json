@@ -1,0 +1,161 @@
+{
+  "records": 1907,
+  "sources": {
+    "ocean": {
+      "repository": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn",
+      "revision": "bfdffa46d104fe3beafb6d0f38253b7812ab9b41",
+      "snapshot": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/tree/bfdffa46d104fe3beafb6d0f38253b7812ab9b41",
+      "license": "MIT",
+      "licenseFile": "licenses/ocean-LICENSE.txt",
+      "records": 1207,
+      "parts": {
+        "1": 25,
+        "2": 109,
+        "3": 90,
+        "4": 78,
+        "5": 428,
+        "6": 120,
+        "7": 357
+      },
+      "answerCounts": {
+        "A": 920,
+        "B": 144,
+        "C": 119,
+        "D": 24
+      }
+    },
+    "reading": {
+      "repository": "https://github.com/maximcuynat/toeic-practice",
+      "revision": "372c73cfe7792afcacb2f334b7b6dd70c41685c2",
+      "snapshot": "https://github.com/maximcuynat/toeic-practice/tree/372c73cfe7792afcacb2f334b7b6dd70c41685c2",
+      "license": "MIT",
+      "licenseFile": "licenses/reading-LICENSE.txt",
+      "records": 600,
+      "parts": {
+        "5": 180,
+        "6": 96,
+        "7": 324
+      },
+      "answerCounts": {
+        "A": 150,
+        "B": 150,
+        "C": 150,
+        "D": 150
+      }
+    },
+    "quest": {
+      "repository": "https://github.com/Steven-Shih-0730/toeic-quest",
+      "revision": "e70de757db79a6a07d6b19d5bf12528dab648b58",
+      "snapshot": "https://github.com/Steven-Shih-0730/toeic-quest/tree/e70de757db79a6a07d6b19d5bf12528dab648b58",
+      "license": "MIT",
+      "licenseFile": "licenses/quest-LICENSE.txt",
+      "records": 100,
+      "parts": {
+        "5": 100
+      },
+      "answerCounts": {
+        "A": 57,
+        "B": 32,
+        "C": 7,
+        "D": 4
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "data/ocean-part-1.json",
+      "records": 25,
+      "sha256": "9de35dca1a6f74c9334ecefea8d7e9530dd7b58c5e04463d1b7adee46e7b6b61"
+    },
+    {
+      "file": "data/ocean-part-2.json",
+      "records": 109,
+      "sha256": "3bafaf1c58498be266eafb23d12101b227a8748df2807bc79b204e4207737e84"
+    },
+    {
+      "file": "data/ocean-part-3.json",
+      "records": 90,
+      "sha256": "91349cbe80ecb72494ffd901ca16cf2af7434853aa81d0fe216e83c67e2fbb5d"
+    },
+    {
+      "file": "data/ocean-part-4.json",
+      "records": 78,
+      "sha256": "40efa53ab04693f97a990cbf0df9c41ffdaae15bba4cf2b859012ab19b9b5076"
+    },
+    {
+      "file": "data/ocean-part-5.json",
+      "records": 428,
+      "sha256": "90e90496cd657b400370053b53646ca6736ad9787512a53442cb622ca6fff93a"
+    },
+    {
+      "file": "data/ocean-part-6.json",
+      "records": 120,
+      "sha256": "62f447ed8e060f3e93bc4f9b338e92877358d9659cd1c1c8e909cf31f3dc0842"
+    },
+    {
+      "file": "data/ocean-part-7.json",
+      "records": 357,
+      "sha256": "5db3a9808762ebeb57a846da8f100c84abc2aa674d5c2fecf54c0090fc5b1af3"
+    },
+    {
+      "file": "data/reading-test-1.json",
+      "records": 100,
+      "sha256": "7698a82f5c9e49db0c67eb97a9d4d5e710d5cbf60cf4235c4264c4838a298a0f"
+    },
+    {
+      "file": "data/reading-test-2.json",
+      "records": 100,
+      "sha256": "93b2196d90d05e845fad889b55ef8b45618678459f648b062580a414bfeb8ac0"
+    },
+    {
+      "file": "data/reading-test-3.json",
+      "records": 100,
+      "sha256": "2815eaa4e7c9812addaa18513d846d9754d98132d092b458d7c3ee415a989ba3"
+    },
+    {
+      "file": "data/reading-test-4.json",
+      "records": 100,
+      "sha256": "4ba77bc0af5b5a35f8ce774e63d9aaaba6bddfc77d98d92c594c899d61f500fa"
+    },
+    {
+      "file": "data/reading-test-5.json",
+      "records": 100,
+      "sha256": "892339bc2010618acb1f4e7c8fd778defbe02341ba6625c73a8f318f5a881801"
+    },
+    {
+      "file": "data/reading-test-6.json",
+      "records": 100,
+      "sha256": "a352c718f1f84cabb7e660472b8512c95f2ec4ea18fcc603689ea3cfb8a3d62d"
+    },
+    {
+      "file": "data/quest-vocabulary.json",
+      "records": 100,
+      "sha256": "f61208736b13148b1fb78671b9321a791997761c45eeda7f6ea226fca9ddbc09"
+    }
+  ],
+  "sections": {
+    "listening": 302,
+    "reading": 1605
+  },
+  "excluded": {
+    "oceanUserImports": 336
+  },
+  "oceanSourceLabels": {
+    "default-original": 967,
+    "explicit-original": 240
+  },
+  "groupsWithDifferentMaterials": [
+    "ocean:p6:P6-G01",
+    "ocean:p6:P6-G02",
+    "ocean:p6:P6-G03",
+    "ocean:p6:P6-G04",
+    "ocean:p6:P6-G05",
+    "ocean:p6:P6-G06",
+    "ocean:p6:P6-G07",
+    "ocean:p6:P6-G29",
+    "ocean:p6:P6-G30",
+    "ocean:p6:P6-G31",
+    "ocean:p6:P6-G19"
+  ],
+  "possibleDuplicateIds": []
+}

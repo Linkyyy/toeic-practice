@@ -1,0 +1,3284 @@
+[
+  {
+    "id": "ocean:P4-011",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is the purpose of the announcement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To report a train delay"
+      },
+      {
+        "id": "B",
+        "text": "To advertise a new station"
+      },
+      {
+        "id": "C",
+        "text": "To explain a ticket price increase"
+      },
+      {
+        "id": "D",
+        "text": "To recruit maintenance workers"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告说明列车延误。"
+    ],
+    "sourceCategory": "交通公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Attention passengers. The 8:15 train to Riverside will depart twenty minutes late because maintenance crews are inspecting the tracks. Passengers may use their current tickets on the 8:30 express train at no additional charge.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "各位乘客请注意。由于维修人员正在检查轨道，上午八点十五分前往 Riverside 的列车将延误二十分钟。乘客可持原车票免费搭乘八点三十分的快车。",
+    "groupId": "ocean:p4:P4-G01"
+  },
+  {
+    "id": "ocean:P4-012",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why is the train delayed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The tracks are being inspected"
+      },
+      {
+        "id": "B",
+        "text": "The driver is absent"
+      },
+      {
+        "id": "C",
+        "text": "A ticket machine is broken"
+      },
+      {
+        "id": "D",
+        "text": "Heavy rain flooded the station"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "维修人员正在检查轨道。"
+    ],
+    "sourceCategory": "交通公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Attention passengers. The 8:15 train to Riverside will depart twenty minutes late because maintenance crews are inspecting the tracks. Passengers may use their current tickets on the 8:30 express train at no additional charge.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "各位乘客请注意。由于维修人员正在检查轨道，上午八点十五分前往 Riverside 的列车将延误二十分钟。乘客可持原车票免费搭乘八点三十分的快车。",
+    "groupId": "ocean:p4:P4-G01"
+  },
+  {
+    "id": "ocean:P4-013",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What may passengers do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take an express train without paying extra"
+      },
+      {
+        "id": "B",
+        "text": "Request a hotel room"
+      },
+      {
+        "id": "C",
+        "text": "Exchange tickets next week"
+      },
+      {
+        "id": "D",
+        "text": "Board at a different city"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "原票可免费搭乘 8:30 快车。"
+    ],
+    "sourceCategory": "交通公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Attention passengers. The 8:15 train to Riverside will depart twenty minutes late because maintenance crews are inspecting the tracks. Passengers may use their current tickets on the 8:30 express train at no additional charge.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "各位乘客请注意。由于维修人员正在检查轨道，上午八点十五分前往 Riverside 的列车将延误二十分钟。乘客可持原车票免费搭乘八点三十分的快车。",
+    "groupId": "ocean:p4:P4-G01"
+  },
+  {
+    "id": "ocean:P4-021",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why is the speaker calling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To discuss an order"
+      },
+      {
+        "id": "B",
+        "text": "To schedule an interview"
+      },
+      {
+        "id": "C",
+        "text": "To announce a store opening"
+      },
+      {
+        "id": "D",
+        "text": "To collect a late payment"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "来电讨论订单 5842。"
+    ],
+    "sourceCategory": "语音留言",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Hello, this is Karen from Apex Office Supplies. I'm calling about order 5842. The blue folders are temporarily out of stock, so we can send green ones today or ship the blue folders next Monday. Please call me before 4 P.M. to let me know which option you prefer.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "您好，我是 Apex 办公用品公司的 Karen。我来电是关于订单 5842。蓝色文件夹暂时缺货，因此我们可以今天寄出绿色款，或在下周一寄出蓝色款。请在下午四点前回电，告诉我您偏好哪个方案。",
+    "groupId": "ocean:p4:P4-G02"
+  },
+  {
+    "id": "ocean:P4-022",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What item is unavailable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blue folders"
+      },
+      {
+        "id": "B",
+        "text": "Green chairs"
+      },
+      {
+        "id": "C",
+        "text": "Printer paper"
+      },
+      {
+        "id": "D",
+        "text": "Desk lamps"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "蓝色文件夹缺货。"
+    ],
+    "sourceCategory": "语音留言",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Hello, this is Karen from Apex Office Supplies. I'm calling about order 5842. The blue folders are temporarily out of stock, so we can send green ones today or ship the blue folders next Monday. Please call me before 4 P.M. to let me know which option you prefer.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "您好，我是 Apex 办公用品公司的 Karen。我来电是关于订单 5842。蓝色文件夹暂时缺货，因此我们可以今天寄出绿色款，或在下周一寄出蓝色款。请在下午四点前回电，告诉我您偏好哪个方案。",
+    "groupId": "ocean:p4:P4-G02"
+  },
+  {
+    "id": "ocean:P4-023",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the speaker request?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A decision before 4 P.M."
+      },
+      {
+        "id": "B",
+        "text": "A new purchase order"
+      },
+      {
+        "id": "C",
+        "text": "A delivery address"
+      },
+      {
+        "id": "D",
+        "text": "A product brochure"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "要求四点前回复选项。"
+    ],
+    "sourceCategory": "语音留言",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Hello, this is Karen from Apex Office Supplies. I'm calling about order 5842. The blue folders are temporarily out of stock, so we can send green ones today or ship the blue folders next Monday. Please call me before 4 P.M. to let me know which option you prefer.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "您好，我是 Apex 办公用品公司的 Karen。我来电是关于订单 5842。蓝色文件夹暂时缺货，因此我们可以今天寄出绿色款，或在下周一寄出蓝色款。请在下午四点前回电，告诉我您偏好哪个方案。",
+    "groupId": "ocean:p4:P4-G02"
+  },
+  {
+    "id": "ocean:P4-031",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where is the announcement being made?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At a museum"
+      },
+      {
+        "id": "B",
+        "text": "At a restaurant"
+      },
+      {
+        "id": "C",
+        "text": "At a factory"
+      },
+      {
+        "id": "D",
+        "text": "At an airport"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "内容提及 exhibit、guided tours、galleries。"
+    ],
+    "sourceCategory": "场馆公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Welcome to the City Design Museum. The photography exhibit on the second floor opens at 10:30. Guided tours begin every hour in the main lobby. Please note that food and beverages are not permitted inside the galleries.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "欢迎来到市立设计博物馆。二楼的摄影展于十点三十分开放。导航每小时于主大厅出发。请注意，展厅内禁止携带食物与饮料。",
+    "groupId": "ocean:p4:P4-G03"
+  },
+  {
+    "id": "ocean:P4-032",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When does the photography exhibit open?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At 10:30"
+      },
+      {
+        "id": "B",
+        "text": "At 9:00"
+      },
+      {
+        "id": "C",
+        "text": "At noon"
+      },
+      {
+        "id": "D",
+        "text": "At 1:30"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告明确说 10:30。"
+    ],
+    "sourceCategory": "场馆公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Welcome to the City Design Museum. The photography exhibit on the second floor opens at 10:30. Guided tours begin every hour in the main lobby. Please note that food and beverages are not permitted inside the galleries.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "欢迎来到市立设计博物馆。二楼的摄影展于十点三十分开放。导航每小时于主大厅出发。请注意，展厅内禁止携带食物与饮料。",
+    "groupId": "ocean:p4:P4-G03"
+  },
+  {
+    "id": "ocean:P4-033",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is prohibited in the galleries?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Food and drinks"
+      },
+      {
+        "id": "B",
+        "text": "Photography"
+      },
+      {
+        "id": "C",
+        "text": "Guided tours"
+      },
+      {
+        "id": "D",
+        "text": "Children"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "展厅禁止饮食。"
+    ],
+    "sourceCategory": "场馆公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Welcome to the City Design Museum. The photography exhibit on the second floor opens at 10:30. Guided tours begin every hour in the main lobby. Please note that food and beverages are not permitted inside the galleries.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "欢迎来到市立设计博物馆。二楼的摄影展于十点三十分开放。导航每小时于主大厅出发。请注意，展厅内禁止携带食物与饮料。",
+    "groupId": "ocean:p4:P4-G03"
+  },
+  {
+    "id": "ocean:P4-041",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will be closed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A stairwell"
+      },
+      {
+        "id": "B",
+        "text": "A cafeteria"
+      },
+      {
+        "id": "C",
+        "text": "A loading dock"
+      },
+      {
+        "id": "D",
+        "text": "An elevator"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "西侧楼梯间将关闭。"
+    ],
+    "sourceCategory": "公司安全",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "This is a reminder that the west stairwell will be closed tomorrow from 9 A.M. until 1 P.M. for safety inspections. During that time, employees should use the elevators near the cafeteria or the east stairwell. Deliveries should enter through the loading dock on Pine Street.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "提醒各位，西侧楼梯间将于明日上午九点至下午一点因安全检查而关闭。期间员工应使用员工餐厅附近的电梯或东侧楼梯间。送货车辆应由 Pine Street 的装卸区进入。",
+    "groupId": "ocean:p4:P4-G04"
+  },
+  {
+    "id": "ocean:P4-042",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What should employees use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The elevators or east stairwell"
+      },
+      {
+        "id": "B",
+        "text": "The Pine Street entrance only"
+      },
+      {
+        "id": "C",
+        "text": "The west stairwell"
+      },
+      {
+        "id": "D",
+        "text": "The emergency exit"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告指定电梯或东侧楼梯间。"
+    ],
+    "sourceCategory": "公司安全",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "This is a reminder that the west stairwell will be closed tomorrow from 9 A.M. until 1 P.M. for safety inspections. During that time, employees should use the elevators near the cafeteria or the east stairwell. Deliveries should enter through the loading dock on Pine Street.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "提醒各位，西侧楼梯间将于明日上午九点至下午一点因安全检查而关闭。期间员工应使用员工餐厅附近的电梯或东侧楼梯间。送货车辆应由 Pine Street 的装卸区进入。",
+    "groupId": "ocean:p4:P4-G04"
+  },
+  {
+    "id": "ocean:P4-043",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where should deliveries enter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Through the loading dock"
+      },
+      {
+        "id": "B",
+        "text": "Through the cafeteria"
+      },
+      {
+        "id": "C",
+        "text": "Through the main lobby"
+      },
+      {
+        "id": "D",
+        "text": "Through the west stairwell"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "货运应从 Pine Street 装卸区进入。"
+    ],
+    "sourceCategory": "公司安全",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "This is a reminder that the west stairwell will be closed tomorrow from 9 A.M. until 1 P.M. for safety inspections. During that time, employees should use the elevators near the cafeteria or the east stairwell. Deliveries should enter through the loading dock on Pine Street.",
+    "tags": [
+      "talk"
+    ],
+    "audioTranslation": "提醒各位，西侧楼梯间将于明日上午九点至下午一点因安全检查而关闭。期间员工应使用员工餐厅附近的电梯或东侧楼梯间。送货车辆应由 Pine Street 的装卸区进入。",
+    "groupId": "ocean:p4:P4-G04"
+  },
+  {
+    "id": "ocean:P4-051",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What has changed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A department has moved"
+      },
+      {
+        "id": "B",
+        "text": "The store has closed"
+      },
+      {
+        "id": "C",
+        "text": "Parking fees have increased"
+      },
+      {
+        "id": "D",
+        "text": "A product has been recalled"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "家电部门移到二楼。"
+    ],
+    "sourceCategory": "商店公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Good morning, shoppers. Beginning today, the home appliance department has moved from the third floor to the newly renovated second floor. To celebrate, all small kitchen appliances are fifteen percent off through Sunday. Please ask a sales associate for assistance.",
+    "audioTranslation": "各位顾客早安。从今天开始，家电部门已从三楼搬到新整修完成的二楼。为了庆祝，所有小型厨房家电到星期日为止一律九折五。需要协助请洽销售人员。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G05"
+  },
+  {
+    "id": "ocean:P4-052",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is discounted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Small kitchen appliances"
+      },
+      {
+        "id": "B",
+        "text": "All furniture"
+      },
+      {
+        "id": "C",
+        "text": "Delivery services"
+      },
+      {
+        "id": "D",
+        "text": "Restaurant meals"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "小型厨房家电打八五折。"
+    ],
+    "sourceCategory": "商店公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Good morning, shoppers. Beginning today, the home appliance department has moved from the third floor to the newly renovated second floor. To celebrate, all small kitchen appliances are fifteen percent off through Sunday. Please ask a sales associate for assistance.",
+    "audioTranslation": "各位顾客早安。从今天开始，家电部门已从三楼搬到新整修完成的二楼。为了庆祝，所有小型厨房家电到星期日为止一律九折五。需要协助请洽销售人员。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G05"
+  },
+  {
+    "id": "ocean:P4-053",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Until when is the discount offered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Through Sunday"
+      },
+      {
+        "id": "B",
+        "text": "Until noon today"
+      },
+      {
+        "id": "C",
+        "text": "For one month"
+      },
+      {
+        "id": "D",
+        "text": "Through Friday"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告明确说 through Sunday。"
+    ],
+    "sourceCategory": "商店公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Good morning, shoppers. Beginning today, the home appliance department has moved from the third floor to the newly renovated second floor. To celebrate, all small kitchen appliances are fifteen percent off through Sunday. Please ask a sales associate for assistance.",
+    "audioTranslation": "各位顾客早安。从今天开始，家电部门已从三楼搬到新整修完成的二楼。为了庆祝，所有小型厨房家电到星期日为止一律九折五。需要协助请洽销售人员。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G05"
+  },
+  {
+    "id": "ocean:P4-061",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What should listeners do first?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sign an attendance sheet"
+      },
+      {
+        "id": "B",
+        "text": "Go to the cafeteria"
+      },
+      {
+        "id": "C",
+        "text": "Put on safety equipment"
+      },
+      {
+        "id": "D",
+        "text": "Watch an outdoor demonstration"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "开始前先签到并领手册。"
+    ],
+    "sourceCategory": "会议开场",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Before we begin today's safety workshop, please sign the attendance sheet near the entrance and collect a training booklet. The morning session will end at eleven forty-five, followed by lunch in the cafeteria. The afternoon demonstration will take place outdoors, so please bring your identification badge.",
+    "audioTranslation": "在今天的安全工作坊开始前，请在入口附近的签到表签名，并领取训练手册。上午课程将于十一点四十五分结束，之后在员工餐厅用餐。下午的示范将在户外举行，因此请携带识别证。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G06"
+  },
+  {
+    "id": "ocean:P4-062",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What happens after the morning session?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lunch is served"
+      },
+      {
+        "id": "B",
+        "text": "A test is given"
+      },
+      {
+        "id": "C",
+        "text": "The workshop ends"
+      },
+      {
+        "id": "D",
+        "text": "A bus departs"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "上午课程后在餐厅用餐。"
+    ],
+    "sourceCategory": "会议开场",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Before we begin today's safety workshop, please sign the attendance sheet near the entrance and collect a training booklet. The morning session will end at eleven forty-five, followed by lunch in the cafeteria. The afternoon demonstration will take place outdoors, so please bring your identification badge.",
+    "audioTranslation": "在今天的安全工作坊开始前，请在入口附近的签到表签名，并领取训练手册。上午课程将于十一点四十五分结束，之后在员工餐厅用餐。下午的示范将在户外举行，因此请携带识别证。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G06"
+  },
+  {
+    "id": "ocean:P4-063",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why should listeners bring an identification badge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The afternoon activity is outdoors"
+      },
+      {
+        "id": "B",
+        "text": "They need to borrow a booklet"
+      },
+      {
+        "id": "C",
+        "text": "The cafeteria requires payment"
+      },
+      {
+        "id": "D",
+        "text": "The entrance is being repaired"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "下午示范在户外，需携带识别证。"
+    ],
+    "sourceCategory": "会议开场",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Before we begin today's safety workshop, please sign the attendance sheet near the entrance and collect a training booklet. The morning session will end at eleven forty-five, followed by lunch in the cafeteria. The afternoon demonstration will take place outdoors, so please bring your identification badge.",
+    "audioTranslation": "在今天的安全工作坊开始前，请在入口附近的签到表签名，并领取训练手册。上午课程将于十一点四十五分结束，之后在员工餐厅用餐。下午的示范将在户外举行，因此请携带识别证。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G06"
+  },
+  {
+    "id": "ocean:P4-G07-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will happen tomorrow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The water will be turned off temporarily"
+      },
+      {
+        "id": "B",
+        "text": "The fourth floor will close permanently"
+      },
+      {
+        "id": "C",
+        "text": "Employees will move offices"
+      },
+      {
+        "id": "D",
+        "text": "A new restroom will open"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "明天会暂时停水。"
+    ],
+    "sourceCategory": "办公室公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Employees on the fourth floor should be aware that the water supply will be turned off tomorrow from ten A.M. until noon while a pipe is replaced. Restrooms on the third and fifth floors will remain available. Please direct any questions to the facilities department.",
+    "audioTranslation": "四楼员工请注意，因更换水管，明日上午十点至中午将暂停供水。三楼与五楼的洗手间仍可使用。如有任何问题，请洽设施管理部门。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G07"
+  },
+  {
+    "id": "ocean:P4-G07-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Which restrooms will remain available?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Those on the third and fifth floors"
+      },
+      {
+        "id": "B",
+        "text": "Only those on the fourth floor"
+      },
+      {
+        "id": "C",
+        "text": "Those near the cafeteria"
+      },
+      {
+        "id": "D",
+        "text": "Only those in the lobby"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "三楼与五楼可使用。"
+    ],
+    "sourceCategory": "办公室公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Employees on the fourth floor should be aware that the water supply will be turned off tomorrow from ten A.M. until noon while a pipe is replaced. Restrooms on the third and fifth floors will remain available. Please direct any questions to the facilities department.",
+    "audioTranslation": "四楼员工请注意，因更换水管，明日上午十点至中午将暂停供水。三楼与五楼的洗手间仍可使用。如有任何问题，请洽设施管理部门。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G07"
+  },
+  {
+    "id": "ocean:P4-G07-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Whom should employees contact with questions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The facilities department"
+      },
+      {
+        "id": "B",
+        "text": "The accounting department"
+      },
+      {
+        "id": "C",
+        "text": "The security office"
+      },
+      {
+        "id": "D",
+        "text": "The cafeteria manager"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "问题请洽设施部门。"
+    ],
+    "sourceCategory": "办公室公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Employees on the fourth floor should be aware that the water supply will be turned off tomorrow from ten A.M. until noon while a pipe is replaced. Restrooms on the third and fifth floors will remain available. Please direct any questions to the facilities department.",
+    "audioTranslation": "四楼员工请注意，因更换水管，明日上午十点至中午将暂停供水。三楼与五楼的洗手间仍可使用。如有任何问题，请洽设施管理部门。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G07"
+  },
+  {
+    "id": "ocean:P4-G08-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where will the keynote speech take place?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the Grand Hall"
+      },
+      {
+        "id": "B",
+        "text": "In a hotel restaurant"
+      },
+      {
+        "id": "C",
+        "text": "In the registration office"
+      },
+      {
+        "id": "D",
+        "text": "In a small workshop room"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "主题演讲在大礼堂。"
+    ],
+    "sourceCategory": "商务活动",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Thank you for attending the Regional Entrepreneurs Conference. The keynote speech will begin in the Grand Hall at nine thirty. After the speech, participants may choose from three smaller workshops. A schedule and room map are included inside your name badge holder.",
+    "audioTranslation": "感谢各位参加区域创业家会议。主题演讲将于九点三十分在大礼堂开始。演讲结束后，参加者可从三场小型工作坊中选择。时程表与会议室地图放在名牌套内。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G08"
+  },
+  {
+    "id": "ocean:P4-G08-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What may participants do after the speech?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Attend one of three workshops"
+      },
+      {
+        "id": "B",
+        "text": "Leave for the airport"
+      },
+      {
+        "id": "C",
+        "text": "Collect a refund"
+      },
+      {
+        "id": "D",
+        "text": "Meet the keynote speaker privately"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "之后可选择三场工作坊之一。"
+    ],
+    "sourceCategory": "商务活动",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Thank you for attending the Regional Entrepreneurs Conference. The keynote speech will begin in the Grand Hall at nine thirty. After the speech, participants may choose from three smaller workshops. A schedule and room map are included inside your name badge holder.",
+    "audioTranslation": "感谢各位参加区域创业家会议。主题演讲将于九点三十分在大礼堂开始。演讲结束后，参加者可从三场小型工作坊中选择。时程表与会议室地图放在名牌套内。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G08"
+  },
+  {
+    "id": "ocean:P4-G08-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where can participants find a room map?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inside the name badge holder"
+      },
+      {
+        "id": "B",
+        "text": "At the parking entrance"
+      },
+      {
+        "id": "C",
+        "text": "On the conference website only"
+      },
+      {
+        "id": "D",
+        "text": "Under their seats"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "地图放在名牌套内。"
+    ],
+    "sourceCategory": "商务活动",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Thank you for attending the Regional Entrepreneurs Conference. The keynote speech will begin in the Grand Hall at nine thirty. After the speech, participants may choose from three smaller workshops. A schedule and room map are included inside your name badge holder.",
+    "audioTranslation": "感谢各位参加区域创业家会议。主题演讲将于九点三十分在大礼堂开始。演讲结束后，参加者可从三场小型工作坊中选择。时程表与会议室地图放在名牌套内。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G08"
+  },
+  {
+    "id": "ocean:P4-G09-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When is the showroom closed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "On Sunday"
+      },
+      {
+        "id": "B",
+        "text": "On Saturday"
+      },
+      {
+        "id": "C",
+        "text": "On Monday"
+      },
+      {
+        "id": "D",
+        "text": "Every afternoon"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "营业日为周一至周六，因此周日休息。"
+    ],
+    "sourceCategory": "商店语音",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Thank you for calling Martin's Furniture. Our showroom is open Monday through Saturday from nine to six. For information about an existing delivery, press one. To schedule a design consultation, press two. To speak with a billing representative, remain on the line.",
+    "audioTranslation": "感谢致电 Martin's Furniture。我们的展示间周一至周六上午九点到下午六点营业。查询既有配送请按一；预约设计咨询请按二；如需帐务人员服务，请不要挂断。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G09"
+  },
+  {
+    "id": "ocean:P4-G09-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What should callers do to arrange a design consultation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Press two"
+      },
+      {
+        "id": "B",
+        "text": "Press one"
+      },
+      {
+        "id": "C",
+        "text": "Visit the showroom"
+      },
+      {
+        "id": "D",
+        "text": "Remain on the line"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "设计咨询按二。"
+    ],
+    "sourceCategory": "商店语音",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Thank you for calling Martin's Furniture. Our showroom is open Monday through Saturday from nine to six. For information about an existing delivery, press one. To schedule a design consultation, press two. To speak with a billing representative, remain on the line.",
+    "audioTranslation": "感谢致电 Martin's Furniture。我们的展示间周一至周六上午九点到下午六点营业。查询既有配送请按一；预约设计咨询请按二；如需帐务人员服务，请不要挂断。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G09"
+  },
+  {
+    "id": "ocean:P4-G09-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why should a caller remain on the line?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To speak with a billing representative"
+      },
+      {
+        "id": "B",
+        "text": "To change a delivery address"
+      },
+      {
+        "id": "C",
+        "text": "To hear store hours again"
+      },
+      {
+        "id": "D",
+        "text": "To order new furniture"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "留在在线可与帐务人员通话。"
+    ],
+    "sourceCategory": "商店语音",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "Thank you for calling Martin's Furniture. Our showroom is open Monday through Saturday from nine to six. For information about an existing delivery, press one. To schedule a design consultation, press two. To speak with a billing representative, remain on the line.",
+    "audioTranslation": "感谢致电 Martin's Furniture。我们的展示间周一至周六上午九点到下午六点营业。查询既有配送请按一；预约设计咨询请按二；如需帐务人员服务，请不要挂断。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G09"
+  },
+  {
+    "id": "ocean:P4-G10-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where should passengers go?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gate 16"
+      },
+      {
+        "id": "B",
+        "text": "Gate 20"
+      },
+      {
+        "id": "C",
+        "text": "The baggage office"
+      },
+      {
+        "id": "D",
+        "text": "The ticket counter"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "乘客应前往十六号登机门。"
+    ],
+    "sourceCategory": "机场公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Passengers traveling on Flight 482 to Vancouver should proceed to Gate 16. Boarding will begin at five forty instead of five twenty because the aircraft arrived late. Passengers requiring assistance may speak with an agent at the service desk beside the gate.",
+    "audioTranslation": "搭乘 482 班机前往温哥华的旅客请前往十六号登机门。由于飞机抵达延误，登机时间将由五点二十分改为五点四十分。需要协助的旅客可洽登机门旁服务柜台的人员。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G10"
+  },
+  {
+    "id": "ocean:P4-G10-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why will boarding begin late?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The aircraft arrived late"
+      },
+      {
+        "id": "B",
+        "text": "The weather is severe"
+      },
+      {
+        "id": "C",
+        "text": "The gate is being repaired"
+      },
+      {
+        "id": "D",
+        "text": "The crew is in a meeting"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "因为飞机晚到。"
+    ],
+    "sourceCategory": "机场公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Passengers traveling on Flight 482 to Vancouver should proceed to Gate 16. Boarding will begin at five forty instead of five twenty because the aircraft arrived late. Passengers requiring assistance may speak with an agent at the service desk beside the gate.",
+    "audioTranslation": "搭乘 482 班机前往温哥华的旅客请前往十六号登机门。由于飞机抵达延误，登机时间将由五点二十分改为五点四十分。需要协助的旅客可洽登机门旁服务柜台的人员。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G10"
+  },
+  {
+    "id": "ocean:P4-G10-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where can passengers request assistance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At a service desk beside the gate"
+      },
+      {
+        "id": "B",
+        "text": "At the parking office"
+      },
+      {
+        "id": "C",
+        "text": "Inside the aircraft"
+      },
+      {
+        "id": "D",
+        "text": "At the baggage carousel"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "可洽登机门旁服务柜台。"
+    ],
+    "sourceCategory": "机场公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Passengers traveling on Flight 482 to Vancouver should proceed to Gate 16. Boarding will begin at five forty instead of five twenty because the aircraft arrived late. Passengers requiring assistance may speak with an agent at the service desk beside the gate.",
+    "audioTranslation": "搭乘 482 班机前往温哥华的旅客请前往十六号登机门。由于飞机抵达延误，登机时间将由五点二十分改为五点四十分。需要协助的旅客可洽登机门旁服务柜台的人员。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G10"
+  },
+  {
+    "id": "ocean:P4-G11-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why will the information desk close early?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staff members will attend training"
+      },
+      {
+        "id": "B",
+        "text": "The lobby will be painted"
+      },
+      {
+        "id": "C",
+        "text": "Security equipment is being replaced"
+      },
+      {
+        "id": "D",
+        "text": "The building is closing"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "提早关闭是因为员工训练。"
+    ],
+    "sourceCategory": "大楼公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "The main lobby information desk will close at four o'clock today for staff training. Visitors arriving after four should check in with the security officer at the south entrance. The information desk will reopen at its normal time tomorrow morning.",
+    "audioTranslation": "大厅服务台今天因员工训练将于四点关闭。四点后抵达的访客应在南侧入口向警卫办理登记。服务台明早将依正常时间重新开放。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G11"
+  },
+  {
+    "id": "ocean:P4-G11-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where should late visitors check in?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the south entrance"
+      },
+      {
+        "id": "B",
+        "text": "At the parking office"
+      },
+      {
+        "id": "C",
+        "text": "On the second floor"
+      },
+      {
+        "id": "D",
+        "text": "At the main information desk"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "四点后应到南侧入口。"
+    ],
+    "sourceCategory": "大楼公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "The main lobby information desk will close at four o'clock today for staff training. Visitors arriving after four should check in with the security officer at the south entrance. The information desk will reopen at its normal time tomorrow morning.",
+    "audioTranslation": "大厅服务台今天因员工训练将于四点关闭。四点后抵达的访客应在南侧入口向警卫办理登记。服务台明早将依正常时间重新开放。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G11"
+  },
+  {
+    "id": "ocean:P4-G11-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When will the desk reopen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tomorrow morning"
+      },
+      {
+        "id": "B",
+        "text": "At four today"
+      },
+      {
+        "id": "C",
+        "text": "Next Monday"
+      },
+      {
+        "id": "D",
+        "text": "After lunch today"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "明早恢复正常服务。"
+    ],
+    "sourceCategory": "大楼公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "The main lobby information desk will close at four o'clock today for staff training. Visitors arriving after four should check in with the security officer at the south entrance. The information desk will reopen at its normal time tomorrow morning.",
+    "audioTranslation": "大厅服务台今天因员工训练将于四点关闭。四点后抵达的访客应在南侧入口向警卫办理登记。服务台明早将依正常时间重新开放。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G11"
+  },
+  {
+    "id": "ocean:P4-G12-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What should users do before first use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remove a covering from the filter"
+      },
+      {
+        "id": "B",
+        "text": "Order a replacement filter"
+      },
+      {
+        "id": "C",
+        "text": "Place the unit against a wall"
+      },
+      {
+        "id": "D",
+        "text": "Turn the indicator light orange"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "首次使用前要移除滤网保护膜。"
+    ],
+    "sourceCategory": "产品说明",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Thank you for purchasing the CleanAir 500 purifier. Before first use, remove the protective covering from the filter and place the unit at least thirty centimeters from a wall. The indicator light will turn orange when the filter needs to be replaced. Replacement filters can be ordered through our website.",
+    "audioTranslation": "感谢您购买 CleanAir 500 空气清净机。首次使用前，请移除滤网保护膜，并将机器放在离墙至少三十公分处。需要更换滤网时，指示灯会变成橘色。替换滤网可通过本公司网站订购。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G12"
+  },
+  {
+    "id": "ocean:P4-G12-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "How far should the unit be from a wall?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At least thirty centimeters"
+      },
+      {
+        "id": "B",
+        "text": "Exactly five centimeters"
+      },
+      {
+        "id": "C",
+        "text": "More than three meters"
+      },
+      {
+        "id": "D",
+        "text": "It may touch the wall"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "至少离墙三十公分。"
+    ],
+    "sourceCategory": "产品说明",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Thank you for purchasing the CleanAir 500 purifier. Before first use, remove the protective covering from the filter and place the unit at least thirty centimeters from a wall. The indicator light will turn orange when the filter needs to be replaced. Replacement filters can be ordered through our website.",
+    "audioTranslation": "感谢您购买 CleanAir 500 空气清净机。首次使用前，请移除滤网保护膜，并将机器放在离墙至少三十公分处。需要更换滤网时，指示灯会变成橘色。替换滤网可通过本公司网站订购。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G12"
+  },
+  {
+    "id": "ocean:P4-G12-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does an orange light indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The filter needs replacement"
+      },
+      {
+        "id": "B",
+        "text": "The unit is too far from a wall"
+      },
+      {
+        "id": "C",
+        "text": "The website is unavailable"
+      },
+      {
+        "id": "D",
+        "text": "The covering is still attached"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "橘色灯表示需要更换滤网。"
+    ],
+    "sourceCategory": "产品说明",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Thank you for purchasing the CleanAir 500 purifier. Before first use, remove the protective covering from the filter and place the unit at least thirty centimeters from a wall. The indicator light will turn orange when the filter needs to be replaced. Replacement filters can be ordered through our website.",
+    "audioTranslation": "感谢您购买 CleanAir 500 空气清净机。首次使用前，请移除滤网保护膜，并将机器放在离墙至少三十公分处。需要更换滤网时，指示灯会变成橘色。替换滤网可通过本公司网站订购。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G12"
+  },
+  {
+    "id": "ocean:P4-G13-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why will the study area be unavailable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "New lighting is being installed"
+      },
+      {
+        "id": "B",
+        "text": "A private event is being held"
+      },
+      {
+        "id": "C",
+        "text": "The library is closing early"
+      },
+      {
+        "id": "D",
+        "text": "Books are being moved"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "二楼要安装新照明。"
+    ],
+    "sourceCategory": "图书馆公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "The second-floor study area will be unavailable from one to three this afternoon while new lighting is installed. Visitors may use the quiet room on the first floor during that period. Group study rooms are not affected and will remain open.",
+    "audioTranslation": "二楼自习区今天下午一点到三点因安装新照明设备而暂停使用。期间访客可使用一楼安静阅览室。团体自习室不受影响，仍照常开放。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G13"
+  },
+  {
+    "id": "ocean:P4-G13-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What may visitors use instead?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The first-floor quiet room"
+      },
+      {
+        "id": "B",
+        "text": "The employee cafeteria"
+      },
+      {
+        "id": "C",
+        "text": "The outdoor reading garden only"
+      },
+      {
+        "id": "D",
+        "text": "The second-floor hallway"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "可改用一楼安静阅览室。"
+    ],
+    "sourceCategory": "图书馆公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "The second-floor study area will be unavailable from one to three this afternoon while new lighting is installed. Visitors may use the quiet room on the first floor during that period. Group study rooms are not affected and will remain open.",
+    "audioTranslation": "二楼自习区今天下午一点到三点因安装新照明设备而暂停使用。期间访客可使用一楼安静阅览室。团体自习室不受影响，仍照常开放。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G13"
+  },
+  {
+    "id": "ocean:P4-G13-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will remain open?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Group study rooms"
+      },
+      {
+        "id": "B",
+        "text": "The entire second floor"
+      },
+      {
+        "id": "C",
+        "text": "The lighting store"
+      },
+      {
+        "id": "D",
+        "text": "The information desk only"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "团体自习室照常开放。"
+    ],
+    "sourceCategory": "图书馆公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "The second-floor study area will be unavailable from one to three this afternoon while new lighting is installed. Visitors may use the quiet room on the first floor during that period. Group study rooms are not affected and will remain open.",
+    "audioTranslation": "二楼自习区今天下午一点到三点因安装新照明设备而暂停使用。期间访客可使用一楼安静阅览室。团体自习室不受影响，仍照常开放。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G13"
+  },
+  {
+    "id": "ocean:P4-G14-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where is breakfast served?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the Garden Restaurant"
+      },
+      {
+        "id": "B",
+        "text": "In the east lobby"
+      },
+      {
+        "id": "C",
+        "text": "At the front desk"
+      },
+      {
+        "id": "D",
+        "text": "On the airport shuttle"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "早餐在 Garden Restaurant。"
+    ],
+    "sourceCategory": "饭店语音",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Welcome to the Grand Meridian Hotel. Breakfast is served in the Garden Restaurant from six thirty to ten. Guests who have booked an airport shuttle should meet the driver in the east lobby ten minutes before departure. For late checkout requests, please contact the front desk before eleven A.M.",
+    "audioTranslation": "欢迎入住 Grand Meridian Hotel。早餐于六点半至十点在 Garden Restaurant 供应。已预约机场接驳的旅客应在出发前十分钟到东侧大厅与司机会合。若需延后退房，请于上午十一点前联络柜台。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G14"
+  },
+  {
+    "id": "ocean:P4-G14-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When should shuttle passengers meet the driver?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ten minutes before departure"
+      },
+      {
+        "id": "B",
+        "text": "At six thirty"
+      },
+      {
+        "id": "C",
+        "text": "After checkout"
+      },
+      {
+        "id": "D",
+        "text": "At eleven A.M."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "出发前十分钟会合。"
+    ],
+    "sourceCategory": "饭店语音",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Welcome to the Grand Meridian Hotel. Breakfast is served in the Garden Restaurant from six thirty to ten. Guests who have booked an airport shuttle should meet the driver in the east lobby ten minutes before departure. For late checkout requests, please contact the front desk before eleven A.M.",
+    "audioTranslation": "欢迎入住 Grand Meridian Hotel。早餐于六点半至十点在 Garden Restaurant 供应。已预约机场接驳的旅客应在出发前十分钟到东侧大厅与司机会合。若需延后退房，请于上午十一点前联络柜台。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G14"
+  },
+  {
+    "id": "ocean:P4-G14-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What should guests do to request late checkout?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contact the front desk before eleven"
+      },
+      {
+        "id": "B",
+        "text": "Meet the shuttle driver"
+      },
+      {
+        "id": "C",
+        "text": "Visit the restaurant"
+      },
+      {
+        "id": "D",
+        "text": "Call the airport"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "十一点前联络柜台。"
+    ],
+    "sourceCategory": "饭店语音",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "Welcome to the Grand Meridian Hotel. Breakfast is served in the Garden Restaurant from six thirty to ten. Guests who have booked an airport shuttle should meet the driver in the east lobby ten minutes before departure. For late checkout requests, please contact the front desk before eleven A.M.",
+    "audioTranslation": "欢迎入住 Grand Meridian Hotel。早餐于六点半至十点在 Garden Restaurant 供应。已预约机场接驳的旅客应在出发前十分钟到东侧大厅与司机会合。若需延后退房，请于上午十一点前联络柜台。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G14"
+  },
+  {
+    "id": "ocean:P4-G15-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where should participants meet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the north parking lot"
+      },
+      {
+        "id": "B",
+        "text": "At Riverside Park directly"
+      },
+      {
+        "id": "C",
+        "text": "Inside the cafeteria"
+      },
+      {
+        "id": "D",
+        "text": "At the train station"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "集合地点是北侧停车场。"
+    ],
+    "sourceCategory": "公司活动",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "This Friday's employee volunteer event will begin at eight thirty in the north parking lot. Buses will transport participants to the Riverside Park cleanup site. Gloves and trash bags will be provided, but volunteers should bring drinking water and wear comfortable shoes.",
+    "audioTranslation": "本周五员工志工活动将于八点半在北侧停车场集合。巴士会载参加者前往 Riverside Park 清理地点。现场提供手套与垃圾袋，但志工应自备饮用水并穿着舒适鞋子。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G15"
+  },
+  {
+    "id": "ocean:P4-G15-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will be provided?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gloves and trash bags"
+      },
+      {
+        "id": "B",
+        "text": "Drinking water"
+      },
+      {
+        "id": "C",
+        "text": "Comfortable shoes"
+      },
+      {
+        "id": "D",
+        "text": "Breakfast"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "提供手套与垃圾袋。"
+    ],
+    "sourceCategory": "公司活动",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "This Friday's employee volunteer event will begin at eight thirty in the north parking lot. Buses will transport participants to the Riverside Park cleanup site. Gloves and trash bags will be provided, but volunteers should bring drinking water and wear comfortable shoes.",
+    "audioTranslation": "本周五员工志工活动将于八点半在北侧停车场集合。巴士会载参加者前往 Riverside Park 清理地点。现场提供手套与垃圾袋，但志工应自备饮用水并穿着舒适鞋子。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G15"
+  },
+  {
+    "id": "ocean:P4-G15-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What should volunteers bring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Drinking water"
+      },
+      {
+        "id": "B",
+        "text": "A bus ticket"
+      },
+      {
+        "id": "C",
+        "text": "Cleaning gloves"
+      },
+      {
+        "id": "D",
+        "text": "A printed map"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "需自备饮用水。"
+    ],
+    "sourceCategory": "公司活动",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "This Friday's employee volunteer event will begin at eight thirty in the north parking lot. Buses will transport participants to the Riverside Park cleanup site. Gloves and trash bags will be provided, but volunteers should bring drinking water and wear comfortable shoes.",
+    "audioTranslation": "本周五员工志工活动将于八点半在北侧停车场集合。巴士会载参加者前往 Riverside Park 清理地点。现场提供手套与垃圾袋，但志工应自备饮用水并穿着舒适鞋子。",
+    "tags": [
+      "talk",
+      "listening"
+    ],
+    "groupId": "ocean:p4:P4-G15"
+  },
+  {
+    "id": "ocean:P4-046-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is the announcement mainly about?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A new mobile check-in feature"
+      },
+      {
+        "id": "B",
+        "text": "A change in parking fees"
+      },
+      {
+        "id": "C",
+        "text": "A cafeteria renovation"
+      },
+      {
+        "id": "D",
+        "text": "A cancelled software order"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告主要说明员工可使用公司手机 app 在大厅 kiosk 办理报到，因此主题是新的手机报到功能。"
+    ],
+    "sourceCategory": "公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "这则公告主要关于什么？",
+    "audioText": "Good morning. Beginning Monday, employees who visit the client center may use the company mobile app to check in at the lobby kiosk. After opening the app, select Client Center Visit and scan the code displayed on the kiosk screen. A printed badge will still be required, so please pick it up before entering the meeting area. If you have trouble with the app, ask the reception team for assistance.",
+    "audioTranslation": "早安。从星期一开始，前往客户中心的员工可以使用公司手机 app 在大厅自助机报到。开启 app 后，选择 Client Center Visit，并扫描自助机屏幕上的代码。仍然需要纸本识别证，因此进入会议区前请先领取。如果使用 app 遇到问题，请向接待团队寻求协助。",
+    "tags": [
+      "listening",
+      "talk",
+      "announcement",
+      "mobile-app"
+    ],
+    "sourceNote": "Original Part 4 talk for listening-prep timing validation.",
+    "groupId": "ocean:p4:P4-046"
+  },
+  {
+    "id": "ocean:P4-046-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What should employees scan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A code on a kiosk screen"
+      },
+      {
+        "id": "B",
+        "text": "A paper parking pass"
+      },
+      {
+        "id": "C",
+        "text": "A cafeteria receipt"
+      },
+      {
+        "id": "D",
+        "text": "A visitor's passport"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告提到 scan the code displayed on the kiosk screen，员工要扫描自助机屏幕上的代码。"
+    ],
+    "sourceCategory": "公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "员工应该扫描什么？",
+    "audioText": "Good morning. Beginning Monday, employees who visit the client center may use the company mobile app to check in at the lobby kiosk. After opening the app, select Client Center Visit and scan the code displayed on the kiosk screen. A printed badge will still be required, so please pick it up before entering the meeting area. If you have trouble with the app, ask the reception team for assistance.",
+    "audioTranslation": "早安。从星期一开始，前往客户中心的员工可以使用公司手机 app 在大厅自助机报到。开启 app 后，选择 Client Center Visit，并扫描自助机屏幕上的代码。仍然需要纸本识别证，因此进入会议区前请先领取。如果使用 app 遇到问题，请向接待团队寻求协助。",
+    "tags": [
+      "listening",
+      "talk",
+      "detail"
+    ],
+    "sourceNote": "Original Part 4 talk for listening-prep timing validation.",
+    "groupId": "ocean:p4:P4-046"
+  },
+  {
+    "id": "ocean:P4-046-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is still required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A printed badge"
+      },
+      {
+        "id": "B",
+        "text": "A parking receipt"
+      },
+      {
+        "id": "C",
+        "text": "A signed lunch form"
+      },
+      {
+        "id": "D",
+        "text": "A laptop password"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告明确说 A printed badge will still be required，表示仍需要纸本识别证。"
+    ],
+    "sourceCategory": "公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "仍然需要什么？",
+    "audioText": "Good morning. Beginning Monday, employees who visit the client center may use the company mobile app to check in at the lobby kiosk. After opening the app, select Client Center Visit and scan the code displayed on the kiosk screen. A printed badge will still be required, so please pick it up before entering the meeting area. If you have trouble with the app, ask the reception team for assistance.",
+    "audioTranslation": "早安。从星期一开始，前往客户中心的员工可以使用公司手机 app 在大厅自助机报到。开启 app 后，选择 Client Center Visit，并扫描自助机屏幕上的代码。仍然需要纸本识别证，因此进入会议区前请先领取。如果使用 app 遇到问题，请向接待团队寻求协助。",
+    "tags": [
+      "listening",
+      "talk",
+      "detail"
+    ],
+    "sourceNote": "Original Part 4 talk for listening-prep timing validation.",
+    "groupId": "ocean:p4:P4-046"
+  },
+  {
+    "id": "ocean:P4-047-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is the announcement mainly about?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A change to shuttle pickup locations"
+      },
+      {
+        "id": "B",
+        "text": "A discount at a coffee shop"
+      },
+      {
+        "id": "C",
+        "text": "A lost identification card"
+      },
+      {
+        "id": "D",
+        "text": "A new airport security rule"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告主要说明饭店接驳车改在北侧入口接送，因此主题是接驳车上车地点变更。"
+    ],
+    "sourceCategory": "旅客服务公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "这则公告主要关于什么？",
+    "audioText": "Attention hotel guests. Due to construction near the main entrance, airport shuttle pickup will move to the north entrance beginning this evening. Please follow the blue signs through the lobby and arrive at least five minutes before your scheduled departure. Staff members will be available to assist guests with luggage.",
+    "audioTranslation": "各位饭店旅客请注意。由于正门附近施工，机场接驳车从今晚开始改到北侧入口接送。请沿着大厅内的蓝色标示前往，并至少在预定出发前五分钟抵达。工作人员会协助旅客搬运行李。",
+    "tags": [
+      "listening",
+      "talk",
+      "announcement",
+      "travel",
+      "accent-practice"
+    ],
+    "sourceNote": "Original Part 4 talk for accent-selector listening practice.",
+    "groupId": "ocean:p4:P4-047"
+  },
+  {
+    "id": "ocean:P4-047-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where should guests go?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To the north entrance"
+      },
+      {
+        "id": "B",
+        "text": "To the coffee shop"
+      },
+      {
+        "id": "C",
+        "text": "To the parking office"
+      },
+      {
+        "id": "D",
+        "text": "To the business center"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告说 airport shuttle pickup will move to the north entrance，旅客要前往北侧入口。"
+    ],
+    "sourceCategory": "旅客服务公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "旅客应该去哪里？",
+    "audioText": "Attention hotel guests. Due to construction near the main entrance, airport shuttle pickup will move to the north entrance beginning this evening. Please follow the blue signs through the lobby and arrive at least five minutes before your scheduled departure. Staff members will be available to assist guests with luggage.",
+    "audioTranslation": "各位饭店旅客请注意。由于正门附近施工，机场接驳车从今晚开始改到北侧入口接送。请沿着大厅内的蓝色标示前往，并至少在预定出发前五分钟抵达。工作人员会协助旅客搬运行李。",
+    "tags": [
+      "listening",
+      "talk",
+      "detail",
+      "travel",
+      "accent-practice"
+    ],
+    "sourceNote": "Original Part 4 talk for accent-selector listening practice.",
+    "groupId": "ocean:p4:P4-047"
+  },
+  {
+    "id": "ocean:P4-047-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will staff members help with?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carrying luggage"
+      },
+      {
+        "id": "B",
+        "text": "Printing boarding passes"
+      },
+      {
+        "id": "C",
+        "text": "Changing room keys"
+      },
+      {
+        "id": "D",
+        "text": "Booking restaurant tables"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "最后一句说 staff members will be available to assist guests with luggage，因此会协助行李。"
+    ],
+    "sourceCategory": "旅客服务公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "工作人员会协助什么？",
+    "audioText": "Attention hotel guests. Due to construction near the main entrance, airport shuttle pickup will move to the north entrance beginning this evening. Please follow the blue signs through the lobby and arrive at least five minutes before your scheduled departure. Staff members will be available to assist guests with luggage.",
+    "audioTranslation": "各位饭店旅客请注意。由于正门附近施工，机场接驳车从今晚开始改到北侧入口接送。请沿着大厅内的蓝色标示前往，并至少在预定出发前五分钟抵达。工作人员会协助旅客搬运行李。",
+    "tags": [
+      "listening",
+      "talk",
+      "detail",
+      "travel",
+      "accent-practice"
+    ],
+    "sourceNote": "Original Part 4 talk for accent-selector listening practice.",
+    "groupId": "ocean:p4:P4-047"
+  },
+  {
+    "id": "ocean:P4-048-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is the announcement mainly about?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A temporary change to visitor check-in"
+      },
+      {
+        "id": "B",
+        "text": "A new cafeteria menu"
+      },
+      {
+        "id": "C",
+        "text": "A quarterly sales contest"
+      },
+      {
+        "id": "D",
+        "text": "A delay in payroll processing"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告主要说 lobby kiosk will be offline 和 visitors should check in at the security desk，主题是访客报到方式暂时改变。"
+    ],
+    "sourceCategory": "公司公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "这则公告主要关于什么？",
+    "audioText": "Attention all employees. The lobby check-in kiosk will be offline tomorrow while a software patch is installed. During this time, visitors should check in at the security desk and show a photo ID. Employees expecting guests should send the guest list to reception by 5 P.M. today.",
+    "audioTranslation": "各位员工请注意。大厅报到机明天会因安装软件修补程序而离线。在此期间，访客应到保全柜台报到并出示照片证件。预期有访客的员工应在今天下午五点前把访客名单寄给接待处。",
+    "tags": [
+      "listening",
+      "talk",
+      "announcement",
+      "security"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p4:P4-048"
+  },
+  {
+    "id": "ocean:P4-048-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where should visitors check in tomorrow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the security desk"
+      },
+      {
+        "id": "B",
+        "text": "At the cafeteria entrance"
+      },
+      {
+        "id": "C",
+        "text": "In the training room"
+      },
+      {
+        "id": "D",
+        "text": "On the fourth floor"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告明确说 visitors should check in at the security desk。"
+    ],
+    "sourceCategory": "公司公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "访客明天应该在哪里报到？",
+    "audioText": "Attention all employees. The lobby check-in kiosk will be offline tomorrow while a software patch is installed. During this time, visitors should check in at the security desk and show a photo ID. Employees expecting guests should send the guest list to reception by 5 P.M. today.",
+    "audioTranslation": "各位员工请注意。大厅报到机明天会因安装软件修补程序而离线。在此期间，访客应到保全柜台报到并出示照片证件。预期有访客的员工应在今天下午五点前把访客名单寄给接待处。",
+    "tags": [
+      "listening",
+      "talk",
+      "detail",
+      "security"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p4:P4-048"
+  },
+  {
+    "id": "ocean:P4-048-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What are employees asked to do by 5 P.M.?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Send a guest list to reception"
+      },
+      {
+        "id": "B",
+        "text": "Install a software patch"
+      },
+      {
+        "id": "C",
+        "text": "Move a kiosk to the lobby"
+      },
+      {
+        "id": "D",
+        "text": "Print new identification cards"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "最后一句说 employees expecting guests should send the guest list to reception by 5 P.M. today。"
+    ],
+    "sourceCategory": "公司公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "员工被要求在下午五点前做什么？",
+    "audioText": "Attention all employees. The lobby check-in kiosk will be offline tomorrow while a software patch is installed. During this time, visitors should check in at the security desk and show a photo ID. Employees expecting guests should send the guest list to reception by 5 P.M. today.",
+    "audioTranslation": "各位员工请注意。大厅报到机明天会因安装软件修补程序而离线。在此期间，访客应到保全柜台报到并出示照片证件。预期有访客的员工应在今天下午五点前把访客名单寄给接待处。",
+    "tags": [
+      "listening",
+      "talk",
+      "next-action",
+      "office"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p4:P4-048"
+  },
+  {
+    "id": "ocean:P4-049-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why is the speaker calling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To confirm a repaired printer is ready"
+      },
+      {
+        "id": "B",
+        "text": "To complain about a late payment"
+      },
+      {
+        "id": "C",
+        "text": "To invite someone to a workshop"
+      },
+      {
+        "id": "D",
+        "text": "To change a hotel reservation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "留言开头说 your color printer has been repaired and is ready for pickup，所以来电确认打印机已修好可取件。"
+    ],
+    "sourceCategory": "语音留言",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "说话者为什么打电话？",
+    "audioText": "Hello, this is Marisa from BrightLine Office Equipment. I am calling to let you know that your color printer has been repaired and is ready for pickup. The technician also replaced the paper tray at no additional charge. Please bring your service receipt when you come to our store.",
+    "audioTranslation": "您好，我是 BrightLine Office Equipment 的 Marisa。我打电话是要通知您，您的彩色打印机已修好，可以取件。技术人员也免费更换了纸匣。来店时请携带维修收据。",
+    "tags": [
+      "listening",
+      "talk",
+      "voicemail",
+      "service"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p4:P4-049"
+  },
+  {
+    "id": "ocean:P4-049-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What did the technician replace?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The paper tray"
+      },
+      {
+        "id": "B",
+        "text": "The power cable"
+      },
+      {
+        "id": "C",
+        "text": "The printer stand"
+      },
+      {
+        "id": "D",
+        "text": "The ink invoice"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "留言中说 The technician also replaced the paper tray。"
+    ],
+    "sourceCategory": "语音留言",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "技术人员更换了什么？",
+    "audioText": "Hello, this is Marisa from BrightLine Office Equipment. I am calling to let you know that your color printer has been repaired and is ready for pickup. The technician also replaced the paper tray at no additional charge. Please bring your service receipt when you come to our store.",
+    "audioTranslation": "您好，我是 BrightLine Office Equipment 的 Marisa。我打电话是要通知您，您的彩色打印机已修好，可以取件。技术人员也免费更换了纸匣。来店时请携带维修收据。",
+    "tags": [
+      "listening",
+      "talk",
+      "detail",
+      "repair"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p4:P4-049"
+  },
+  {
+    "id": "ocean:P4-049-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What should the listener bring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A service receipt"
+      },
+      {
+        "id": "B",
+        "text": "A warranty brochure"
+      },
+      {
+        "id": "C",
+        "text": "A shipping label"
+      },
+      {
+        "id": "D",
+        "text": "A guest badge"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "最后一句 Please bring your service receipt 清楚指出应携带维修收据。"
+    ],
+    "sourceCategory": "语音留言",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "听者应该携带什么？",
+    "audioText": "Hello, this is Marisa from BrightLine Office Equipment. I am calling to let you know that your color printer has been repaired and is ready for pickup. The technician also replaced the paper tray at no additional charge. Please bring your service receipt when you come to our store.",
+    "audioTranslation": "您好，我是 BrightLine Office Equipment 的 Marisa。我打电话是要通知您，您的彩色打印机已修好，可以取件。技术人员也免费更换了纸匣。来店时请携带维修收据。",
+    "tags": [
+      "listening",
+      "talk",
+      "instruction",
+      "service"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p4:P4-049"
+  },
+  {
+    "id": "ocean:P4-050-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is being advertised?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A professional development workshop"
+      },
+      {
+        "id": "B",
+        "text": "A new commuter train route"
+      },
+      {
+        "id": "C",
+        "text": "A restaurant opening"
+      },
+      {
+        "id": "D",
+        "text": "A software refund program"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "广告提到 Saturday workshop、project managers 和 early registration，因此是在宣传专业进修工作坊。"
+    ],
+    "sourceCategory": "活动介绍",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "这段广告在宣传什么？",
+    "audioText": "Registration is now open for the Saturday workshop, Managing Remote Project Teams. The session is designed for new project managers and will include practical exercises on scheduling, feedback, and conflict resolution. Register by Friday to receive a 15 percent discount and a digital workbook.",
+    "audioTranslation": "星期六工作坊「管理远端专案团队」现在开放报名。本课程为新任专案经理设计，包含排程、回馈与冲突解决的实作练习。星期五前报名可享 85 折并获得数位工作手册。",
+    "tags": [
+      "listening",
+      "talk",
+      "advertisement",
+      "workshop"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p4:P4-050"
+  },
+  {
+    "id": "ocean:P4-050-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Who is the workshop designed for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "New project managers"
+      },
+      {
+        "id": "B",
+        "text": "Experienced accountants"
+      },
+      {
+        "id": "C",
+        "text": "Hotel receptionists"
+      },
+      {
+        "id": "D",
+        "text": "Warehouse technicians"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "音频中明确说 The session is designed for new project managers。"
+    ],
+    "sourceCategory": "活动介绍",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "这个工作坊是为谁设计的？",
+    "audioText": "Registration is now open for the Saturday workshop, Managing Remote Project Teams. The session is designed for new project managers and will include practical exercises on scheduling, feedback, and conflict resolution. Register by Friday to receive a 15 percent discount and a digital workbook.",
+    "audioTranslation": "星期六工作坊「管理远端专案团队」现在开放报名。本课程为新任专案经理设计，包含排程、回馈与冲突解决的实作练习。星期五前报名可享 85 折并获得数位工作手册。",
+    "tags": [
+      "listening",
+      "talk",
+      "audience",
+      "workshop"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p4:P4-050"
+  },
+  {
+    "id": "ocean:P4-050-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is offered to people who register by Friday?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A discount and a digital workbook"
+      },
+      {
+        "id": "B",
+        "text": "A free hotel room"
+      },
+      {
+        "id": "C",
+        "text": "A printed contract"
+      },
+      {
+        "id": "D",
+        "text": "A private consulting session"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "最后一句说 Register by Friday to receive a 15 percent discount and a digital workbook。"
+    ],
+    "sourceCategory": "活动介绍",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "星期五前报名的人可获得什么？",
+    "audioText": "Registration is now open for the Saturday workshop, Managing Remote Project Teams. The session is designed for new project managers and will include practical exercises on scheduling, feedback, and conflict resolution. Register by Friday to receive a 15 percent discount and a digital workbook.",
+    "audioTranslation": "星期六工作坊「管理远端专案团队」现在开放报名。本课程为新任专案经理设计，包含排程、回馈与冲突解决的实作练习。星期五前报名可享 85 折并获得数位工作手册。",
+    "tags": [
+      "listening",
+      "talk",
+      "offer",
+      "workshop"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p4:P4-050"
+  },
+  {
+    "id": "ocean:P4-G16-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is the purpose of the announcement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To recruit warehouse technicians"
+      },
+      {
+        "id": "B",
+        "text": "To explain a new inventory procedure"
+      },
+      {
+        "id": "C",
+        "text": "To announce an earlier closing time"
+      },
+      {
+        "id": "D",
+        "text": "To report missing shelf labels"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "公告说明无人机扫描货架标签的新流程及员工应配合事项。"
+    ],
+    "sourceCategory": "仓储无人机公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "这则公告的目的是什么？",
+    "audioText": "Speaker: Attention, distribution staff. Starting Monday, small indoor drones will scan shelf labels after the warehouse closes. Please keep the main aisles clear by eight thirty P.M. During the first week, technicians will be on site to monitor each flight. If a drone stops unexpectedly, do not move it. Submit an incident through the operations app. Manual cycle counts will continue in the refrigerated zone until its safety test is complete.",
+    "audioTranslation": "请配送中心员工注意。从星期一起，小型室内无人机会在仓库关闭后扫描货架标签。请在晚上八点半前保持主要走道畅通。第一周会有技术人员在场监控每次飞行。若无人机意外停止，请勿移动它，并通过营运应用程序回报事件。冷藏区在安全测试完成前仍会采人工盘点。",
+    "tags": [
+      "listening",
+      "talk",
+      "warehouse",
+      "automation",
+      "purpose"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G16"
+  },
+  {
+    "id": "ocean:P4-G16-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "By what time should the main aisles be clear?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By 8:30 P.M."
+      },
+      {
+        "id": "B",
+        "text": "By 9:00 A.M."
+      },
+      {
+        "id": "C",
+        "text": "Before Monday noon"
+      },
+      {
+        "id": "D",
+        "text": "After the first week"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "讲者要求 keep the main aisles clear by eight thirty P.M.。"
+    ],
+    "sourceCategory": "仓储无人机公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "主要走道应在几点前净空？",
+    "audioText": "Speaker: Attention, distribution staff. Starting Monday, small indoor drones will scan shelf labels after the warehouse closes. Please keep the main aisles clear by eight thirty P.M. During the first week, technicians will be on site to monitor each flight. If a drone stops unexpectedly, do not move it. Submit an incident through the operations app. Manual cycle counts will continue in the refrigerated zone until its safety test is complete.",
+    "audioTranslation": "请配送中心员工注意。从星期一起，小型室内无人机会在仓库关闭后扫描货架标签。请在晚上八点半前保持主要走道畅通。第一周会有技术人员在场监控每次飞行。若无人机意外停止，请勿移动它，并通过营运应用程序回报事件。冷藏区在安全测试完成前仍会采人工盘点。",
+    "tags": [
+      "listening",
+      "talk",
+      "warehouse",
+      "automation",
+      "time"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G16"
+  },
+  {
+    "id": "ocean:P4-G16-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where will manual cycle counts continue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the loading area"
+      },
+      {
+        "id": "B",
+        "text": "Along the main aisles"
+      },
+      {
+        "id": "C",
+        "text": "Near the operations office"
+      },
+      {
+        "id": "D",
+        "text": "In the refrigerated zone"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "最后一句指出 Manual cycle counts will continue in the refrigerated zone。"
+    ],
+    "sourceCategory": "仓储无人机公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "哪里仍会继续人工盘点？",
+    "audioText": "Speaker: Attention, distribution staff. Starting Monday, small indoor drones will scan shelf labels after the warehouse closes. Please keep the main aisles clear by eight thirty P.M. During the first week, technicians will be on site to monitor each flight. If a drone stops unexpectedly, do not move it. Submit an incident through the operations app. Manual cycle counts will continue in the refrigerated zone until its safety test is complete.",
+    "audioTranslation": "请配送中心员工注意。从星期一起，小型室内无人机会在仓库关闭后扫描货架标签。请在晚上八点半前保持主要走道畅通。第一周会有技术人员在场监控每次飞行。若无人机意外停止，请勿移动它，并通过营运应用程序回报事件。冷藏区在安全测试完成前仍会采人工盘点。",
+    "tags": [
+      "listening",
+      "talk",
+      "warehouse",
+      "automation",
+      "location",
+      "detail"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G16"
+  },
+  {
+    "id": "ocean:P4-G17-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Who is the message intended for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Customers awaiting refunds"
+      },
+      {
+        "id": "B",
+        "text": "Drivers applying for jobs"
+      },
+      {
+        "id": "C",
+        "text": "Suppliers in a packaging program"
+      },
+      {
+        "id": "D",
+        "text": "Employees ordering office furniture"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "开头明确说 This message is for suppliers enrolled in our reusable-packaging program。"
+    ],
+    "sourceCategory": "循环包装计划",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "这则消息是提供给谁的？",
+    "audioText": "Speaker: This message is for suppliers enrolled in our reusable-packaging program. Beginning August first, eligible deliveries should arrive in the blue tracking totes. Scan the barcode on each tote when it is received, and return the empty container within ten business days. Report damaged containers through the supplier portal rather than sending them back. A packaging discount will appear on the invoice following each completed return.",
+    "audioTranslation": "这则消息提供给参加可重复使用包装计划的供应商。自八月一日起，符合资格的货物应使用蓝色追踪箱配送。收到时请扫描每个箱子的条码，并在十个工作天内归还空箱。损坏的容器请通过供应商入口网站回报，不要寄回。每次完成归还后，包装折扣会显示在下一张发票上。",
+    "tags": [
+      "listening",
+      "talk",
+      "suppliers",
+      "sustainability",
+      "audience"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G17"
+  },
+  {
+    "id": "ocean:P4-G17-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What must be done within ten business days?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An invoice must be paid"
+      },
+      {
+        "id": "B",
+        "text": "An empty tote must be returned"
+      },
+      {
+        "id": "C",
+        "text": "A barcode must be replaced"
+      },
+      {
+        "id": "D",
+        "text": "A delivery route must be approved"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "讲者要求 return the empty container within ten business days。"
+    ],
+    "sourceCategory": "循环包装计划",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "十个工作天内必须完成什么？",
+    "audioText": "Speaker: This message is for suppliers enrolled in our reusable-packaging program. Beginning August first, eligible deliveries should arrive in the blue tracking totes. Scan the barcode on each tote when it is received, and return the empty container within ten business days. Report damaged containers through the supplier portal rather than sending them back. A packaging discount will appear on the invoice following each completed return.",
+    "audioTranslation": "这则消息提供给参加可重复使用包装计划的供应商。自八月一日起，符合资格的货物应使用蓝色追踪箱配送。收到时请扫描每个箱子的条码，并在十个工作天内归还空箱。损坏的容器请通过供应商入口网站回报，不要寄回。每次完成归还后，包装折扣会显示在下一张发票上。",
+    "tags": [
+      "listening",
+      "talk",
+      "suppliers",
+      "sustainability",
+      "deadline",
+      "detail"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G17"
+  },
+  {
+    "id": "ocean:P4-G17-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What benefit is mentioned?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A discount on a following invoice"
+      },
+      {
+        "id": "B",
+        "text": "Free delivery on weekends"
+      },
+      {
+        "id": "C",
+        "text": "A longer return period"
+      },
+      {
+        "id": "D",
+        "text": "Priority access to new products"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "完成归还后，packaging discount 会出现在下一张发票。"
+    ],
+    "sourceCategory": "循环包装计划",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "讲者提到什么好处？",
+    "audioText": "Speaker: This message is for suppliers enrolled in our reusable-packaging program. Beginning August first, eligible deliveries should arrive in the blue tracking totes. Scan the barcode on each tote when it is received, and return the empty container within ten business days. Report damaged containers through the supplier portal rather than sending them back. A packaging discount will appear on the invoice following each completed return.",
+    "audioTranslation": "这则消息提供给参加可重复使用包装计划的供应商。自八月一日起，符合资格的货物应使用蓝色追踪箱配送。收到时请扫描每个箱子的条码，并在十个工作天内归还空箱。损坏的容器请通过供应商入口网站回报，不要寄回。每次完成归还后，包装折扣会显示在下一张发票上。",
+    "tags": [
+      "listening",
+      "talk",
+      "suppliers",
+      "sustainability",
+      "benefit"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G17"
+  },
+  {
+    "id": "ocean:P4-G18-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why will the mobile app be unavailable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Station staff will receive training"
+      },
+      {
+        "id": "B",
+        "text": "Ticket prices are changing"
+      },
+      {
+        "id": "C",
+        "text": "A new rail line is opening"
+      },
+      {
+        "id": "D",
+        "text": "A security upgrade will be installed"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "讲者说 app 暂停是 while we install a security upgrade。"
+    ],
+    "sourceCategory": "交通应用程序更新",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "行动应用程序为什么会暂停服务？",
+    "audioText": "Speaker: Please note that the MetroLink mobile ticketing app will be unavailable this Sunday from one to four A.M. while we install a security upgrade. Ticket kiosks at all stations will remain in service. Tickets purchased before the outage and saved on a device can still be displayed to station staff. Monthly-pass users do not need to take any action. When the updated app returns on Monday, it will also provide alerts when a train's departure platform changes.",
+    "audioTranslation": "请注意，MetroLink 行动购票应用程序将于本周日上午一点至四点因安装安全更新而无法使用。所有车站的售票机仍会运作。中断前购买并存储在装置上的车票仍可出示给站务人员。月票用户无须采取任何行动。更新后的应用程序星期一恢复时，也会提供列车出发月台变更通知。",
+    "tags": [
+      "listening",
+      "talk",
+      "transportation",
+      "mobile-app",
+      "reason"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G18"
+  },
+  {
+    "id": "ocean:P4-G18-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "How can passengers buy tickets during the outage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "From station staff"
+      },
+      {
+        "id": "B",
+        "text": "At station kiosks"
+      },
+      {
+        "id": "C",
+        "text": "On the updated app"
+      },
+      {
+        "id": "D",
+        "text": "By calling customer service"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "公告指出 Ticket kiosks at all stations will remain in service。"
+    ],
+    "sourceCategory": "交通应用程序更新",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "系统中断期间乘客如何购票？",
+    "audioText": "Speaker: Please note that the MetroLink mobile ticketing app will be unavailable this Sunday from one to four A.M. while we install a security upgrade. Ticket kiosks at all stations will remain in service. Tickets purchased before the outage and saved on a device can still be displayed to station staff. Monthly-pass users do not need to take any action. When the updated app returns on Monday, it will also provide alerts when a train's departure platform changes.",
+    "audioTranslation": "请注意，MetroLink 行动购票应用程序将于本周日上午一点至四点因安装安全更新而无法使用。所有车站的售票机仍会运作。中断前购买并存储在装置上的车票仍可出示给站务人员。月票用户无须采取任何行动。更新后的应用程序星期一恢复时，也会提供列车出发月台变更通知。",
+    "tags": [
+      "listening",
+      "talk",
+      "transportation",
+      "mobile-app",
+      "solution",
+      "detail"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G18"
+  },
+  {
+    "id": "ocean:P4-G18-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What feature will the updated app provide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automatic monthly-pass renewal"
+      },
+      {
+        "id": "B",
+        "text": "Live station video"
+      },
+      {
+        "id": "C",
+        "text": "Departure-platform change alerts"
+      },
+      {
+        "id": "D",
+        "text": "Discounts for early trains"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "最后提到新版会提供 alerts when a train's departure platform changes。"
+    ],
+    "sourceCategory": "交通应用程序更新",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "更新后的应用程序会提供什么功能？",
+    "audioText": "Speaker: Please note that the MetroLink mobile ticketing app will be unavailable this Sunday from one to four A.M. while we install a security upgrade. Ticket kiosks at all stations will remain in service. Tickets purchased before the outage and saved on a device can still be displayed to station staff. Monthly-pass users do not need to take any action. When the updated app returns on Monday, it will also provide alerts when a train's departure platform changes.",
+    "audioTranslation": "请注意，MetroLink 行动购票应用程序将于本周日上午一点至四点因安装安全更新而无法使用。所有车站的售票机仍会运作。中断前购买并存储在装置上的车票仍可出示给站务人员。月票用户无须采取任何行动。更新后的应用程序星期一恢复时，也会提供列车出发月台变更通知。",
+    "tags": [
+      "listening",
+      "talk",
+      "transportation",
+      "mobile-app",
+      "feature",
+      "detail"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G18"
+  },
+  {
+    "id": "ocean:P4-G19-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is the purpose of the announcement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To explain where passengers should collect baggage"
+      },
+      {
+        "id": "B",
+        "text": "To advertise an airline mobile application"
+      },
+      {
+        "id": "C",
+        "text": "To report a change in a flight's departure time"
+      },
+      {
+        "id": "D",
+        "text": "To request volunteers at a service counter"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "公告主要告知 482 航班旅客一般行李与大型物品的领取位置，并提醒信息来源与收据保留。"
+    ],
+    "sourceCategory": "行李追踪更新",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "这则公告的目的是什么？",
+    "audioText": "Speaker: Travelers arriving on Flight 482 should collect checked luggage at Carousel Six. Because one scanning station is being repaired, the airline's mobile app may show a baggage update several minutes late. Please rely on the display above the carousel for the most current information. Oversized items, including bicycles and musical instruments, will be delivered to the service counter beside Carousel Eight. Keep your baggage receipt until you have collected all of your items.",
+    "audioTranslation": "播音员：搭乘 482 航班抵达的旅客，请到第六号行李转盘领取托运行李。由于一座扫描站正在维修，航空公司的行动应用程序可能会延迟数分钟显示行李更新。最新信息请以转盘上方的显示器为准。自行车和乐器等超大型物品将送至第八号转盘旁的服务柜台。在领齐所有物品前，请保留行李收据。",
+    "tags": [
+      "listening",
+      "talk",
+      "airport",
+      "mobile-app",
+      "purpose"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G19"
+  },
+  {
+    "id": "ocean:P4-G19-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why might information in the mobile app be delayed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A flight arrived early"
+      },
+      {
+        "id": "B",
+        "text": "A scanning station is under repair"
+      },
+      {
+        "id": "C",
+        "text": "The carousel display is being replaced"
+      },
+      {
+        "id": "D",
+        "text": "The service counter has moved"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "原文直接指出 Because one scanning station is being repaired，行动应用程序的更新可能延迟。"
+    ],
+    "sourceCategory": "行李追踪更新",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "为何行动应用程序中的信息可能延迟？",
+    "audioText": "Speaker: Travelers arriving on Flight 482 should collect checked luggage at Carousel Six. Because one scanning station is being repaired, the airline's mobile app may show a baggage update several minutes late. Please rely on the display above the carousel for the most current information. Oversized items, including bicycles and musical instruments, will be delivered to the service counter beside Carousel Eight. Keep your baggage receipt until you have collected all of your items.",
+    "audioTranslation": "播音员：搭乘 482 航班抵达的旅客，请到第六号行李转盘领取托运行李。由于一座扫描站正在维修，航空公司的行动应用程序可能会延迟数分钟显示行李更新。最新信息请以转盘上方的显示器为准。自行车和乐器等超大型物品将送至第八号转盘旁的服务柜台。在领齐所有物品前，请保留行李收据。",
+    "tags": [
+      "listening",
+      "talk",
+      "airport",
+      "mobile-app",
+      "reason",
+      "detail"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G19"
+  },
+  {
+    "id": "ocean:P4-G19-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where should a passenger collect a bicycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At Carousel Six"
+      },
+      {
+        "id": "B",
+        "text": "Above the carousel display"
+      },
+      {
+        "id": "C",
+        "text": "At the counter beside Carousel Eight"
+      },
+      {
+        "id": "D",
+        "text": "At the scanning station"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "公告把 bicycles 列为 oversized items，并说这类物品会送到第八号转盘旁的服务柜台。"
+    ],
+    "sourceCategory": "行李追踪更新",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "旅客应到哪里领取自行车？",
+    "audioText": "Speaker: Travelers arriving on Flight 482 should collect checked luggage at Carousel Six. Because one scanning station is being repaired, the airline's mobile app may show a baggage update several minutes late. Please rely on the display above the carousel for the most current information. Oversized items, including bicycles and musical instruments, will be delivered to the service counter beside Carousel Eight. Keep your baggage receipt until you have collected all of your items.",
+    "audioTranslation": "播音员：搭乘 482 航班抵达的旅客，请到第六号行李转盘领取托运行李。由于一座扫描站正在维修，航空公司的行动应用程序可能会延迟数分钟显示行李更新。最新信息请以转盘上方的显示器为准。自行车和乐器等超大型物品将送至第八号转盘旁的服务柜台。在领齐所有物品前，请保留行李收据。",
+    "tags": [
+      "listening",
+      "talk",
+      "airport",
+      "mobile-app",
+      "location",
+      "detail"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G19"
+  },
+  {
+    "id": "ocean:P4-G20-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why will the monitoring portal be unavailable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "New stores are being added"
+      },
+      {
+        "id": "B",
+        "text": "Solar meters are being recalibrated"
+      },
+      {
+        "id": "C",
+        "text": "Managers are entering manual readings"
+      },
+      {
+        "id": "D",
+        "text": "The operations library is moving"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "公告说技术人员重新校准屋顶太阳能电表，因此监控平台于晚间暂停服务。"
+    ],
+    "sourceCategory": "门市太阳能维护",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "监控平台为何会无法使用？",
+    "audioText": "Speaker: Good morning, store managers. The energy-monitoring portal will be offline tonight from nine until midnight while technicians recalibrate the rooftop solar meters. This work will not interrupt electricity in any store. However, automated energy reports scheduled during that period will be generated tomorrow morning instead. Managers do not need to submit manual readings unless an alert remains visible after the portal returns. A short guide to the updated dashboard will be posted in the operations library on Friday.",
+    "audioTranslation": "播音员：各位门市经理早安。今晚九点到午夜，技术人员将重新校准屋顶太阳能电表，因此能源监控平台会暂时离线。这项工作不会中断任何门市的供电。不过，原订在该时段产生的自动能源报告将改于明早产生。除非平台恢复后警示仍显示，否则经理不必提交人工读数。更新版仪表板的简短指南将于星期五上传至营运数据库。",
+    "tags": [
+      "listening",
+      "talk",
+      "energy",
+      "maintenance",
+      "reason"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G20"
+  },
+  {
+    "id": "ocean:P4-G20-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will happen to reports scheduled during the maintenance period?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They will be canceled"
+      },
+      {
+        "id": "B",
+        "text": "They will require manager approval"
+      },
+      {
+        "id": "C",
+        "text": "They will be produced the next morning"
+      },
+      {
+        "id": "D",
+        "text": "They will be sent to technicians"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "原文说该时段的自动报告 will be generated tomorrow morning instead，答案是隔天早上产生。"
+    ],
+    "sourceCategory": "门市太阳能维护",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "原订在维护期间产生的报告会如何处理？",
+    "audioText": "Speaker: Good morning, store managers. The energy-monitoring portal will be offline tonight from nine until midnight while technicians recalibrate the rooftop solar meters. This work will not interrupt electricity in any store. However, automated energy reports scheduled during that period will be generated tomorrow morning instead. Managers do not need to submit manual readings unless an alert remains visible after the portal returns. A short guide to the updated dashboard will be posted in the operations library on Friday.",
+    "audioTranslation": "播音员：各位门市经理早安。今晚九点到午夜，技术人员将重新校准屋顶太阳能电表，因此能源监控平台会暂时离线。这项工作不会中断任何门市的供电。不过，原订在该时段产生的自动能源报告将改于明早产生。除非平台恢复后警示仍显示，否则经理不必提交人工读数。更新版仪表板的简短指南将于星期五上传至营运数据库。",
+    "tags": [
+      "listening",
+      "talk",
+      "energy",
+      "maintenance",
+      "sequence",
+      "detail"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G20"
+  },
+  {
+    "id": "ocean:P4-G20-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Under what condition should managers submit manual readings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If a store loses electricity"
+      },
+      {
+        "id": "B",
+        "text": "If a report arrives before midnight"
+      },
+      {
+        "id": "C",
+        "text": "If the updated guide is unavailable"
+      },
+      {
+        "id": "D",
+        "text": "If an alert remains after the portal is restored"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "公告明确限定 unless an alert remains visible after the portal returns；只有平台恢复后警示仍存在，才需提交人工读数。"
+    ],
+    "sourceCategory": "门市太阳能维护",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "在什么情况下经理应提交人工读数？",
+    "audioText": "Speaker: Good morning, store managers. The energy-monitoring portal will be offline tonight from nine until midnight while technicians recalibrate the rooftop solar meters. This work will not interrupt electricity in any store. However, automated energy reports scheduled during that period will be generated tomorrow morning instead. Managers do not need to submit manual readings unless an alert remains visible after the portal returns. A short guide to the updated dashboard will be posted in the operations library on Friday.",
+    "audioTranslation": "播音员：各位门市经理早安。今晚九点到午夜，技术人员将重新校准屋顶太阳能电表，因此能源监控平台会暂时离线。这项工作不会中断任何门市的供电。不过，原订在该时段产生的自动能源报告将改于明早产生。除非平台恢复后警示仍显示，否则经理不必提交人工读数。更新版仪表板的简短指南将于星期五上传至营运数据库。",
+    "tags": [
+      "listening",
+      "talk",
+      "energy",
+      "maintenance",
+      "condition",
+      "detail"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p4:P4-G20"
+  },
+  {
+    "id": "ocean:P4-G21-Q1",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why has the usual walking route changed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A fair has moved to another hall"
+      },
+      {
+        "id": "B",
+        "text": "A tunnel is being inspected"
+      },
+      {
+        "id": "C",
+        "text": "The Metro station is closing early"
+      },
+      {
+        "id": "D",
+        "text": "Central Avenue is hosting a parade"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "公告指出 pedestrian tunnel ... is closed for an inspection，因此原步行路线无法使用。"
+    ],
+    "sourceCategory": "接驳路线公告",
+    "provenance": "explicit-original",
+    "translation": "平常的步行路线为何改变？",
+    "tags": [
+      "listening",
+      "talk",
+      "event",
+      "route-change",
+      "reason",
+      "detail"
+    ],
+    "difficulty": "800",
+    "audioText": "Speaker: Attention, visitors to the Harbor Design Fair. Because the pedestrian tunnel beneath Central Avenue is closed for an inspection, the west entrance cannot be reached from the Metro station by the usual route. Complimentary shuttle buses will leave the station's north exit every twelve minutes and stop beside Hall C. The digital map in yesterday's confirmation e-mail still shows the tunnel route, so please disregard it. Visitors who already have printed tickets may board the shuttle without checking in at the information desk.",
+    "audioTranslation": "播音员：前往港湾设计展的访客请注意。由于中央大道下方的行人隧道因检查而关闭，无法再由地铁站沿平常路线前往西侧入口。免费接驳车每十二分钟从车站北侧出口发车，停靠在 C 展馆旁。昨日确认邮件中的电子地图仍显示隧道路线，请忽略该地图。已持有纸本门票的访客可直接搭乘接驳车，不必先到服务台报到。",
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied.",
+    "groupId": "ocean:p4:P4-G21"
+  },
+  {
+    "id": "ocean:P4-G21-Q2",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What are visitors told to disregard?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A printed ticket"
+      },
+      {
+        "id": "B",
+        "text": "A sign beside Hall C"
+      },
+      {
+        "id": "C",
+        "text": "A map in a confirmation e-mail"
+      },
+      {
+        "id": "D",
+        "text": "A notice at the north exit"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "昨日确认邮件的电子地图仍显示已封闭的隧道路线，公告明确要求 disregard it。"
+    ],
+    "sourceCategory": "接驳路线公告",
+    "provenance": "explicit-original",
+    "translation": "访客被告知应忽略什么？",
+    "tags": [
+      "listening",
+      "talk",
+      "event",
+      "route-change",
+      "instruction",
+      "reference"
+    ],
+    "difficulty": "800",
+    "audioText": "Speaker: Attention, visitors to the Harbor Design Fair. Because the pedestrian tunnel beneath Central Avenue is closed for an inspection, the west entrance cannot be reached from the Metro station by the usual route. Complimentary shuttle buses will leave the station's north exit every twelve minutes and stop beside Hall C. The digital map in yesterday's confirmation e-mail still shows the tunnel route, so please disregard it. Visitors who already have printed tickets may board the shuttle without checking in at the information desk.",
+    "audioTranslation": "播音员：前往港湾设计展的访客请注意。由于中央大道下方的行人隧道因检查而关闭，无法再由地铁站沿平常路线前往西侧入口。免费接驳车每十二分钟从车站北侧出口发车，停靠在 C 展馆旁。昨日确认邮件中的电子地图仍显示隧道路线，请忽略该地图。已持有纸本门票的访客可直接搭乘接驳车，不必先到服务台报到。",
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied.",
+    "groupId": "ocean:p4:P4-G21"
+  },
+  {
+    "id": "ocean:P4-G21-Q3",
+    "source": "ocean",
+    "part": 4,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is indicated about visitors with printed tickets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They may board the shuttle directly"
+      },
+      {
+        "id": "B",
+        "text": "They must use the west entrance"
+      },
+      {
+        "id": "C",
+        "text": "They receive priority seating in Hall C"
+      },
+      {
+        "id": "D",
+        "text": "They should exchange them at the station"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "最后一句说持纸本票者可直接搭接驳车，不必先到服务台报到。"
+    ],
+    "sourceCategory": "接驳路线公告",
+    "provenance": "explicit-original",
+    "translation": "关于持有纸本门票的访客，可得知什么？",
+    "tags": [
+      "listening",
+      "talk",
+      "event",
+      "route-change",
+      "condition",
+      "inference"
+    ],
+    "difficulty": "800",
+    "audioText": "Speaker: Attention, visitors to the Harbor Design Fair. Because the pedestrian tunnel beneath Central Avenue is closed for an inspection, the west entrance cannot be reached from the Metro station by the usual route. Complimentary shuttle buses will leave the station's north exit every twelve minutes and stop beside Hall C. The digital map in yesterday's confirmation e-mail still shows the tunnel route, so please disregard it. Visitors who already have printed tickets may board the shuttle without checking in at the information desk.",
+    "audioTranslation": "播音员：前往港湾设计展的访客请注意。由于中央大道下方的行人隧道因检查而关闭，无法再由地铁站沿平常路线前往西侧入口。免费接驳车每十二分钟从车站北侧出口发车，停靠在 C 展馆旁。昨日确认邮件中的电子地图仍显示隧道路线，请忽略该地图。已持有纸本门票的访客可直接搭乘接驳车，不必先到服务台报到。",
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied.",
+    "groupId": "ocean:p4:P4-G21"
+  }
+]

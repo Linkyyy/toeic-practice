@@ -1,0 +1,3776 @@
+[
+  {
+    "id": "ocean:P3-011",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What are the speakers mainly discussing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A change to a presentation"
+      },
+      {
+        "id": "B",
+        "text": "A new product price"
+      },
+      {
+        "id": "C",
+        "text": "A hiring decision"
+      },
+      {
+        "id": "D",
+        "text": "A travel reimbursement"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "对话重点是简报时间改动。"
+    ],
+    "sourceCategory": "会议安排",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: Hi, Daniel. The client moved tomorrow's product presentation from 10 A.M. to 2 P.M. M: Thanks for letting me know. I'll update the room reservation and notify the design team. W: Great. Please ask them to bring the revised brochures.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "女：嗨，Daniel。客户把明天的产品简报从上午十点改到下午两点。男：谢谢你通知我。我会更新会议室预约并通知设计团队。女：很好。请他们带上修订后的宣传册。",
+    "groupId": "ocean:p3:P3-G01"
+  },
+  {
+    "id": "ocean:P3-012",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the man do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reserve a room and contact a team"
+      },
+      {
+        "id": "B",
+        "text": "Print employee badges"
+      },
+      {
+        "id": "C",
+        "text": "Meet a supplier at the airport"
+      },
+      {
+        "id": "D",
+        "text": "Cancel a product launch"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子说会更新会议室预约并通知设计团队。"
+    ],
+    "sourceCategory": "会议安排",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: Hi, Daniel. The client moved tomorrow's product presentation from 10 A.M. to 2 P.M. M: Thanks for letting me know. I'll update the room reservation and notify the design team. W: Great. Please ask them to bring the revised brochures.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "女：嗨，Daniel。客户把明天的产品简报从上午十点改到下午两点。男：谢谢你通知我。我会更新会议室预约并通知设计团队。女：很好。请他们带上修订后的宣传册。",
+    "groupId": "ocean:p3:P3-G01"
+  },
+  {
+    "id": "ocean:P3-013",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the woman ask the design team to bring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Revised brochures"
+      },
+      {
+        "id": "B",
+        "text": "Expense reports"
+      },
+      {
+        "id": "C",
+        "text": "Laptop warranties"
+      },
+      {
+        "id": "D",
+        "text": "Customer surveys"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子要求携带修订后的小册子。"
+    ],
+    "sourceCategory": "会议安排",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: Hi, Daniel. The client moved tomorrow's product presentation from 10 A.M. to 2 P.M. M: Thanks for letting me know. I'll update the room reservation and notify the design team. W: Great. Please ask them to bring the revised brochures.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "女：嗨，Daniel。客户把明天的产品简报从上午十点改到下午两点。男：谢谢你通知我。我会更新会议室预约并通知设计团队。女：很好。请他们带上修订后的宣传册。",
+    "groupId": "ocean:p3:P3-G01"
+  },
+  {
+    "id": "ocean:P3-021",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where most likely does the woman work?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At a hotel"
+      },
+      {
+        "id": "B",
+        "text": "At a factory"
+      },
+      {
+        "id": "C",
+        "text": "At a bank"
+      },
+      {
+        "id": "D",
+        "text": "At a museum"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "提到 reservation、late arrival 与机场接送，最可能是饭店。"
+    ],
+    "sourceCategory": "饭店订房",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "M: Good afternoon. I have a reservation under the name Chen, but my flight arrives after midnight. W: That's fine. I'll mark your reservation for late arrival. Would you also like us to arrange airport transportation? M: Yes, please. That would be very helpful.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "男：午安。我以 Chen 的名字订了房，但我的班机会在午夜后才抵达。女：没问题。我会把你的预约注记为晚到。你也需要我们安排机场接送吗？男：好的，麻烦了。那会非常有帮助。",
+    "groupId": "ocean:p3:P3-G02"
+  },
+  {
+    "id": "ocean:P3-022",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What concern does the man mention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "He will arrive very late"
+      },
+      {
+        "id": "B",
+        "text": "His room is too small"
+      },
+      {
+        "id": "C",
+        "text": "His payment was rejected"
+      },
+      {
+        "id": "D",
+        "text": "His luggage is missing"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子担心午夜后才抵达。"
+    ],
+    "sourceCategory": "饭店订房",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "M: Good afternoon. I have a reservation under the name Chen, but my flight arrives after midnight. W: That's fine. I'll mark your reservation for late arrival. Would you also like us to arrange airport transportation? M: Yes, please. That would be very helpful.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "男：午安。我以 Chen 的名字订了房，但我的班机会在午夜后才抵达。女：没问题。我会把你的预约注记为晚到。你也需要我们安排机场接送吗？男：好的，麻烦了。那会非常有帮助。",
+    "groupId": "ocean:p3:P3-G02"
+  },
+  {
+    "id": "ocean:P3-023",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What service does the man request?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Airport transportation"
+      },
+      {
+        "id": "B",
+        "text": "Laundry repair"
+      },
+      {
+        "id": "C",
+        "text": "Conference catering"
+      },
+      {
+        "id": "D",
+        "text": "Package delivery"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子接受安排机场交通。"
+    ],
+    "sourceCategory": "饭店订房",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "M: Good afternoon. I have a reservation under the name Chen, but my flight arrives after midnight. W: That's fine. I'll mark your reservation for late arrival. Would you also like us to arrange airport transportation? M: Yes, please. That would be very helpful.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "男：午安。我以 Chen 的名字订了房，但我的班机会在午夜后才抵达。女：没问题。我会把你的预约注记为晚到。你也需要我们安排机场接送吗？男：好的，麻烦了。那会非常有帮助。",
+    "groupId": "ocean:p3:P3-G02"
+  },
+  {
+    "id": "ocean:P3-031",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why will the delivery be late?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because of severe weather"
+      },
+      {
+        "id": "B",
+        "text": "Because payment is missing"
+      },
+      {
+        "id": "C",
+        "text": "Because the order was canceled"
+      },
+      {
+        "id": "D",
+        "text": "Because the warehouse is full"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子明确说 because of a storm。"
+    ],
+    "sourceCategory": "物流延误",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: We received a message from our shipping company. The office chairs won't arrive until Friday because of a storm. M: That's a problem. The new employees start on Thursday. W: We can move some chairs from the training room temporarily.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "女：我们收到货运公司的消息。因为暴风雨，办公椅要到星期五才会抵达。男：这是个问题。新员工星期四就要开始上班。女：我们可以暂时从训练室搬一些椅子过来。",
+    "groupId": "ocean:p3:P3-G03"
+  },
+  {
+    "id": "ocean:P3-032",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will happen on Thursday?",
+    "options": [
+      {
+        "id": "A",
+        "text": "New employees will begin work"
+      },
+      {
+        "id": "B",
+        "text": "The chairs will be repaired"
+      },
+      {
+        "id": "C",
+        "text": "A storm will reach the city"
+      },
+      {
+        "id": "D",
+        "text": "The training room will close"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子说新员工星期四开始上班。"
+    ],
+    "sourceCategory": "物流延误",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: We received a message from our shipping company. The office chairs won't arrive until Friday because of a storm. M: That's a problem. The new employees start on Thursday. W: We can move some chairs from the training room temporarily.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "女：我们收到货运公司的消息。因为暴风雨，办公椅要到星期五才会抵达。男：这是个问题。新员工星期四就要开始上班。女：我们可以暂时从训练室搬一些椅子过来。",
+    "groupId": "ocean:p3:P3-G03"
+  },
+  {
+    "id": "ocean:P3-033",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the woman suggest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using chairs from another room"
+      },
+      {
+        "id": "B",
+        "text": "Buying desks online"
+      },
+      {
+        "id": "C",
+        "text": "Postponing employee training"
+      },
+      {
+        "id": "D",
+        "text": "Calling every supplier"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子建议暂时搬用训练室的椅子。"
+    ],
+    "sourceCategory": "物流延误",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: We received a message from our shipping company. The office chairs won't arrive until Friday because of a storm. M: That's a problem. The new employees start on Thursday. W: We can move some chairs from the training room temporarily.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "女：我们收到货运公司的消息。因为暴风雨，办公椅要到星期五才会抵达。男：这是个问题。新员工星期四就要开始上班。女：我们可以暂时从训练室搬一些椅子过来。",
+    "groupId": "ocean:p3:P3-G03"
+  },
+  {
+    "id": "ocean:P3-041",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is the purpose of the conversation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To conduct a job interview"
+      },
+      {
+        "id": "B",
+        "text": "To negotiate a sales contract"
+      },
+      {
+        "id": "C",
+        "text": "To revise a travel itinerary"
+      },
+      {
+        "id": "D",
+        "text": "To inspect a branch office"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "谈论履历、经验和下一阶段面试。"
+    ],
+    "sourceCategory": "求职面试",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: Ms. Owens, your résumé shows extensive experience in international sales. Could you tell me about your work in Singapore? W: Certainly. I managed a team of twelve and helped increase regional revenue by eighteen percent. M: Impressive. The next step is a video interview with our vice president.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "男：Owens 女士，你的履历显示你有丰富的国际销售经验。可以谈谈你在新加坡的工作吗？女：当然。我管理一个十二人的团队，并协助区域营收提高百分之十八。男：很出色。下一步是和我们副总裁进行视讯面试。",
+    "groupId": "ocean:p3:P3-G04"
+  },
+  {
+    "id": "ocean:P3-042",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What did the woman accomplish in Singapore?",
+    "options": [
+      {
+        "id": "A",
+        "text": "She increased regional revenue"
+      },
+      {
+        "id": "B",
+        "text": "She opened twelve stores"
+      },
+      {
+        "id": "C",
+        "text": "She designed a new product"
+      },
+      {
+        "id": "D",
+        "text": "She reduced travel costs"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子说提高区域营收 18%。"
+    ],
+    "sourceCategory": "求职面试",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: Ms. Owens, your résumé shows extensive experience in international sales. Could you tell me about your work in Singapore? W: Certainly. I managed a team of twelve and helped increase regional revenue by eighteen percent. M: Impressive. The next step is a video interview with our vice president.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "男：Owens 女士，你的履历显示你有丰富的国际销售经验。可以谈谈你在新加坡的工作吗？女：当然。我管理一个十二人的团队，并协助区域营收提高百分之十八。男：很出色。下一步是和我们副总裁进行视讯面试。",
+    "groupId": "ocean:p3:P3-G04"
+  },
+  {
+    "id": "ocean:P3-043",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the woman most likely do next?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Have another interview"
+      },
+      {
+        "id": "B",
+        "text": "Submit an expense report"
+      },
+      {
+        "id": "C",
+        "text": "Attend a trade show"
+      },
+      {
+        "id": "D",
+        "text": "Train new employees"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "下一步是与副总裁视讯面试。"
+    ],
+    "sourceCategory": "求职面试",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: Ms. Owens, your résumé shows extensive experience in international sales. Could you tell me about your work in Singapore? W: Certainly. I managed a team of twelve and helped increase regional revenue by eighteen percent. M: Impressive. The next step is a video interview with our vice president.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "男：Owens 女士，你的履历显示你有丰富的国际销售经验。可以谈谈你在新加坡的工作吗？女：当然。我管理一个十二人的团队，并协助区域营收提高百分之十八。男：很出色。下一步是和我们副总裁进行视讯面试。",
+    "groupId": "ocean:p3:P3-G04"
+  },
+  {
+    "id": "ocean:P3-051",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What problem is mentioned?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A machine is leaking"
+      },
+      {
+        "id": "B",
+        "text": "A lounge is overcrowded"
+      },
+      {
+        "id": "C",
+        "text": "A repair bill is missing"
+      },
+      {
+        "id": "D",
+        "text": "A sign was printed incorrectly"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "咖啡机漏水。"
+    ],
+    "sourceCategory": "设备维修",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The coffee machine in the employee lounge is leaking again. M: I'll call the repair company, but they may not come until tomorrow. W: In that case, let's put up a sign and move the smaller machine from the second floor.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "女：员工休息室的咖啡机又漏水了。男：我会打给维修公司，不过他们可能要明天才会来。女：既然如此，我们贴一张告示，并把二楼那台较小的机器搬过来吧。",
+    "groupId": "ocean:p3:P3-G05"
+  },
+  {
+    "id": "ocean:P3-052",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the man probably do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contact a repair company"
+      },
+      {
+        "id": "B",
+        "text": "Order more coffee"
+      },
+      {
+        "id": "C",
+        "text": "Clean the second floor"
+      },
+      {
+        "id": "D",
+        "text": "Replace an employee"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子说会打电话给维修公司。"
+    ],
+    "sourceCategory": "设备维修",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The coffee machine in the employee lounge is leaking again. M: I'll call the repair company, but they may not come until tomorrow. W: In that case, let's put up a sign and move the smaller machine from the second floor.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "女：员工休息室的咖啡机又漏水了。男：我会打给维修公司，不过他们可能要明天才会来。女：既然如此，我们贴一张告示，并把二楼那台较小的机器搬过来吧。",
+    "groupId": "ocean:p3:P3-G05"
+  },
+  {
+    "id": "ocean:P3-053",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the woman propose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moving another machine"
+      },
+      {
+        "id": "B",
+        "text": "Closing the building"
+      },
+      {
+        "id": "C",
+        "text": "Canceling tomorrow's meeting"
+      },
+      {
+        "id": "D",
+        "text": "Buying a refrigerator"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子建议搬二楼的小型机器。"
+    ],
+    "sourceCategory": "设备维修",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The coffee machine in the employee lounge is leaking again. M: I'll call the repair company, but they may not come until tomorrow. W: In that case, let's put up a sign and move the smaller machine from the second floor.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "女：员工休息室的咖啡机又漏水了。男：我会打给维修公司，不过他们可能要明天才会来。女：既然如此，我们贴一张告示，并把二楼那台较小的机器搬过来吧。",
+    "groupId": "ocean:p3:P3-G05"
+  },
+  {
+    "id": "ocean:P3-061",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What are the speakers concerned about?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A low purchase rate"
+      },
+      {
+        "id": "B",
+        "text": "A delayed advertisement"
+      },
+      {
+        "id": "C",
+        "text": "A lack of website visitors"
+      },
+      {
+        "id": "D",
+        "text": "A shortage of products"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "访客多但完成购买的人少。"
+    ],
+    "sourceCategory": "行销活动",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The online advertisement attracted more visitors than expected, but few of them completed a purchase. W: Perhaps the checkout process is too complicated. We should ask the Web team to review it. M: Agreed. I'll also compare our prices with those of our competitors.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "男：网络广告吸引的访客比预期多，但很少有人完成购买。女：也许结帐流程太复杂。我们应该请网站团队检查。男：同意。我也会把我们的价格和竞争者比较。",
+    "groupId": "ocean:p3:P3-G06"
+  },
+  {
+    "id": "ocean:P3-062",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the woman suggest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reviewing the checkout process"
+      },
+      {
+        "id": "B",
+        "text": "Hiring more salespeople"
+      },
+      {
+        "id": "C",
+        "text": "Closing the online store"
+      },
+      {
+        "id": "D",
+        "text": "Changing the company logo"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子建议请网站团队检查结帐流程。"
+    ],
+    "sourceCategory": "行销活动",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The online advertisement attracted more visitors than expected, but few of them completed a purchase. W: Perhaps the checkout process is too complicated. We should ask the Web team to review it. M: Agreed. I'll also compare our prices with those of our competitors.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "男：网络广告吸引的访客比预期多，但很少有人完成购买。女：也许结帐流程太复杂。我们应该请网站团队检查。男：同意。我也会把我们的价格和竞争者比较。",
+    "groupId": "ocean:p3:P3-G06"
+  },
+  {
+    "id": "ocean:P3-063",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the man compare?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Product prices"
+      },
+      {
+        "id": "B",
+        "text": "Employee schedules"
+      },
+      {
+        "id": "C",
+        "text": "Shipping routes"
+      },
+      {
+        "id": "D",
+        "text": "Advertising images"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子会比较竞争者价格。"
+    ],
+    "sourceCategory": "行销活动",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The online advertisement attracted more visitors than expected, but few of them completed a purchase. W: Perhaps the checkout process is too complicated. We should ask the Web team to review it. M: Agreed. I'll also compare our prices with those of our competitors.",
+    "tags": [
+      "conversation"
+    ],
+    "audioTranslation": "男：网络广告吸引的访客比预期多，但很少有人完成购买。女：也许结帐流程太复杂。我们应该请网站团队检查。男：同意。我也会把我们的价格和竞争者比较。",
+    "groupId": "ocean:p3:P3-G06"
+  },
+  {
+    "id": "ocean:P3-071",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why is the woman calling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To change an order quantity"
+      },
+      {
+        "id": "B",
+        "text": "To report damaged notebooks"
+      },
+      {
+        "id": "C",
+        "text": "To request a refund"
+      },
+      {
+        "id": "D",
+        "text": "To apply for a job"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子要把笔记本数量从二十本改成三十本。"
+    ],
+    "sourceCategory": "订单修改",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: Hello, I'm calling about order 7615. We need thirty notebooks instead of twenty. M: I can update the quantity, but the delivery date may move from Tuesday to Wednesday. W: Wednesday is fine, as long as the boxes arrive before noon.",
+    "audioTranslation": "女：您好，我来电是关于订单 7615。我们需要三十本笔记本，而不是二十本。男：我可以更新数量，不过送货日期可能会从星期二改到星期三。女：星期三没问题，只要箱子能在中午前送达。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G07"
+  },
+  {
+    "id": "ocean:P3-072",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What may change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The delivery date"
+      },
+      {
+        "id": "B",
+        "text": "The product color"
+      },
+      {
+        "id": "C",
+        "text": "The payment method"
+      },
+      {
+        "id": "D",
+        "text": "The shipping address"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子说交货日期可能由星期二改到星期三。"
+    ],
+    "sourceCategory": "订单修改",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: Hello, I'm calling about order 7615. We need thirty notebooks instead of twenty. M: I can update the quantity, but the delivery date may move from Tuesday to Wednesday. W: Wednesday is fine, as long as the boxes arrive before noon.",
+    "audioTranslation": "女：您好，我来电是关于订单 7615。我们需要三十本笔记本，而不是二十本。男：我可以更新数量，不过送货日期可能会从星期二改到星期三。女：星期三没问题，只要箱子能在中午前送达。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G07"
+  },
+  {
+    "id": "ocean:P3-073",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the woman require?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Delivery before noon"
+      },
+      {
+        "id": "B",
+        "text": "A lower price"
+      },
+      {
+        "id": "C",
+        "text": "Separate invoices"
+      },
+      {
+        "id": "D",
+        "text": "Tuesday delivery"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子说只要中午以前抵达即可。"
+    ],
+    "sourceCategory": "订单修改",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: Hello, I'm calling about order 7615. We need thirty notebooks instead of twenty. M: I can update the quantity, but the delivery date may move from Tuesday to Wednesday. W: Wednesday is fine, as long as the boxes arrive before noon.",
+    "audioTranslation": "女：您好，我来电是关于订单 7615。我们需要三十本笔记本，而不是二十本。男：我可以更新数量，不过送货日期可能会从星期二改到星期三。女：星期三没问题，只要箱子能在中午前送达。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G07"
+  },
+  {
+    "id": "ocean:P3-081",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What problem does the man mention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A projector image is too dark"
+      },
+      {
+        "id": "B",
+        "text": "A presentation file is missing"
+      },
+      {
+        "id": "C",
+        "text": "A conference room is locked"
+      },
+      {
+        "id": "D",
+        "text": "Several attendees are late"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子说投影画面太暗。"
+    ],
+    "sourceCategory": "简报设备",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: I tested the projector in Conference Room C, but the image is still too dark. W: The larger projector is available in Room A. We could move the presentation there. M: Good idea. I'll tell the attendees about the room change.",
+    "audioTranslation": "男：我测试了 C 会议室的投影机，但画面仍然太暗。女：A 会议室有一台较大的投影机可用。我们可以把简报移到那里。男：好主意。我会通知与会者更换会议室。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G08"
+  },
+  {
+    "id": "ocean:P3-082",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the woman suggest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using another room"
+      },
+      {
+        "id": "B",
+        "text": "Buying a new computer"
+      },
+      {
+        "id": "C",
+        "text": "Printing the slides"
+      },
+      {
+        "id": "D",
+        "text": "Postponing the meeting"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子建议移到有较大投影机的 A 会议室。"
+    ],
+    "sourceCategory": "简报设备",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: I tested the projector in Conference Room C, but the image is still too dark. W: The larger projector is available in Room A. We could move the presentation there. M: Good idea. I'll tell the attendees about the room change.",
+    "audioTranslation": "男：我测试了 C 会议室的投影机，但画面仍然太暗。女：A 会议室有一台较大的投影机可用。我们可以把简报移到那里。男：好主意。我会通知与会者更换会议室。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G08"
+  },
+  {
+    "id": "ocean:P3-083",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the man do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Notify the attendees"
+      },
+      {
+        "id": "B",
+        "text": "Repair the projector"
+      },
+      {
+        "id": "C",
+        "text": "Reserve a restaurant"
+      },
+      {
+        "id": "D",
+        "text": "Cancel the presentation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子会通知与会者更换房间。"
+    ],
+    "sourceCategory": "简报设备",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: I tested the projector in Conference Room C, but the image is still too dark. W: The larger projector is available in Room A. We could move the presentation there. M: Good idea. I'll tell the attendees about the room change.",
+    "audioTranslation": "男：我测试了 C 会议室的投影机，但画面仍然太暗。女：A 会议室有一台较大的投影机可用。我们可以把简报移到那里。男：好主意。我会通知与会者更换会议室。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G08"
+  },
+  {
+    "id": "ocean:P3-G09-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What are the speakers discussing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adding another training session"
+      },
+      {
+        "id": "B",
+        "text": "Canceling a customer order"
+      },
+      {
+        "id": "C",
+        "text": "Moving to a new office"
+      },
+      {
+        "id": "D",
+        "text": "Hiring a workshop instructor"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "他们讨论增加第二场训练。"
+    ],
+    "sourceCategory": "员工训练",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The customer service workshop is almost full. Should we add a second session next week? M: Yes. Wednesday afternoon is open in the training room. W: Great. I'll ask Human Resources to send another announcement.",
+    "audioTranslation": "女：客服工作坊几乎额满了。我们是否应在下周增加第二场？男：好。训练室星期三下午有空。女：很好。我会请人力资源部再发一则公告。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G09"
+  },
+  {
+    "id": "ocean:P3-G09-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When is the training room available?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wednesday afternoon"
+      },
+      {
+        "id": "B",
+        "text": "Monday morning"
+      },
+      {
+        "id": "C",
+        "text": "Friday evening"
+      },
+      {
+        "id": "D",
+        "text": "Saturday afternoon"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子说星期三下午有空。"
+    ],
+    "sourceCategory": "员工训练",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The customer service workshop is almost full. Should we add a second session next week? M: Yes. Wednesday afternoon is open in the training room. W: Great. I'll ask Human Resources to send another announcement.",
+    "audioTranslation": "女：客服工作坊几乎额满了。我们是否应在下周增加第二场？男：好。训练室星期三下午有空。女：很好。我会请人力资源部再发一则公告。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G09"
+  },
+  {
+    "id": "ocean:P3-G09-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the woman ask Human Resources to do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Send another announcement"
+      },
+      {
+        "id": "B",
+        "text": "Reserve a restaurant"
+      },
+      {
+        "id": "C",
+        "text": "Interview a candidate"
+      },
+      {
+        "id": "D",
+        "text": "Prepare customer invoices"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子会请人资再发公告。"
+    ],
+    "sourceCategory": "员工训练",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The customer service workshop is almost full. Should we add a second session next week? M: Yes. Wednesday afternoon is open in the training room. W: Great. I'll ask Human Resources to send another announcement.",
+    "audioTranslation": "女：客服工作坊几乎额满了。我们是否应在下周增加第二场？男：好。训练室星期三下午有空。女：很好。我会请人力资源部再发一则公告。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G09"
+  },
+  {
+    "id": "ocean:P3-G10-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What problem is mentioned?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A refrigerator is not cold enough"
+      },
+      {
+        "id": "B",
+        "text": "A bakery order is late"
+      },
+      {
+        "id": "C",
+        "text": "A kitchen employee is absent"
+      },
+      {
+        "id": "D",
+        "text": "A restaurant is overcrowded"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "冰箱无法维持正确温度。"
+    ],
+    "sourceCategory": "餐厅设备",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The refrigerator in the restaurant kitchen isn't maintaining the correct temperature. W: I called the service company, but their technician cannot come until Friday. M: Then we should move the dairy products to the smaller refrigerator in the bakery.",
+    "audioTranslation": "男：餐厅厨房的冰箱无法维持正确温度。女：我已联络维修公司，但技术人员要到星期五才能来。男：那我们应该把乳制品移到烘焙区较小的冰箱。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G10"
+  },
+  {
+    "id": "ocean:P3-G10-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When can the technician come?",
+    "options": [
+      {
+        "id": "A",
+        "text": "On Friday"
+      },
+      {
+        "id": "B",
+        "text": "This afternoon"
+      },
+      {
+        "id": "C",
+        "text": "On Monday"
+      },
+      {
+        "id": "D",
+        "text": "Tomorrow morning"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "技术人员星期五才能来。"
+    ],
+    "sourceCategory": "餐厅设备",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The refrigerator in the restaurant kitchen isn't maintaining the correct temperature. W: I called the service company, but their technician cannot come until Friday. M: Then we should move the dairy products to the smaller refrigerator in the bakery.",
+    "audioTranslation": "男：餐厅厨房的冰箱无法维持正确温度。女：我已联络维修公司，但技术人员要到星期五才能来。男：那我们应该把乳制品移到烘焙区较小的冰箱。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G10"
+  },
+  {
+    "id": "ocean:P3-G10-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the man suggest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moving some food"
+      },
+      {
+        "id": "B",
+        "text": "Buying new equipment immediately"
+      },
+      {
+        "id": "C",
+        "text": "Closing the bakery"
+      },
+      {
+        "id": "D",
+        "text": "Canceling a delivery"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子建议移动乳制品。"
+    ],
+    "sourceCategory": "餐厅设备",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The refrigerator in the restaurant kitchen isn't maintaining the correct temperature. W: I called the service company, but their technician cannot come until Friday. M: Then we should move the dairy products to the smaller refrigerator in the bakery.",
+    "audioTranslation": "男：餐厅厨房的冰箱无法维持正确温度。女：我已联络维修公司，但技术人员要到星期五才能来。男：那我们应该把乳制品移到烘焙区较小的冰箱。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G10"
+  },
+  {
+    "id": "ocean:P3-G11-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What are the speakers arranging?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A flight"
+      },
+      {
+        "id": "B",
+        "text": "A dinner menu"
+      },
+      {
+        "id": "C",
+        "text": "A product delivery"
+      },
+      {
+        "id": "D",
+        "text": "A training schedule"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "对话在比较飞往大阪的班机。"
+    ],
+    "sourceCategory": "差旅安排",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: I found a morning flight to Osaka, but it leaves at six ten. M: That's early. Is there a later flight that arrives before the conference dinner? W: Yes, one leaves at nine and arrives at noon. It costs thirty dollars more.",
+    "audioTranslation": "女：我找到一班早上飞往大阪的班机，但它六点十分起飞。男：那很早。有没有较晚、又能在会议晚宴前抵达的班机？女：有，一班九点起飞、中午抵达，但贵三十美元。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G11"
+  },
+  {
+    "id": "ocean:P3-G11-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why does the man prefer a later flight?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The first flight leaves very early"
+      },
+      {
+        "id": "B",
+        "text": "He needs a cheaper ticket"
+      },
+      {
+        "id": "C",
+        "text": "The conference has been canceled"
+      },
+      {
+        "id": "D",
+        "text": "He wants to arrive after dinner"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "六点十分太早。"
+    ],
+    "sourceCategory": "差旅安排",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: I found a morning flight to Osaka, but it leaves at six ten. M: That's early. Is there a later flight that arrives before the conference dinner? W: Yes, one leaves at nine and arrives at noon. It costs thirty dollars more.",
+    "audioTranslation": "女：我找到一班早上飞往大阪的班机，但它六点十分起飞。男：那很早。有没有较晚、又能在会议晚宴前抵达的班机？女：有，一班九点起飞、中午抵达，但贵三十美元。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G11"
+  },
+  {
+    "id": "ocean:P3-G11-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is said about the nine o'clock flight?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It costs more"
+      },
+      {
+        "id": "B",
+        "text": "It arrives in the evening"
+      },
+      {
+        "id": "C",
+        "text": "It has no available seats"
+      },
+      {
+        "id": "D",
+        "text": "It requires two transfers"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "该班机多三十美元。"
+    ],
+    "sourceCategory": "差旅安排",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: I found a morning flight to Osaka, but it leaves at six ten. M: That's early. Is there a later flight that arrives before the conference dinner? W: Yes, one leaves at nine and arrives at noon. It costs thirty dollars more.",
+    "audioTranslation": "女：我找到一班早上飞往大阪的班机，但它六点十分起飞。男：那很早。有没有较晚、又能在会议晚宴前抵达的班机？女：有，一班九点起飞、中午抵达，但贵三十美元。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G11"
+  },
+  {
+    "id": "ocean:P3-G12-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What issue are the speakers discussing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blurry website images"
+      },
+      {
+        "id": "B",
+        "text": "Incorrect product prices"
+      },
+      {
+        "id": "C",
+        "text": "A delayed shipment"
+      },
+      {
+        "id": "D",
+        "text": "A missing customer review"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "产品照片在手机显示模糊。"
+    ],
+    "sourceCategory": "网站更新",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The product photos on our website look blurry on mobile phones. W: I can resize the image files this afternoon. We should also test the pages on several screen sizes. M: Good. Please finish before the online sale begins tomorrow.",
+    "audioTranslation": "男：我们网站上的产品照片在手机上看起来很模糊。女：我今天下午可以重新调整图片文件大小。我们也应该在多种屏幕尺寸上测试页面。男：很好。请在明天网络促销开始前完成。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G12"
+  },
+  {
+    "id": "ocean:P3-G12-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the woman propose doing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Testing different screen sizes"
+      },
+      {
+        "id": "B",
+        "text": "Replacing all products"
+      },
+      {
+        "id": "C",
+        "text": "Hiring a photographer today"
+      },
+      {
+        "id": "D",
+        "text": "Closing the website"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "她提议测试多种屏幕尺寸。"
+    ],
+    "sourceCategory": "网站更新",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The product photos on our website look blurry on mobile phones. W: I can resize the image files this afternoon. We should also test the pages on several screen sizes. M: Good. Please finish before the online sale begins tomorrow.",
+    "audioTranslation": "男：我们网站上的产品照片在手机上看起来很模糊。女：我今天下午可以重新调整图片文件大小。我们也应该在多种屏幕尺寸上测试页面。男：很好。请在明天网络促销开始前完成。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G12"
+  },
+  {
+    "id": "ocean:P3-G12-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When should the work be completed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Before tomorrow's online sale"
+      },
+      {
+        "id": "B",
+        "text": "By the end of next month"
+      },
+      {
+        "id": "C",
+        "text": "After a customer survey"
+      },
+      {
+        "id": "D",
+        "text": "Before today's lunch"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子要求在明天促销前完成。"
+    ],
+    "sourceCategory": "网站更新",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The product photos on our website look blurry on mobile phones. W: I can resize the image files this afternoon. We should also test the pages on several screen sizes. M: Good. Please finish before the online sale begins tomorrow.",
+    "audioTranslation": "男：我们网站上的产品照片在手机上看起来很模糊。女：我今天下午可以重新调整图片文件大小。我们也应该在多种屏幕尺寸上测试页面。男：很好。请在明天网络促销开始前完成。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G12"
+  },
+  {
+    "id": "ocean:P3-G13-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will happen on Monday?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A team will move to another floor"
+      },
+      {
+        "id": "B",
+        "text": "A directory will be printed for sale"
+      },
+      {
+        "id": "C",
+        "text": "A delivery company will close"
+      },
+      {
+        "id": "D",
+        "text": "The lobby will be renovated"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "会计团队星期一搬到六楼。"
+    ],
+    "sourceCategory": "办公室搬迁",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The accounting team is moving to the sixth floor on Monday. M: Then we need to update the directory in the lobby. W: I'll also send a message to our regular delivery companies.",
+    "audioTranslation": "女：会计团队星期一将搬到六楼。男：那我们需要更新大厅的公司目录。女：我也会传消息给经常合作的送货公司。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G13"
+  },
+  {
+    "id": "ocean:P3-G13-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the man say needs to be updated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The lobby directory"
+      },
+      {
+        "id": "B",
+        "text": "The accounting software"
+      },
+      {
+        "id": "C",
+        "text": "The delivery schedule"
+      },
+      {
+        "id": "D",
+        "text": "The company website"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子说要更新大厅目录。"
+    ],
+    "sourceCategory": "办公室搬迁",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The accounting team is moving to the sixth floor on Monday. M: Then we need to update the directory in the lobby. W: I'll also send a message to our regular delivery companies.",
+    "audioTranslation": "女：会计团队星期一将搬到六楼。男：那我们需要更新大厅的公司目录。女：我也会传消息给经常合作的送货公司。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G13"
+  },
+  {
+    "id": "ocean:P3-G13-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Whom will the woman contact?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regular delivery companies"
+      },
+      {
+        "id": "B",
+        "text": "New accounting applicants"
+      },
+      {
+        "id": "C",
+        "text": "Building inspectors"
+      },
+      {
+        "id": "D",
+        "text": "Conference attendees"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子会通知固定合作的送货公司。"
+    ],
+    "sourceCategory": "办公室搬迁",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The accounting team is moving to the sixth floor on Monday. M: Then we need to update the directory in the lobby. W: I'll also send a message to our regular delivery companies.",
+    "audioTranslation": "女：会计团队星期一将搬到六楼。男：那我们需要更新大厅的公司目录。女：我也会传消息给经常合作的送货公司。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G13"
+  },
+  {
+    "id": "ocean:P3-G14-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What are the speakers preparing for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A catalog photo session"
+      },
+      {
+        "id": "B",
+        "text": "A winter conference"
+      },
+      {
+        "id": "C",
+        "text": "A supplier interview"
+      },
+      {
+        "id": "D",
+        "text": "A clothing sale today"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "他们正准备冬季目录摄影。"
+    ],
+    "sourceCategory": "商品摄影",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The photos for the winter catalog are scheduled for Thursday, but the sample coats haven't arrived. W: The supplier says they will be delivered tomorrow morning. M: Good. Please check every item as soon as the boxes arrive.",
+    "audioTranslation": "男：冬季目录的拍摄排在星期四，但样品外套还没送到。女：供应商说明天早上会送达。男：很好。箱子一到，请立刻检查每一件商品。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G14"
+  },
+  {
+    "id": "ocean:P3-G14-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When should the coats arrive?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tomorrow morning"
+      },
+      {
+        "id": "B",
+        "text": "Thursday evening"
+      },
+      {
+        "id": "C",
+        "text": "Next winter"
+      },
+      {
+        "id": "D",
+        "text": "This afternoon"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "供应商说明早送达。"
+    ],
+    "sourceCategory": "商品摄影",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The photos for the winter catalog are scheduled for Thursday, but the sample coats haven't arrived. W: The supplier says they will be delivered tomorrow morning. M: Good. Please check every item as soon as the boxes arrive.",
+    "audioTranslation": "男：冬季目录的拍摄排在星期四，但样品外套还没送到。女：供应商说明天早上会送达。男：很好。箱子一到，请立刻检查每一件商品。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G14"
+  },
+  {
+    "id": "ocean:P3-G14-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the man ask the woman to do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inspect the delivered items"
+      },
+      {
+        "id": "B",
+        "text": "Cancel the photo session"
+      },
+      {
+        "id": "C",
+        "text": "Return all the coats"
+      },
+      {
+        "id": "D",
+        "text": "Call a different photographer"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "箱子送达后要检查所有商品。"
+    ],
+    "sourceCategory": "商品摄影",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The photos for the winter catalog are scheduled for Thursday, but the sample coats haven't arrived. W: The supplier says they will be delivered tomorrow morning. M: Good. Please check every item as soon as the boxes arrive.",
+    "audioTranslation": "男：冬季目录的拍摄排在星期四，但样品外套还没送到。女：供应商说明天早上会送达。男：很好。箱子一到，请立刻检查每一件商品。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G14"
+  },
+  {
+    "id": "ocean:P3-G15-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What problem is mentioned?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A logo is missing from the brochures"
+      },
+      {
+        "id": "B",
+        "text": "The event date is incorrect"
+      },
+      {
+        "id": "C",
+        "text": "The printer is out of paper"
+      },
+      {
+        "id": "D",
+        "text": "The company address changed"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "宣传册背页少了公司标志。"
+    ],
+    "sourceCategory": "印刷订单",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The brochures for Monday's event arrived, but the company logo is missing from the back page. M: I'll contact the printer immediately. Do we have time for a corrected delivery? W: Yes, as long as it arrives by Friday afternoon.",
+    "audioTranslation": "女：星期一活动用的宣传册已送达，但背页少了公司标志。男：我会立刻联络印刷厂。我们还有时间重新送一批修正版吗？女：有，只要星期五下午前送达。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G15"
+  },
+  {
+    "id": "ocean:P3-G15-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Whom will the man contact?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The printer"
+      },
+      {
+        "id": "B",
+        "text": "The event speaker"
+      },
+      {
+        "id": "C",
+        "text": "A delivery customer"
+      },
+      {
+        "id": "D",
+        "text": "The design applicant"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子会联络印刷厂。"
+    ],
+    "sourceCategory": "印刷订单",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The brochures for Monday's event arrived, but the company logo is missing from the back page. M: I'll contact the printer immediately. Do we have time for a corrected delivery? W: Yes, as long as it arrives by Friday afternoon.",
+    "audioTranslation": "女：星期一活动用的宣传册已送达，但背页少了公司标志。男：我会立刻联络印刷厂。我们还有时间重新送一批修正版吗？女：有，只要星期五下午前送达。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G15"
+  },
+  {
+    "id": "ocean:P3-G15-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When must the corrected brochures arrive?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By Friday afternoon"
+      },
+      {
+        "id": "B",
+        "text": "Before Monday morning"
+      },
+      {
+        "id": "C",
+        "text": "This afternoon"
+      },
+      {
+        "id": "D",
+        "text": "After the event"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "修正版须在星期五下午前抵达。"
+    ],
+    "sourceCategory": "印刷订单",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The brochures for Monday's event arrived, but the company logo is missing from the back page. M: I'll contact the printer immediately. Do we have time for a corrected delivery? W: Yes, as long as it arrives by Friday afternoon.",
+    "audioTranslation": "女：星期一活动用的宣传册已送达，但背页少了公司标志。男：我会立刻联络印刷厂。我们还有时间重新送一批修正版吗？女：有，只要星期五下午前送达。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G15"
+  },
+  {
+    "id": "ocean:P3-G16-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the client want to see?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A reporting feature"
+      },
+      {
+        "id": "B",
+        "text": "A hiring plan"
+      },
+      {
+        "id": "C",
+        "text": "A delivery schedule"
+      },
+      {
+        "id": "D",
+        "text": "A new office location"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "客户想看报表功能。"
+    ],
+    "sourceCategory": "客户软件展示",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The client wants us to demonstrate the reporting feature during tomorrow's video call. W: Then we should use the test account rather than real customer data. M: Agreed. I'll prepare a sample report and send you the login information.",
+    "audioTranslation": "男：客户希望我们在明天的视讯通话中展示报表功能。女：那我们应该使用测试账号，而不是真实顾客资料。男：同意。我会准备一份范例报告，并把登录信息寄给你。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G16"
+  },
+  {
+    "id": "ocean:P3-G16-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why does the woman suggest using a test account?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To avoid using real customer data"
+      },
+      {
+        "id": "B",
+        "text": "To lower the software price"
+      },
+      {
+        "id": "C",
+        "text": "To shorten the video call"
+      },
+      {
+        "id": "D",
+        "text": "To train a new employee"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "避免使用真实顾客资料。"
+    ],
+    "sourceCategory": "客户软件展示",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The client wants us to demonstrate the reporting feature during tomorrow's video call. W: Then we should use the test account rather than real customer data. M: Agreed. I'll prepare a sample report and send you the login information.",
+    "audioTranslation": "男：客户希望我们在明天的视讯通话中展示报表功能。女：那我们应该使用测试账号，而不是真实顾客资料。男：同意。我会准备一份范例报告，并把登录信息寄给你。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G16"
+  },
+  {
+    "id": "ocean:P3-G16-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the man send to the woman?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Login information"
+      },
+      {
+        "id": "B",
+        "text": "A printed contract"
+      },
+      {
+        "id": "C",
+        "text": "Customer invoices"
+      },
+      {
+        "id": "D",
+        "text": "A meeting recording"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子会寄登录信息。"
+    ],
+    "sourceCategory": "客户软件展示",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: The client wants us to demonstrate the reporting feature during tomorrow's video call. W: Then we should use the test account rather than real customer data. M: Agreed. I'll prepare a sample report and send you the login information.",
+    "audioTranslation": "男：客户希望我们在明天的视讯通话中展示报表功能。女：那我们应该使用测试账号，而不是真实顾客资料。男：同意。我会准备一份范例报告，并把登录信息寄给你。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G16"
+  },
+  {
+    "id": "ocean:P3-G17-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What problem does the woman identify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A display blocks another area"
+      },
+      {
+        "id": "B",
+        "text": "An escalator is not working"
+      },
+      {
+        "id": "C",
+        "text": "New products arrived late"
+      },
+      {
+        "id": "D",
+        "text": "The store entrance is locked"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "展示架挡住新品区。"
+    ],
+    "sourceCategory": "商店陈列",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The summer display near the entrance is blocking the view of the new arrivals. M: We could move it beside the escalator. There's more space there. W: Good. I'll ask the evening staff to relocate it after closing.",
+    "audioTranslation": "女：入口附近的夏季展示挡住了新品区。男：我们可以把它移到手扶梯旁边，那里空间比较大。女：好。我会请晚班员工在打烊后搬动。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G17"
+  },
+  {
+    "id": "ocean:P3-G17-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Where does the man suggest moving the display?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Beside the escalator"
+      },
+      {
+        "id": "B",
+        "text": "Into the storage room"
+      },
+      {
+        "id": "C",
+        "text": "Outside the entrance"
+      },
+      {
+        "id": "D",
+        "text": "Near the cash registers"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子建议移到手扶梯旁。"
+    ],
+    "sourceCategory": "商店陈列",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The summer display near the entrance is blocking the view of the new arrivals. M: We could move it beside the escalator. There's more space there. W: Good. I'll ask the evening staff to relocate it after closing.",
+    "audioTranslation": "女：入口附近的夏季展示挡住了新品区。男：我们可以把它移到手扶梯旁边，那里空间比较大。女：好。我会请晚班员工在打烊后搬动。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G17"
+  },
+  {
+    "id": "ocean:P3-G17-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When will the display be moved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "After the store closes"
+      },
+      {
+        "id": "B",
+        "text": "Before the evening shift"
+      },
+      {
+        "id": "C",
+        "text": "During lunch"
+      },
+      {
+        "id": "D",
+        "text": "Next summer"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "晚班员工打烊后搬动。"
+    ],
+    "sourceCategory": "商店陈列",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "W: The summer display near the entrance is blocking the view of the new arrivals. M: We could move it beside the escalator. There's more space there. W: Good. I'll ask the evening staff to relocate it after closing.",
+    "audioTranslation": "女：入口附近的夏季展示挡住了新品区。男：我们可以把它移到手扶梯旁边，那里空间比较大。女：好。我会请晚班员工在打烊后搬动。",
+    "tags": [
+      "conversation",
+      "listening"
+    ],
+    "groupId": "ocean:p3:P3-G17"
+  },
+  {
+    "id": "ocean:P3-052-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What problem are the speakers discussing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A delayed security update"
+      },
+      {
+        "id": "B",
+        "text": "A missing visitor badge"
+      },
+      {
+        "id": "C",
+        "text": "A broken delivery cart"
+      },
+      {
+        "id": "D",
+        "text": "A canceled client lunch"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "两人讨论 security update 还没完成，且会影响明早的登录流程。"
+    ],
+    "sourceCategory": "对话",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+    "audioTranslation": "男：接待平板的资安更新完成了吗？\n女：还没有。网络团队发现旧机型有相容性问题。\n男：明天九点有访客到。可以用备用登录页吗？\n女：可以，但我会请团队今天下午再测一次。",
+    "tags": [
+      "listening",
+      "conversation",
+      "security",
+      "technology"
+    ],
+    "sourceNote": "Original TOEIC-style item; source hub used for format awareness only.",
+    "groupId": "ocean:p3:P3-052"
+  },
+  {
+    "id": "ocean:P3-052-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When are visitors expected to arrive?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At nine tomorrow"
+      },
+      {
+        "id": "B",
+        "text": "This afternoon"
+      },
+      {
+        "id": "C",
+        "text": "Next Monday"
+      },
+      {
+        "id": "D",
+        "text": "At noon today"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男方说 We have visitors arriving at nine tomorrow。"
+    ],
+    "sourceCategory": "对话",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "audioText": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+    "audioTranslation": "男：接待平板的资安更新完成了吗？\n女：还没有。网络团队发现旧机型有相容性问题。\n男：明天九点有访客到。可以用备用登录页吗？\n女：可以，但我会请团队今天下午再测一次。",
+    "tags": [
+      "listening",
+      "conversation",
+      "time"
+    ],
+    "sourceNote": "Original TOEIC-style item; source hub used for format awareness only.",
+    "groupId": "ocean:p3:P3-052"
+  },
+  {
+    "id": "ocean:P3-052-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the woman probably do this afternoon?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ask a team to test a backup page"
+      },
+      {
+        "id": "B",
+        "text": "Order new reception desks"
+      },
+      {
+        "id": "C",
+        "text": "Print visitor name tags"
+      },
+      {
+        "id": "D",
+        "text": "Reschedule a client meeting"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女方最后说会请 team this afternoon 再测 backup login page。"
+    ],
+    "sourceCategory": "对话",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+    "audioTranslation": "男：接待平板的资安更新完成了吗？\n女：还没有。网络团队发现旧机型有相容性问题。\n男：明天九点有访客到。可以用备用登录页吗？\n女：可以，但我会请团队今天下午再测一次。",
+    "tags": [
+      "listening",
+      "conversation",
+      "next-action"
+    ],
+    "sourceNote": "Original TOEIC-style item; source hub used for format awareness only.",
+    "groupId": "ocean:p3:P3-052"
+  },
+  {
+    "id": "ocean:P3-052-Q4",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is implied about some reception tablets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are older models"
+      },
+      {
+        "id": "B",
+        "text": "They were recently stolen"
+      },
+      {
+        "id": "C",
+        "text": "They are used only outdoors"
+      },
+      {
+        "id": "D",
+        "text": "They have no internet access"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女方说 compatibility issue with the older models，表示有些平板是旧机型。"
+    ],
+    "sourceCategory": "对话",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "audioText": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+    "audioTranslation": "男：接待平板的资安更新完成了吗？\n女：还没有。网络团队发现旧机型有相容性问题。\n男：明天九点有访客到。可以用备用登录页吗？\n女：可以，但我会请团队今天下午再测一次。",
+    "tags": [
+      "listening",
+      "conversation",
+      "inference"
+    ],
+    "sourceNote": "Original TOEIC-style item; source hub used for format awareness only.",
+    "groupId": "ocean:p3:P3-G18"
+  },
+  {
+    "id": "ocean:P3-053-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What are the speakers mainly discussing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A problem with a training video"
+      },
+      {
+        "id": "B",
+        "text": "A delay in office furniture delivery"
+      },
+      {
+        "id": "C",
+        "text": "A request for a new printer"
+      },
+      {
+        "id": "D",
+        "text": "A change to lunch service"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "对话一开始提到 safety training video 的字幕与音讯不一致，后续也在谈修正版文件与上传，因此主题是训练视频的问题。"
+    ],
+    "sourceCategory": "员工训练",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "说话者主要在讨论什么？",
+    "audioText": "M: The safety training video is ready, but the captions are not matching the audio.\nW: Thanks for checking. The vendor sent a corrected file this morning.\nM: Should I upload it to the learning portal now?\nW: Please do. The warehouse staff need to complete the course by Friday.",
+    "audioTranslation": "男：安全训练视频已经好了，但字幕和音讯不一致。\n女：谢谢你确认。供应商今天早上寄来了修正版文件。\n男：我现在要把它上传到学习平台吗？\n女：请上传。仓库员工需要在星期五前完成课程。",
+    "tags": [
+      "listening",
+      "conversation",
+      "training",
+      "portal"
+    ],
+    "sourceNote": "Original listening set designed to test role-aware M/W audio playback.",
+    "groupId": "ocean:p3:P3-053"
+  },
+  {
+    "id": "ocean:P3-053-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What did the vendor send?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A corrected file"
+      },
+      {
+        "id": "B",
+        "text": "A printed manual"
+      },
+      {
+        "id": "C",
+        "text": "A warehouse schedule"
+      },
+      {
+        "id": "D",
+        "text": "A new microphone"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子说 The vendor sent a corrected file this morning，表示供应商寄来的是修正版文件。"
+    ],
+    "sourceCategory": "员工训练",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "供应商寄来了什么？",
+    "audioText": "M: The safety training video is ready, but the captions are not matching the audio.\nW: Thanks for checking. The vendor sent a corrected file this morning.\nM: Should I upload it to the learning portal now?\nW: Please do. The warehouse staff need to complete the course by Friday.",
+    "audioTranslation": "男：安全训练视频已经好了，但字幕和音讯不一致。\n女：谢谢你确认。供应商今天早上寄来了修正版文件。\n男：我现在要把它上传到学习平台吗？\n女：请上传。仓库员工需要在星期五前完成课程。",
+    "tags": [
+      "listening",
+      "conversation",
+      "detail"
+    ],
+    "sourceNote": "Original listening set designed to test role-aware M/W audio playback.",
+    "groupId": "ocean:p3:P3-053"
+  },
+  {
+    "id": "ocean:P3-053-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the man probably do next?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Upload a file to a learning portal"
+      },
+      {
+        "id": "B",
+        "text": "Call the warehouse supervisor"
+      },
+      {
+        "id": "C",
+        "text": "Record a new video"
+      },
+      {
+        "id": "D",
+        "text": "Cancel the training course"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子问是否要上传到 learning portal，女子回答 Please do，所以男子接下来很可能会上传文件。"
+    ],
+    "sourceCategory": "员工训练",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "男子接下来可能会做什么？",
+    "audioText": "M: The safety training video is ready, but the captions are not matching the audio.\nW: Thanks for checking. The vendor sent a corrected file this morning.\nM: Should I upload it to the learning portal now?\nW: Please do. The warehouse staff need to complete the course by Friday.",
+    "audioTranslation": "男：安全训练视频已经好了，但字幕和音讯不一致。\n女：谢谢你确认。供应商今天早上寄来了修正版文件。\n男：我现在要把它上传到学习平台吗？\n女：请上传。仓库员工需要在星期五前完成课程。",
+    "tags": [
+      "listening",
+      "conversation",
+      "next-action"
+    ],
+    "sourceNote": "Original listening set designed to test role-aware M/W audio playback.",
+    "groupId": "ocean:p3:P3-053"
+  },
+  {
+    "id": "ocean:P3-054-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What problem do the speakers mention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The captions are delayed"
+      },
+      {
+        "id": "B",
+        "text": "The presenter is late"
+      },
+      {
+        "id": "C",
+        "text": "The registration link is broken"
+      },
+      {
+        "id": "D",
+        "text": "The venue has changed"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子说 captions are appearing about five seconds late，表示字幕延迟。"
+    ],
+    "sourceCategory": "在线研讨会",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "说话者提到什么问题？",
+    "audioText": "M: The webinar test looks clear, but the captions are appearing about five seconds late.\nW: I noticed that too. The streaming platform has a sync setting we can adjust.\nM: Good. Can you fix it before the Australian office joins the rehearsal?\nW: Yes, I will update it and run another test in ten minutes.",
+    "audioTranslation": "男：在线研讨会测试画面很清楚，但字幕大约晚五秒出现。\n女：我也注意到了。串流平台有同步设置可以调整。\n男：好。在澳洲办公室加入彩排前你能修好吗？\n女：可以，我会更新设置，十分钟后再测一次。",
+    "tags": [
+      "listening",
+      "conversation",
+      "webinar",
+      "accent-practice"
+    ],
+    "sourceNote": "Original Part 3 set for accent-selector listening practice.",
+    "groupId": "ocean:p3:P3-054"
+  },
+  {
+    "id": "ocean:P3-054-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the woman adjust?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A sync setting"
+      },
+      {
+        "id": "B",
+        "text": "A seating chart"
+      },
+      {
+        "id": "C",
+        "text": "A shipping address"
+      },
+      {
+        "id": "D",
+        "text": "A hotel reservation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子提到 streaming platform has a sync setting we can adjust，因此她会调整同步设置。"
+    ],
+    "sourceCategory": "在线研讨会",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "女子会调整什么？",
+    "audioText": "M: The webinar test looks clear, but the captions are appearing about five seconds late.\nW: I noticed that too. The streaming platform has a sync setting we can adjust.\nM: Good. Can you fix it before the Australian office joins the rehearsal?\nW: Yes, I will update it and run another test in ten minutes.",
+    "audioTranslation": "男：在线研讨会测试画面很清楚，但字幕大约晚五秒出现。\n女：我也注意到了。串流平台有同步设置可以调整。\n男：好。在澳洲办公室加入彩排前你能修好吗？\n女：可以，我会更新设置，十分钟后再测一次。",
+    "tags": [
+      "listening",
+      "conversation",
+      "detail",
+      "accent-practice"
+    ],
+    "sourceNote": "Original Part 3 set for accent-selector listening practice.",
+    "groupId": "ocean:p3:P3-054"
+  },
+  {
+    "id": "ocean:P3-054-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will happen in ten minutes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Another test will be run"
+      },
+      {
+        "id": "B",
+        "text": "The office will close"
+      },
+      {
+        "id": "C",
+        "text": "A presenter will be hired"
+      },
+      {
+        "id": "D",
+        "text": "A report will be printed"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女子最后说 run another test in ten minutes，表示十分钟后会再测一次。"
+    ],
+    "sourceCategory": "在线研讨会",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "十分钟后会发生什么事？",
+    "audioText": "M: The webinar test looks clear, but the captions are appearing about five seconds late.\nW: I noticed that too. The streaming platform has a sync setting we can adjust.\nM: Good. Can you fix it before the Australian office joins the rehearsal?\nW: Yes, I will update it and run another test in ten minutes.",
+    "audioTranslation": "男：在线研讨会测试画面很清楚，但字幕大约晚五秒出现。\n女：我也注意到了。串流平台有同步设置可以调整。\n男：好。在澳洲办公室加入彩排前你能修好吗？\n女：可以，我会更新设置，十分钟后再测一次。",
+    "tags": [
+      "listening",
+      "conversation",
+      "next-action",
+      "accent-practice"
+    ],
+    "sourceNote": "Original Part 3 set for accent-selector listening practice.",
+    "groupId": "ocean:p3:P3-054"
+  },
+  {
+    "id": "ocean:P3-055-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What problem does the woman mention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Some tickets are missing customer names"
+      },
+      {
+        "id": "B",
+        "text": "The help desk is closed"
+      },
+      {
+        "id": "C",
+        "text": "A vendor changed its address"
+      },
+      {
+        "id": "D",
+        "text": "The website is loading slowly"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女方提到 three support tickets are missing customer names，因此问题是部分工单缺少客户姓名。"
+    ],
+    "sourceCategory": "客服系统更新",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "女方提到什么问题？",
+    "audioText": "W: I just checked the support dashboard, and three tickets are missing customer names.\nM: That usually happens when the mobile form is submitted too quickly.\nW: Can you add a required-field warning before today's update goes live?\nM: Yes. I will add it and test the form within the hour.",
+    "audioTranslation": "女：我刚检查支援仪表板，有三张工单缺少客户姓名。\n男：通常是手机表单送出太快时会发生。\n女：你能在今天的更新上线前加上必填栏位提醒吗？\n男：可以。我会加上并在一小时内测试表单。",
+    "tags": [
+      "listening",
+      "conversation",
+      "customer-service",
+      "technology"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p3:P3-055"
+  },
+  {
+    "id": "ocean:P3-055-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the man say he will do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add a required-field warning"
+      },
+      {
+        "id": "B",
+        "text": "Call three customers"
+      },
+      {
+        "id": "C",
+        "text": "Cancel a software release"
+      },
+      {
+        "id": "D",
+        "text": "Print a dashboard report"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男方说 I will add it and test the form，it 指女方要求的 required-field warning。"
+    ],
+    "sourceCategory": "客服系统更新",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "男方说他会做什么？",
+    "audioText": "W: I just checked the support dashboard, and three tickets are missing customer names.\nM: That usually happens when the mobile form is submitted too quickly.\nW: Can you add a required-field warning before today's update goes live?\nM: Yes. I will add it and test the form within the hour.",
+    "audioTranslation": "女：我刚检查支援仪表板，有三张工单缺少客户姓名。\n男：通常是手机表单送出太快时会发生。\n女：你能在今天的更新上线前加上必填栏位提醒吗？\n男：可以。我会加上并在一小时内测试表单。",
+    "tags": [
+      "listening",
+      "conversation",
+      "detail",
+      "technology"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p3:P3-055"
+  },
+  {
+    "id": "ocean:P3-055-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "When will the man test the form?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Within the hour"
+      },
+      {
+        "id": "B",
+        "text": "Tomorrow morning"
+      },
+      {
+        "id": "C",
+        "text": "After the help desk closes"
+      },
+      {
+        "id": "D",
+        "text": "During next month's audit"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男方最后说 within the hour，表示一小时内会测试表单。"
+    ],
+    "sourceCategory": "客服系统更新",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "男方何时会测试表单？",
+    "audioText": "W: I just checked the support dashboard, and three tickets are missing customer names.\nM: That usually happens when the mobile form is submitted too quickly.\nW: Can you add a required-field warning before today's update goes live?\nM: Yes. I will add it and test the form within the hour.",
+    "audioTranslation": "女：我刚检查支援仪表板，有三张工单缺少客户姓名。\n男：通常是手机表单送出太快时会发生。\n女：你能在今天的更新上线前加上必填栏位提醒吗？\n男：可以。我会加上并在一小时内测试表单。",
+    "tags": [
+      "listening",
+      "conversation",
+      "time",
+      "technology"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p3:P3-055"
+  },
+  {
+    "id": "ocean:P3-056-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What are the speakers mainly discussing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preparing desks for a relocated team"
+      },
+      {
+        "id": "B",
+        "text": "Hiring temporary reception staff"
+      },
+      {
+        "id": "C",
+        "text": "Ordering new security badges"
+      },
+      {
+        "id": "D",
+        "text": "Rescheduling a training seminar"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "对话围绕 relocated analytics team、desks、monitors 和 docking stations，主题是替搬迁团队准备座位。"
+    ],
+    "sourceCategory": "办公室搬迁",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "说话者主要在讨论什么？",
+    "audioText": "M: The analytics team is relocating to the fourth floor on Monday.\nW: I reserved twelve desks, but only eight monitors have arrived.\nM: We can borrow four from the training room until the shipment comes in.\nW: Great. I will label the desks and ask facilities to install the docking stations.",
+    "audioTranslation": "男：分析团队星期一要搬到四楼。\n女：我预留了十二张桌子，但只有八台屏幕到了。\n男：在货到之前，我们可以先从训练室借四台。\n女：太好了。我会标示桌位，并请设施部安装扩充座。",
+    "tags": [
+      "listening",
+      "conversation",
+      "relocation",
+      "office"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p3:P3-056"
+  },
+  {
+    "id": "ocean:P3-056-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "How many monitors still need to be provided?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Four"
+      },
+      {
+        "id": "B",
+        "text": "Eight"
+      },
+      {
+        "id": "C",
+        "text": "Twelve"
+      },
+      {
+        "id": "D",
+        "text": "Sixteen"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "需要十二台屏幕，但 only eight monitors have arrived，所以还缺四台。"
+    ],
+    "sourceCategory": "办公室搬迁",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "还需要提供几台屏幕？",
+    "audioText": "M: The analytics team is relocating to the fourth floor on Monday.\nW: I reserved twelve desks, but only eight monitors have arrived.\nM: We can borrow four from the training room until the shipment comes in.\nW: Great. I will label the desks and ask facilities to install the docking stations.",
+    "audioTranslation": "男：分析团队星期一要搬到四楼。\n女：我预留了十二张桌子，但只有八台屏幕到了。\n男：在货到之前，我们可以先从训练室借四台。\n女：太好了。我会标示桌位，并请设施部安装扩充座。",
+    "tags": [
+      "listening",
+      "conversation",
+      "number",
+      "office"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p3:P3-056"
+  },
+  {
+    "id": "ocean:P3-056-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the woman probably do next?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contact the facilities department"
+      },
+      {
+        "id": "B",
+        "text": "Cancel the monitor shipment"
+      },
+      {
+        "id": "C",
+        "text": "Move to the fourth floor"
+      },
+      {
+        "id": "D",
+        "text": "Revise the analytics dashboard"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女方说会 ask facilities to install the docking stations，所以接下来可能联络设施部。"
+    ],
+    "sourceCategory": "办公室搬迁",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "女方接下来可能会做什么？",
+    "audioText": "M: The analytics team is relocating to the fourth floor on Monday.\nW: I reserved twelve desks, but only eight monitors have arrived.\nM: We can borrow four from the training room until the shipment comes in.\nW: Great. I will label the desks and ask facilities to install the docking stations.",
+    "audioTranslation": "男：分析团队星期一要搬到四楼。\n女：我预留了十二张桌子，但只有八台屏幕到了。\n男：在货到之前，我们可以先从训练室借四台。\n女：太好了。我会标示桌位，并请设施部安装扩充座。",
+    "tags": [
+      "listening",
+      "conversation",
+      "next-action",
+      "office"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p3:P3-056"
+  },
+  {
+    "id": "ocean:P3-057-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why is the man calling the woman?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To ask about a presentation file"
+      },
+      {
+        "id": "B",
+        "text": "To request a refund"
+      },
+      {
+        "id": "C",
+        "text": "To confirm a dinner reservation"
+      },
+      {
+        "id": "D",
+        "text": "To report a lost laptop"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男方第一句提到 cannot open the presentation file，因此来电目的是询问简报档问题。"
+    ],
+    "sourceCategory": "供应商简报",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "男方为什么打电话给女方？",
+    "audioText": "M: Hi, this is Daniel from Northstar Supplies. I cannot open the presentation file you sent.\nW: Sorry about that. It may be too large for your email server.\nM: Could you upload it to the vendor portal instead?\nW: Of course. I will upload it now and send you a temporary password.",
+    "audioTranslation": "男：你好，我是 Northstar Supplies 的 Daniel。我打不开你寄的简报档。\n女：不好意思。它可能对你的邮件服务器来说太大了。\n男：你可以改上传到供应商入口网站吗？\n女：当然。我现在会上传，并寄给你临时密码。",
+    "tags": [
+      "listening",
+      "conversation",
+      "vendor",
+      "presentation"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p3:P3-057"
+  },
+  {
+    "id": "ocean:P3-057-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the man ask the woman to do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Upload the file to a portal"
+      },
+      {
+        "id": "B",
+        "text": "Print several copies"
+      },
+      {
+        "id": "C",
+        "text": "Schedule a factory tour"
+      },
+      {
+        "id": "D",
+        "text": "Reduce the product price"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男方问 Could you upload it to the vendor portal instead? 因此要求她上传到入口网站。"
+    ],
+    "sourceCategory": "供应商简报",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "男方要求女方做什么？",
+    "audioText": "M: Hi, this is Daniel from Northstar Supplies. I cannot open the presentation file you sent.\nW: Sorry about that. It may be too large for your email server.\nM: Could you upload it to the vendor portal instead?\nW: Of course. I will upload it now and send you a temporary password.",
+    "audioTranslation": "男：你好，我是 Northstar Supplies 的 Daniel。我打不开你寄的简报档。\n女：不好意思。它可能对你的邮件服务器来说太大了。\n男：你可以改上传到供应商入口网站吗？\n女：当然。我现在会上传，并寄给你临时密码。",
+    "tags": [
+      "listening",
+      "conversation",
+      "request",
+      "technology"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p3:P3-057"
+  },
+  {
+    "id": "ocean:P3-057-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the woman send to the man?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A temporary password"
+      },
+      {
+        "id": "B",
+        "text": "A dinner invitation"
+      },
+      {
+        "id": "C",
+        "text": "A shipping label"
+      },
+      {
+        "id": "D",
+        "text": "A revised invoice"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女方最后说 send you a temporary password，表示会寄临时密码。"
+    ],
+    "sourceCategory": "供应商简报",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "女方会寄什么给男方？",
+    "audioText": "M: Hi, this is Daniel from Northstar Supplies. I cannot open the presentation file you sent.\nW: Sorry about that. It may be too large for your email server.\nM: Could you upload it to the vendor portal instead?\nW: Of course. I will upload it now and send you a temporary password.",
+    "audioTranslation": "男：你好，我是 Northstar Supplies 的 Daniel。我打不开你寄的简报档。\n女：不好意思。它可能对你的邮件服务器来说太大了。\n男：你可以改上传到供应商入口网站吗？\n女：当然。我现在会上传，并寄给你临时密码。",
+    "tags": [
+      "listening",
+      "conversation",
+      "detail",
+      "vendor"
+    ],
+    "sourceNote": "Original TOEIC-style simulation set for v2.8 large-bank expansion.",
+    "groupId": "ocean:p3:P3-057"
+  },
+  {
+    "id": "ocean:P3-G18-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What temporary solution does the man suggest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Printing visitor badges in advance"
+      },
+      {
+        "id": "B",
+        "text": "Replacing all of the tablets"
+      },
+      {
+        "id": "C",
+        "text": "Using a backup login page"
+      },
+      {
+        "id": "D",
+        "text": "Canceling tomorrow's appointments"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "男方问 Can we use the backup login page?，所以暂时方案是使用备用登录页。"
+    ],
+    "sourceCategory": "接待系统更新",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "男方提出哪一项暂时解决方案？",
+    "audioText": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+    "audioTranslation": "男：接待平板的资安更新完成了吗？\n女：还没有。网络团队发现旧机型有相容性问题。\n男：明天九点有访客到。可以用备用登录页吗？\n女：可以，但我会请团队今天下午再测一次。",
+    "tags": [
+      "listening",
+      "conversation",
+      "security",
+      "technology",
+      "solution"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G18"
+  },
+  {
+    "id": "ocean:P3-G18-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why do the tablets need to be ready by tomorrow morning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A network audit will begin"
+      },
+      {
+        "id": "B",
+        "text": "Visitors are expected at nine"
+      },
+      {
+        "id": "C",
+        "text": "A delivery will be checked in"
+      },
+      {
+        "id": "D",
+        "text": "The office will close at noon"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "男方说 visitors arriving at nine tomorrow，接待系统必须在访客抵达前可用。"
+    ],
+    "sourceCategory": "接待系统更新",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "为什么平板必须在明早前准备好？",
+    "audioText": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+    "audioTranslation": "男：接待平板的资安更新完成了吗？\n女：还没有。网络团队发现旧机型有相容性问题。\n男：明天九点有访客到。可以用备用登录页吗？\n女：可以，但我会请团队今天下午再测一次。",
+    "tags": [
+      "listening",
+      "conversation",
+      "security",
+      "technology",
+      "reason",
+      "time"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G18"
+  },
+  {
+    "id": "ocean:P3-G19-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why has automatic transcription not been enabled?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The briefing was postponed"
+      },
+      {
+        "id": "B",
+        "text": "Guest consent is still required"
+      },
+      {
+        "id": "C",
+        "text": "The assistant needs an update"
+      },
+      {
+        "id": "D",
+        "text": "The invitation has already been sent"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "男方说法务要求 recording 前取得 each guest's consent，因此尚未启用。"
+    ],
+    "sourceCategory": "AI 会议逐字稿",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "为什么尚未启用自动逐字稿？",
+    "audioText": "W: Did you enable automatic transcription for tomorrow's client briefing?\nM: Not yet. The legal department says we need each guest's consent before recording.\nW: Then I'll add a consent notice to the invitation and ask the account manager to confirm with the guests.\nM: Good. Once she replies, I can set the assistant to delete the recording after thirty days.",
+    "audioTranslation": "女：你启用明天客户简报的自动逐字稿了吗？\n男：还没有。法务部门说录音前必须取得每位来宾的同意。\n女：那我会在邀请函加入同意通知，并请客户经理向来宾确认。\n男：很好。她回复后，我就能设置助理在三十天后删除录音。",
+    "tags": [
+      "listening",
+      "conversation",
+      "ai",
+      "privacy",
+      "reason"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G19"
+  },
+  {
+    "id": "ocean:P3-G19-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the woman do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replace the meeting assistant"
+      },
+      {
+        "id": "B",
+        "text": "Shorten the client briefing"
+      },
+      {
+        "id": "C",
+        "text": "Revise the invitation and contact an account manager"
+      },
+      {
+        "id": "D",
+        "text": "Delete an earlier recording"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "女方会 add a consent notice，并 ask the account manager to confirm。"
+    ],
+    "sourceCategory": "AI 会议逐字稿",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "女方将会做什么？",
+    "audioText": "W: Did you enable automatic transcription for tomorrow's client briefing?\nM: Not yet. The legal department says we need each guest's consent before recording.\nW: Then I'll add a consent notice to the invitation and ask the account manager to confirm with the guests.\nM: Good. Once she replies, I can set the assistant to delete the recording after thirty days.",
+    "audioTranslation": "女：你启用明天客户简报的自动逐字稿了吗？\n男：还没有。法务部门说录音前必须取得每位来宾的同意。\n女：那我会在邀请函加入同意通知，并请客户经理向来宾确认。\n男：很好。她回复后，我就能设置助理在三十天后删除录音。",
+    "tags": [
+      "listening",
+      "conversation",
+      "ai",
+      "privacy",
+      "next-action"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G19"
+  },
+  {
+    "id": "ocean:P3-G19-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will happen after the account manager replies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A deletion schedule will be configured"
+      },
+      {
+        "id": "B",
+        "text": "The briefing will move to another room"
+      },
+      {
+        "id": "C",
+        "text": "The legal department will send invoices"
+      },
+      {
+        "id": "D",
+        "text": "Guests will receive new devices"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男方说 Once she replies，就设置录音在三十天后自动删除。"
+    ],
+    "sourceCategory": "AI 会议逐字稿",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "客户经理回复后会发生什么事？",
+    "audioText": "W: Did you enable automatic transcription for tomorrow's client briefing?\nM: Not yet. The legal department says we need each guest's consent before recording.\nW: Then I'll add a consent notice to the invitation and ask the account manager to confirm with the guests.\nM: Good. Once she replies, I can set the assistant to delete the recording after thirty days.",
+    "audioTranslation": "女：你启用明天客户简报的自动逐字稿了吗？\n男：还没有。法务部门说录音前必须取得每位来宾的同意。\n女：那我会在邀请函加入同意通知，并请客户经理向来宾确认。\n男：很好。她回复后，我就能设置助理在三十天后删除录音。",
+    "tags": [
+      "listening",
+      "conversation",
+      "ai",
+      "privacy",
+      "sequence",
+      "inference"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G19"
+  },
+  {
+    "id": "ocean:P3-G20-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What problem are the speakers discussing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two vehicle chargers are not working"
+      },
+      {
+        "id": "B",
+        "text": "A workshop room is unavailable"
+      },
+      {
+        "id": "C",
+        "text": "A contractor sent the wrong invoice"
+      },
+      {
+        "id": "D",
+        "text": "Visitors cannot find the parking garage"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "开头指出 two chargers ... are offline，主问题是两座充电器故障。"
+    ],
+    "sourceCategory": "电动车充电设备",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "说话者正在讨论什么问题？",
+    "audioText": "M: The facilities dashboard shows that two chargers in the parking garage are offline.\nW: The contractor found water damage in the control cabinet. A replacement part will arrive Thursday morning.\nM: Our finance workshop starts at ten that day, and several visitors said they will drive electric cars.\nW: I'll reserve four spaces at the public charging lot across the street and include a map in the reminder.",
+    "audioTranslation": "男：设施仪表板显示停车场有两座充电器离线。\n女：承包商在控制箱发现水损，替换零件星期四早上会到。\n男：我们的财务工作坊那天十点开始，而且几位访客说会开电动车。\n女：我会预订街对面公共充电站的四个车位，并在提醒信中附上地图。",
+    "tags": [
+      "listening",
+      "conversation",
+      "facilities",
+      "sustainability",
+      "problem"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G20"
+  },
+  {
+    "id": "ocean:P3-G20-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why is the man concerned about Thursday morning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A repair estimate is due"
+      },
+      {
+        "id": "B",
+        "text": "The parking garage will close"
+      },
+      {
+        "id": "C",
+        "text": "Workshop visitors may need charging"
+      },
+      {
+        "id": "D",
+        "text": "The dashboard will be replaced"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "工作坊周四十点开始，且多位访客会开电动车，因此他担心充电需求。"
+    ],
+    "sourceCategory": "电动车充电设备",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "男方为什么担心星期四早上？",
+    "audioText": "M: The facilities dashboard shows that two chargers in the parking garage are offline.\nW: The contractor found water damage in the control cabinet. A replacement part will arrive Thursday morning.\nM: Our finance workshop starts at ten that day, and several visitors said they will drive electric cars.\nW: I'll reserve four spaces at the public charging lot across the street and include a map in the reminder.",
+    "audioTranslation": "男：设施仪表板显示停车场有两座充电器离线。\n女：承包商在控制箱发现水损，替换零件星期四早上会到。\n男：我们的财务工作坊那天十点开始，而且几位访客说会开电动车。\n女：我会预订街对面公共充电站的四个车位，并在提醒信中附上地图。",
+    "tags": [
+      "listening",
+      "conversation",
+      "facilities",
+      "sustainability",
+      "reason",
+      "inference"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G20"
+  },
+  {
+    "id": "ocean:P3-G20-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the woman probably do next?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cancel the finance workshop"
+      },
+      {
+        "id": "B",
+        "text": "Inspect the control cabinet"
+      },
+      {
+        "id": "C",
+        "text": "Order two electric cars"
+      },
+      {
+        "id": "D",
+        "text": "Arrange spaces at another charging lot"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "女方说会 reserve four spaces at the public charging lot，表示将安排替代充电车位。"
+    ],
+    "sourceCategory": "电动车充电设备",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "女方接下来可能会做什么？",
+    "audioText": "M: The facilities dashboard shows that two chargers in the parking garage are offline.\nW: The contractor found water damage in the control cabinet. A replacement part will arrive Thursday morning.\nM: Our finance workshop starts at ten that day, and several visitors said they will drive electric cars.\nW: I'll reserve four spaces at the public charging lot across the street and include a map in the reminder.",
+    "audioTranslation": "男：设施仪表板显示停车场有两座充电器离线。\n女：承包商在控制箱发现水损，替换零件星期四早上会到。\n男：我们的财务工作坊那天十点开始，而且几位访客说会开电动车。\n女：我会预订街对面公共充电站的四个车位，并在提醒信中附上地图。",
+    "tags": [
+      "listening",
+      "conversation",
+      "facilities",
+      "sustainability",
+      "next-action"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G20"
+  },
+  {
+    "id": "ocean:P3-G21-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What problem does the man mention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "New tablets were delivered late"
+      },
+      {
+        "id": "B",
+        "text": "Some scanners cannot install an update"
+      },
+      {
+        "id": "C",
+        "text": "The night supervisor lost a form"
+      },
+      {
+        "id": "D",
+        "text": "The pilot program was canceled"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "男方说 twelve older scanners cannot install the security update。"
+    ],
+    "sourceCategory": "无密码登录",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "男方提到什么问题？",
+    "audioText": "W: Are the warehouse tablets ready for passkey sign-in?\nM: The pilot worked on the newer devices, but twelve older scanners cannot install the security update.\nW: The leased replacements are scheduled to arrive Tuesday. What should the night shift use until then?\nM: I'll issue temporary security keys and leave a sign-out sheet with the supervisor.",
+    "audioTranslation": "女：仓库平板已准备好使用通行金钥登录了吗？\n男：新装置的试行成功了，但十二台旧扫描器无法安装安全更新。\n女：租用的替换设备预定星期二抵达。在那之前夜班该用什么？\n男：我会发放临时安全金钥，并把领用表交给主管。",
+    "tags": [
+      "listening",
+      "conversation",
+      "cybersecurity",
+      "warehouse",
+      "problem"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G21"
+  },
+  {
+    "id": "ocean:P3-G21-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is expected to happen on Tuesday?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A supervisor will start the night shift"
+      },
+      {
+        "id": "B",
+        "text": "A pilot report will be published"
+      },
+      {
+        "id": "C",
+        "text": "Replacement devices will arrive"
+      },
+      {
+        "id": "D",
+        "text": "Employees will return security keys"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "女方说 leased replacements are scheduled to arrive Tuesday。"
+    ],
+    "sourceCategory": "无密码登录",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "星期二预计会发生什么事？",
+    "audioText": "W: Are the warehouse tablets ready for passkey sign-in?\nM: The pilot worked on the newer devices, but twelve older scanners cannot install the security update.\nW: The leased replacements are scheduled to arrive Tuesday. What should the night shift use until then?\nM: I'll issue temporary security keys and leave a sign-out sheet with the supervisor.",
+    "audioTranslation": "女：仓库平板已准备好使用通行金钥登录了吗？\n男：新装置的试行成功了，但十二台旧扫描器无法安装安全更新。\n女：租用的替换设备预定星期二抵达。在那之前夜班该用什么？\n男：我会发放临时安全金钥，并把领用表交给主管。",
+    "tags": [
+      "listening",
+      "conversation",
+      "cybersecurity",
+      "warehouse",
+      "time",
+      "detail"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G21"
+  },
+  {
+    "id": "ocean:P3-G21-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the man provide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temporary security keys"
+      },
+      {
+        "id": "B",
+        "text": "New warehouse shelves"
+      },
+      {
+        "id": "C",
+        "text": "A software training video"
+      },
+      {
+        "id": "D",
+        "text": "Printed delivery labels"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男方明确说 I'll issue temporary security keys。"
+    ],
+    "sourceCategory": "无密码登录",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "男方将提供什么？",
+    "audioText": "W: Are the warehouse tablets ready for passkey sign-in?\nM: The pilot worked on the newer devices, but twelve older scanners cannot install the security update.\nW: The leased replacements are scheduled to arrive Tuesday. What should the night shift use until then?\nM: I'll issue temporary security keys and leave a sign-out sheet with the supervisor.",
+    "audioTranslation": "女：仓库平板已准备好使用通行金钥登录了吗？\n男：新装置的试行成功了，但十二台旧扫描器无法安装安全更新。\n女：租用的替换设备预定星期二抵达。在那之前夜班该用什么？\n男：我会发放临时安全金钥，并把领用表交给主管。",
+    "tags": [
+      "listening",
+      "conversation",
+      "cybersecurity",
+      "warehouse",
+      "next-action"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.1. Official directions informed structure only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G21"
+  },
+  {
+    "id": "ocean:P3-G22-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why should the visitors use the east entrance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The supplier tour will begin there"
+      },
+      {
+        "id": "B",
+        "text": "The lobby scanners have been relocated"
+      },
+      {
+        "id": "C",
+        "text": "The old entrance is reserved for employees"
+      },
+      {
+        "id": "D",
+        "text": "The itinerary lists the wrong building"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "男士指出大厅扫描器因保全柜台整修而移走，因此访客本周要改走东侧入口。选项 A 把集合地点与入口原因混为一谈。"
+    ],
+    "sourceCategory": "智慧访客通行",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "访客为何应使用东侧入口？",
+    "audioText": "W: The visitor badges for tomorrow's supplier tour still show the old entrance.\nM: That's because the lobby scanners were moved while the security desk is being renovated. Guests should use the east entrance this week.\nW: I already sent the itinerary. Should I send a corrected version?\nM: Yes, and please add the temporary access code. It expires at noon, just after the tour ends.",
+    "audioTranslation": "女：明天供应商参访使用的访客证仍显示旧入口。\n男：那是因为保全柜台整修期间，大厅的扫描器已经移走。本周访客应使用东侧入口。\n女：我已经寄出行程了。我应该寄一份修正版吗？\n男：要，也请加上临时通行码。它会在中午失效，正好是参访结束之后。",
+    "tags": [
+      "listening",
+      "conversation",
+      "security",
+      "visitors",
+      "reason",
+      "detail"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G22"
+  },
+  {
+    "id": "ocean:P3-G22-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the woman probably do next?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Print new employee badges"
+      },
+      {
+        "id": "B",
+        "text": "Move the security scanners"
+      },
+      {
+        "id": "C",
+        "text": "Send an updated itinerary"
+      },
+      {
+        "id": "D",
+        "text": "Extend the supplier tour"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "女士询问是否寄送修正版行程，男士回答 Yes，并要求加入通行码；因此她接下来最可能寄出更新后的行程。"
+    ],
+    "sourceCategory": "智慧访客通行",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "女士接下来最可能做什么？",
+    "audioText": "W: The visitor badges for tomorrow's supplier tour still show the old entrance.\nM: That's because the lobby scanners were moved while the security desk is being renovated. Guests should use the east entrance this week.\nW: I already sent the itinerary. Should I send a corrected version?\nM: Yes, and please add the temporary access code. It expires at noon, just after the tour ends.",
+    "audioTranslation": "女：明天供应商参访使用的访客证仍显示旧入口。\n男：那是因为保全柜台整修期间，大厅的扫描器已经移走。本周访客应使用东侧入口。\n女：我已经寄出行程了。我应该寄一份修正版吗？\n男：要，也请加上临时通行码。它会在中午失效，正好是参访结束之后。",
+    "tags": [
+      "listening",
+      "conversation",
+      "security",
+      "visitors",
+      "next-action",
+      "inference"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G22"
+  },
+  {
+    "id": "ocean:P3-G22-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What is indicated about the temporary access code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It can be used for one week"
+      },
+      {
+        "id": "B",
+        "text": "It will be printed on each badge"
+      },
+      {
+        "id": "C",
+        "text": "It was created by a supplier"
+      },
+      {
+        "id": "D",
+        "text": "It remains valid until after the tour"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "男士说通行码在中午失效，而中午是在参访结束之后，因此可推知参访期间都能使用。"
+    ],
+    "sourceCategory": "智慧访客通行",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "关于临时通行码可得知什么？",
+    "audioText": "W: The visitor badges for tomorrow's supplier tour still show the old entrance.\nM: That's because the lobby scanners were moved while the security desk is being renovated. Guests should use the east entrance this week.\nW: I already sent the itinerary. Should I send a corrected version?\nM: Yes, and please add the temporary access code. It expires at noon, just after the tour ends.",
+    "audioTranslation": "女：明天供应商参访使用的访客证仍显示旧入口。\n男：那是因为保全柜台整修期间，大厅的扫描器已经移走。本周访客应使用东侧入口。\n女：我已经寄出行程了。我应该寄一份修正版吗？\n男：要，也请加上临时通行码。它会在中午失效，正好是参访结束之后。",
+    "tags": [
+      "listening",
+      "conversation",
+      "security",
+      "visitors",
+      "inference",
+      "time"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G22"
+  },
+  {
+    "id": "ocean:P3-G23-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What problem do the speakers discuss?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A demonstration has been canceled"
+      },
+      {
+        "id": "B",
+        "text": "A quote does not include a needed language"
+      },
+      {
+        "id": "C",
+        "text": "Two clients cannot join the meeting"
+      },
+      {
+        "id": "D",
+        "text": "The Tokyo office changed its schedule"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "字幕厂商的报价只含英文，但客户需要日文翻译；核心问题是报价未涵盖所需语言。"
+    ],
+    "sourceCategory": "混合会议字幕",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "说话者在讨论什么问题？",
+    "audioText": "M: Have we confirmed live captions for Friday's product demonstration? Two clients will join from overseas.\nW: The captioning vendor is available, but its quote covers English only. One client requested Japanese translation.\nM: Our Tokyo office has an interpreter on staff. Could she join remotely for the question-and-answer session?\nW: I'll ask her. If she is available, we can keep the vendor for the main presentation and avoid changing the schedule.",
+    "audioTranslation": "男：我们确认星期五产品展示的即时字幕了吗？有两位客户会从海外连接。\n女：字幕厂商有空，但报价只包含英文。其中一位客户要求日文翻译。\n男：东京办公室有一位专职口译员。她可以远端加入问答时间吗？\n女：我会问她。如果她有空，我们就能保留厂商负责主要简报，也不必变更时程。",
+    "tags": [
+      "listening",
+      "conversation",
+      "hybrid-event",
+      "accessibility",
+      "problem",
+      "paraphrase"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G23"
+  },
+  {
+    "id": "ocean:P3-G23-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why does the man mention the Tokyo office?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It employs an interpreter"
+      },
+      {
+        "id": "B",
+        "text": "It designed the new product"
+      },
+      {
+        "id": "C",
+        "text": "It will host the demonstration"
+      },
+      {
+        "id": "D",
+        "text": "It received a lower vendor quote"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男士提到东京办公室有专职口译员，目的是提出日文翻译的替代解决方案。"
+    ],
+    "sourceCategory": "混合会议字幕",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "男士为何提到东京办公室？",
+    "audioText": "M: Have we confirmed live captions for Friday's product demonstration? Two clients will join from overseas.\nW: The captioning vendor is available, but its quote covers English only. One client requested Japanese translation.\nM: Our Tokyo office has an interpreter on staff. Could she join remotely for the question-and-answer session?\nW: I'll ask her. If she is available, we can keep the vendor for the main presentation and avoid changing the schedule.",
+    "audioTranslation": "男：我们确认星期五产品展示的即时字幕了吗？有两位客户会从海外连接。\n女：字幕厂商有空，但报价只包含英文。其中一位客户要求日文翻译。\n男：东京办公室有一位专职口译员。她可以远端加入问答时间吗？\n女：我会问她。如果她有空，我们就能保留厂商负责主要简报，也不必变更时程。",
+    "tags": [
+      "listening",
+      "conversation",
+      "hybrid-event",
+      "accessibility",
+      "speaker-intent",
+      "solution"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G23"
+  },
+  {
+    "id": "ocean:P3-G23-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What does the woman imply about the schedule?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has already been sent to the vendor"
+      },
+      {
+        "id": "B",
+        "text": "It includes a second demonstration"
+      },
+      {
+        "id": "C",
+        "text": "It can remain unchanged if the interpreter is free"
+      },
+      {
+        "id": "D",
+        "text": "It must be shortened for overseas clients"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "女士说若口译员有空，就能 avoid changing the schedule，意即目前时程可维持不变。"
+    ],
+    "sourceCategory": "混合会议字幕",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "女士对时程有何暗示？",
+    "audioText": "M: Have we confirmed live captions for Friday's product demonstration? Two clients will join from overseas.\nW: The captioning vendor is available, but its quote covers English only. One client requested Japanese translation.\nM: Our Tokyo office has an interpreter on staff. Could she join remotely for the question-and-answer session?\nW: I'll ask her. If she is available, we can keep the vendor for the main presentation and avoid changing the schedule.",
+    "audioTranslation": "男：我们确认星期五产品展示的即时字幕了吗？有两位客户会从海外连接。\n女：字幕厂商有空，但报价只包含英文。其中一位客户要求日文翻译。\n男：东京办公室有一位专职口译员。她可以远端加入问答时间吗？\n女：我会问她。如果她有空，我们就能保留厂商负责主要简报，也不必变更时程。",
+    "tags": [
+      "listening",
+      "conversation",
+      "hybrid-event",
+      "accessibility",
+      "inference",
+      "condition"
+    ],
+    "sourceNote": "Original TOEIC-style Part 3/4 simulation set for v4.2. Official directions informed the delivery format only; no official question text or audio was copied.",
+    "groupId": "ocean:p3:P3-G23"
+  },
+  {
+    "id": "ocean:P3-G24-Q1",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What concern does the man express about the report?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It excludes the finance team"
+      },
+      {
+        "id": "B",
+        "text": "A less frequent action now has more serious consequences"
+      },
+      {
+        "id": "C",
+        "text": "The workshop results were published too early"
+      },
+      {
+        "id": "D",
+        "text": "The analyst used last month's click rate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "男士对比「点击较少」与「输入密码较多」，指出发生次数下降，但实际风险更严重。"
+    ],
+    "sourceCategory": "资安试行评估",
+    "provenance": "explicit-original",
+    "translation": "男士对报告表达什么疑虑？",
+    "tags": [
+      "listening",
+      "conversation",
+      "cybersecurity",
+      "data-literacy",
+      "inference",
+      "contrast"
+    ],
+    "difficulty": "800",
+    "audioText": "W: The phishing-simulation report says the finance team clicked fewer test links this month, but more employees entered passwords after clicking. M: So the click rate improved, but the risky behavior became more serious. Should we still end the pilot on Friday? W: Not yet. The report covers only two weeks, and several new hires have not taken the security workshop. M: I'll extend the pilot through the workshop next Wednesday and ask the analyst to separate new-hire results.",
+    "audioTranslation": "女：网络钓鱼模拟报告显示，财务团队本月点击测试链接的人变少，但点击后输入密码的员工变多。男：所以点击率改善了，但高风险行为更严重。我们仍要在星期五结束试行吗？女：先不要。报告只涵盖两周，而且几位新进员工尚未参加资安课程。男：我会把试行延长到下周三的课程结束，并请分析师把新进员工的结果分开。",
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied.",
+    "groupId": "ocean:p3:P3-G24"
+  },
+  {
+    "id": "ocean:P3-G24-Q2",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Why does the woman recommend continuing the pilot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The observation period is limited"
+      },
+      {
+        "id": "B",
+        "text": "The finance team requested another report"
+      },
+      {
+        "id": "C",
+        "text": "The analyst missed Friday's deadline"
+      },
+      {
+        "id": "D",
+        "text": "The workshop has been canceled"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "女士说报告 only covers two weeks，且新进员工尚未受训，因此目前资料不足以结束试行。"
+    ],
+    "sourceCategory": "资安试行评估",
+    "provenance": "explicit-original",
+    "translation": "女士为何建议继续试行？",
+    "tags": [
+      "listening",
+      "conversation",
+      "cybersecurity",
+      "data-literacy",
+      "reason",
+      "sampling"
+    ],
+    "difficulty": "800",
+    "audioText": "W: The phishing-simulation report says the finance team clicked fewer test links this month, but more employees entered passwords after clicking. M: So the click rate improved, but the risky behavior became more serious. Should we still end the pilot on Friday? W: Not yet. The report covers only two weeks, and several new hires have not taken the security workshop. M: I'll extend the pilot through the workshop next Wednesday and ask the analyst to separate new-hire results.",
+    "audioTranslation": "女：网络钓鱼模拟报告显示，财务团队本月点击测试链接的人变少，但点击后输入密码的员工变多。男：所以点击率改善了，但高风险行为更严重。我们仍要在星期五结束试行吗？女：先不要。报告只涵盖两周，而且几位新进员工尚未参加资安课程。男：我会把试行延长到下周三的课程结束，并请分析师把新进员工的结果分开。",
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied.",
+    "groupId": "ocean:p3:P3-G24"
+  },
+  {
+    "id": "ocean:P3-G24-Q3",
+    "source": "ocean",
+    "part": 3,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "What will the man most likely ask the analyst to do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remove all password data"
+      },
+      {
+        "id": "B",
+        "text": "Compare two finance systems"
+      },
+      {
+        "id": "C",
+        "text": "Report new employees as a separate group"
+      },
+      {
+        "id": "D",
+        "text": "Schedule the security workshop"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "男士明说 ask the analyst to separate new-hire results，也就是将新进员工独立呈现。"
+    ],
+    "sourceCategory": "资安试行评估",
+    "provenance": "explicit-original",
+    "translation": "男士最可能请分析师做什么？",
+    "tags": [
+      "listening",
+      "conversation",
+      "cybersecurity",
+      "data-literacy",
+      "next-action",
+      "paraphrase"
+    ],
+    "difficulty": "800",
+    "audioText": "W: The phishing-simulation report says the finance team clicked fewer test links this month, but more employees entered passwords after clicking. M: So the click rate improved, but the risky behavior became more serious. Should we still end the pilot on Friday? W: Not yet. The report covers only two weeks, and several new hires have not taken the security workshop. M: I'll extend the pilot through the workshop next Wednesday and ask the analyst to separate new-hire results.",
+    "audioTranslation": "女：网络钓鱼模拟报告显示，财务团队本月点击测试链接的人变少，但点击后输入密码的员工变多。男：所以点击率改善了，但高风险行为更严重。我们仍要在星期五结束试行吗？女：先不要。报告只涵盖两周，而且几位新进员工尚未参加资安课程。男：我会把试行延长到下周三的课程结束，并请分析师把新进员工的结果分开。",
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied.",
+    "groupId": "ocean:p3:P3-G24"
+  }
+]

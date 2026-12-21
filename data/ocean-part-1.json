@@ -1,0 +1,1351 @@
+[
+  {
+    "id": "ocean:P1-001",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A woman is writing on a whiteboard."
+      },
+      {
+        "id": "B",
+        "text": "Several people are gathered around a conference table."
+      },
+      {
+        "id": "C",
+        "text": "Some office chairs are being stacked."
+      },
+      {
+        "id": "D",
+        "text": "A man is repairing a computer."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "照片中有数人坐在会议桌旁，桌上放着笔电、文件与平板，因此 gathered around a conference table 最符合画面。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "answerTranslation": "几个人正聚在会议桌旁。",
+    "difficulty": "400",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A woman is writing on a whiteboard. B. Several people are gathered around a conference table. C. Some office chairs are being stacked. D. A man is repairing a computer.",
+    "audioTranslation": "几个人正聚在会议桌旁。",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/meeting-ai-v2.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/meeting-ai-v2.jpg"
+  },
+  {
+    "id": "ocean:P1-002",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Workers are standing between shelves of boxes."
+      },
+      {
+        "id": "B",
+        "text": "Boxes are being loaded onto a delivery truck."
+      },
+      {
+        "id": "C",
+        "text": "The warehouse shelves are completely empty."
+      },
+      {
+        "id": "D",
+        "text": "A worker is climbing a ladder."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "照片从上方拍摄，数名工作人员站在堆放箱子的仓库货架之间；没有卡车、空货架或梯子。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "imageAlt": "Part 1 question photograph.",
+    "imageCredit": "Tiger Lily",
+    "imageSource": "https://www.pexels.com/photo/men-working-in-a-warehouse-4481260/",
+    "answerTranslation": "工作人员正站在堆放箱子的货架之间。",
+    "difficulty": "400",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. Workers are standing between shelves of boxes. B. Boxes are being loaded onto a delivery truck. C. The warehouse shelves are completely empty. D. A worker is climbing a ladder.",
+    "audioTranslation": "工作人员正站在堆放箱子的货架之间。",
+    "imageLicense": "Pexels License",
+    "imageLicenseUrl": "https://www.pexels.com/legal-pages/license/",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "pexels-license"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for a locally stored Pexels-licensed photograph.",
+    "imagePath": "assets/part1/warehouse.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/warehouse.jpg"
+  },
+  {
+    "id": "ocean:P1-003",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passengers are boarding a bus outdoors."
+      },
+      {
+        "id": "B",
+        "text": "The terminal seats have all been removed."
+      },
+      {
+        "id": "C",
+        "text": "Travelers are waiting in an airport terminal with luggage."
+      },
+      {
+        "id": "D",
+        "text": "A pilot is checking an aircraft engine."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "画面是机场候机区，多位旅客在座位与大型窗户附近等候，并带着行李。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "imageAlt": "Part 1 question photograph.",
+    "imageCredit": "Magic K",
+    "imageSource": "https://www.pexels.com/photo/busy-people-on-the-airport-terminal-6726195/",
+    "answerTranslation": "旅客带着行李在机场航厦内等候。",
+    "difficulty": "400",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. Passengers are boarding a bus outdoors. B. The terminal seats have all been removed. C. Travelers are waiting in an airport terminal with luggage. D. A pilot is checking an aircraft engine.",
+    "audioTranslation": "旅客带着行李在机场航厦内等候。",
+    "imageLicense": "Pexels License",
+    "imageLicenseUrl": "https://www.pexels.com/legal-pages/license/",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "pexels-license"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for a locally stored Pexels-licensed photograph.",
+    "imagePath": "assets/part1/airport.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/airport.jpg"
+  },
+  {
+    "id": "ocean:P1-004",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Customers are entering a supermarket."
+      },
+      {
+        "id": "B",
+        "text": "The workers are painting the side of a building."
+      },
+      {
+        "id": "C",
+        "text": "Several bicycles are parked beside the road."
+      },
+      {
+        "id": "D",
+        "text": "Construction workers are standing behind a roadside barrier."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "照片中的工人穿着安全背心与安全帽，站在道路施工围栏后方。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "imageAlt": "Part 1 question photograph.",
+    "imageCredit": "Pexels User",
+    "imageSource": "https://www.pexels.com/photo/workers-at-work-on-street-9258891/",
+    "answerTranslation": "施工人员正站在路边的施工围栏后方。",
+    "difficulty": "600",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. Customers are entering a supermarket. B. The workers are painting the side of a building. C. Several bicycles are parked beside the road. D. Construction workers are standing behind a roadside barrier.",
+    "audioTranslation": "施工人员正站在路边的施工围栏后方。",
+    "imageLicense": "Pexels License",
+    "imageLicenseUrl": "https://www.pexels.com/legal-pages/license/",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "pexels-license"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for a locally stored Pexels-licensed photograph.",
+    "imagePath": "assets/part1/construction.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/construction.jpg"
+  },
+  {
+    "id": "ocean:P1-005",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The dining room is being swept."
+      },
+      {
+        "id": "B",
+        "text": "A server is carrying a tray of food."
+      },
+      {
+        "id": "C",
+        "text": "Customers are reading menus at an empty table."
+      },
+      {
+        "id": "D",
+        "text": "A chef is washing dishes in a kitchen."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "画面中央的餐厅服务人员正端着放有多份餐点的托盘。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "answerTranslation": "一名服务人员正端着一盘食物。",
+    "difficulty": "400",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. The dining room is being swept. B. A server is carrying a tray of food. C. Customers are reading menus at an empty table. D. A chef is washing dishes in a kitchen.",
+    "audioTranslation": "一名服务人员正端着一盘食物。",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/restaurant-ai-v2.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/restaurant-ai-v2.jpg"
+  },
+  {
+    "id": "ocean:P1-006",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A man is operating an office printer."
+      },
+      {
+        "id": "B",
+        "text": "A man is carrying a stack of folders."
+      },
+      {
+        "id": "C",
+        "text": "The printer is being moved through a doorway."
+      },
+      {
+        "id": "D",
+        "text": "Some documents are being posted on a wall."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子站在完整入镜的办公室影印机旁，手指正操作控制面板；他没有搬文件或移动机器。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "answerTranslation": "一名男子正在操作办公室打印机。",
+    "difficulty": "400",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A man is operating an office printer. B. A man is carrying a stack of folders. C. The printer is being moved through a doorway. D. Some documents are being posted on a wall.",
+    "audioTranslation": "一名男子正在操作办公室打印机。",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/printer-ai-v2.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/printer-ai-v2.jpg"
+  },
+  {
+    "id": "ocean:P1-007",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A vehicle is being washed."
+      },
+      {
+        "id": "B",
+        "text": "The boxes have been placed beside the road."
+      },
+      {
+        "id": "C",
+        "text": "A worker is placing a box inside a van."
+      },
+      {
+        "id": "D",
+        "text": "A customer is signing for a package."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "工作人员手上拿着纸箱，正面向已堆放许多箱子的厢型车内部。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "imageAlt": "Part 1 question photograph.",
+    "imageCredit": "Artem Podrez",
+    "imageSource": "https://www.pexels.com/photo/man-stacking-boxes-in-a-van-5025665/",
+    "answerTranslation": "一名工作人员正把箱子放进厢型车里。",
+    "difficulty": "400",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A vehicle is being washed. B. The boxes have been placed beside the road. C. A worker is placing a box inside a van. D. A customer is signing for a package.",
+    "audioTranslation": "一名工作人员正把箱子放进厢型车里。",
+    "imageLicense": "Pexels License",
+    "imageLicenseUrl": "https://www.pexels.com/legal-pages/license/",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "pexels-license"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for a locally stored Pexels-licensed photograph.",
+    "imagePath": "assets/part1/delivery.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/delivery.jpg"
+  },
+  {
+    "id": "ocean:P1-008",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The railway tracks are being repaired."
+      },
+      {
+        "id": "B",
+        "text": "A train is crossing a bridge."
+      },
+      {
+        "id": "C",
+        "text": "Every platform is completely empty."
+      },
+      {
+        "id": "D",
+        "text": "Passengers are waiting on a train platform."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "照片中可见多名乘客分散在车站月台上等候；铁轨没有施工，也没有列车过桥。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "imageAlt": "Part 1 question photograph.",
+    "imageCredit": "ready made",
+    "imageSource": "https://www.pexels.com/photo/people-at-the-train-station-3921540/",
+    "answerTranslation": "乘客们正在火车月台上等候。",
+    "difficulty": "400",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. The railway tracks are being repaired. B. A train is crossing a bridge. C. Every platform is completely empty. D. Passengers are waiting on a train platform.",
+    "audioTranslation": "乘客们正在火车月台上等候。",
+    "imageLicense": "Pexels License",
+    "imageLicenseUrl": "https://www.pexels.com/legal-pages/license/",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "pexels-license"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for a locally stored Pexels-licensed photograph.",
+    "imagePath": "assets/part1/station.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/station.jpg"
+  },
+  {
+    "id": "ocean:P1-009",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A visitor is signing a form."
+      },
+      {
+        "id": "B",
+        "text": "A woman is speaking on the phone at a reception desk."
+      },
+      {
+        "id": "C",
+        "text": "Some chairs are being carried through the lobby."
+      },
+      {
+        "id": "D",
+        "text": "A computer is being packed into a box."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "女子坐在接待柜台后方，手持电话听筒交谈；画面中没有访客填表、搬运椅子或装箱电脑。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名女子正在接待柜台讲电话。",
+    "difficulty": "400",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A visitor is signing a form. B. A woman is speaking on the phone at a reception desk. C. Some chairs are being carried through the lobby. D. A computer is being packed into a box.",
+    "audioTranslation": "一名女子正在接待柜台讲电话。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/reception-ai-v3.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/reception-ai-v3.jpg"
+  },
+  {
+    "id": "ocean:P1-010",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A technician is inspecting a row of solar panels."
+      },
+      {
+        "id": "B",
+        "text": "The panels are covered with snow."
+      },
+      {
+        "id": "C",
+        "text": "A worker is painting the roof."
+      },
+      {
+        "id": "D",
+        "text": "Some equipment is being loaded into a truck."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "技术人员跪在太阳能板旁，正使用仪表检查设备；屋顶上没有积雪、油漆作业或卡车。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名技术人员正在检查一排太阳能板。",
+    "difficulty": "600",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A technician is inspecting a row of solar panels. B. The panels are covered with snow. C. A worker is painting the roof. D. Some equipment is being loaded into a truck.",
+    "audioTranslation": "一名技术人员正在检查一排太阳能板。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/solar-ai-v3.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/solar-ai-v3.jpg"
+  },
+  {
+    "id": "ocean:P1-011",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A worker is stacking some empty pallets."
+      },
+      {
+        "id": "B",
+        "text": "A package is being wrapped with a ribbon."
+      },
+      {
+        "id": "C",
+        "text": "A worker is scanning a label on a package."
+      },
+      {
+        "id": "D",
+        "text": "Some boxes are displayed in a refrigerator."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "物流人员手持扫描器，对准工作桌上纸箱的标签；画面中没有栈板、缎带或冷藏展示柜。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名工作人员正在扫描包裹上的标签。",
+    "difficulty": "400",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A worker is stacking some empty pallets. B. A package is being wrapped with a ribbon. C. A worker is scanning a label on a package. D. Some boxes are displayed in a refrigerator.",
+    "audioTranslation": "一名工作人员正在扫描包裹上的标签。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/barcode-ai-v3.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/barcode-ai-v3.jpg"
+  },
+  {
+    "id": "ocean:P1-012",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Some furniture is being polished."
+      },
+      {
+        "id": "B",
+        "text": "A tree is being planted outdoors."
+      },
+      {
+        "id": "C",
+        "text": "Several people are waiting for an elevator."
+      },
+      {
+        "id": "D",
+        "text": "A woman is watering potted plants in a lobby."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "女子在室内大厅使用浇水壶照顾一排盆栽；她没有擦拭家具、在户外种树或等候电梯。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名女子正在大厅里为盆栽浇水。",
+    "difficulty": "400",
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. Some furniture is being polished. B. A tree is being planted outdoors. C. Several people are waiting for an elevator. D. A woman is watering potted plants in a lobby.",
+    "audioTranslation": "一名女子正在大厅里为盆栽浇水。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/plants-ai-v3.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/plants-ai-v3.jpg"
+  },
+  {
+    "id": "ocean:P1-013",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A charging cable is being connected to a vehicle."
+      },
+      {
+        "id": "B",
+        "text": "The windshield is being washed."
+      },
+      {
+        "id": "C",
+        "text": "A mechanic is replacing a tire."
+      },
+      {
+        "id": "D",
+        "text": "Some boxes are being unloaded from the trunk."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "男子正把充电接头插入车身后侧的充电口。画面中没有清洗挡风玻璃、更换轮胎或从行李厢卸货。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一条充电线正被接上车辆。",
+    "difficulty": "600",
+    "skillTags": [
+      "detail-observation",
+      "technology-context"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A charging cable is being connected to a vehicle. B. The windshield is being washed. C. A mechanic is replacing a tire. D. Some boxes are being unloaded from the trunk.",
+    "audioTranslation": "一条充电线正被接上车辆。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "detail-observation",
+      "technology-context"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/ev-charging-ai-v4.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/ev-charging-ai-v4.jpg"
+  },
+  {
+    "id": "ocean:P1-014",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A bed is being moved through the hallway."
+      },
+      {
+        "id": "B",
+        "text": "A housekeeper is folding towels beside a cart."
+      },
+      {
+        "id": "C",
+        "text": "The cart has been loaded with cardboard boxes."
+      },
+      {
+        "id": "D",
+        "text": "Someone is vacuuming the carpet."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "房务人员站在工作推车旁折叠白色毛巾。走廊上没有搬床、纸箱或吸尘作业。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名房务人员正在推车旁折叠毛巾。",
+    "difficulty": "400",
+    "skillTags": [
+      "detail-observation",
+      "workplace-context"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A bed is being moved through the hallway. B. A housekeeper is folding towels beside a cart. C. The cart has been loaded with cardboard boxes. D. Someone is vacuuming the carpet.",
+    "audioTranslation": "一名房务人员正在推车旁折叠毛巾。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "detail-observation",
+      "workplace-context"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/housekeeping-ai-v4.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/housekeeping-ai-v4.jpg"
+  },
+  {
+    "id": "ocean:P1-015",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The storage shelves are completely empty."
+      },
+      {
+        "id": "B",
+        "text": "A ladder has been folded against a wall."
+      },
+      {
+        "id": "C",
+        "text": "A worker is placing a box on a high shelf."
+      },
+      {
+        "id": "D",
+        "text": "Some boxes are being carried outdoors."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "工作人员站在梯子上，双手正把纸箱放到较高的货架。货架并非空的，梯子也没有收起。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名工作人员正在把箱子放上高处的架子。",
+    "difficulty": "600",
+    "skillTags": [
+      "detail-observation",
+      "spatial-relation"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. The storage shelves are completely empty. B. A ladder has been folded against a wall. C. A worker is placing a box on a high shelf. D. Some boxes are being carried outdoors.",
+    "audioTranslation": "一名工作人员正在把箱子放上高处的架子。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "detail-observation",
+      "spatial-relation"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/high-shelf-ai-v4.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/high-shelf-ai-v4.jpg"
+  },
+  {
+    "id": "ocean:P1-016",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passengers are boarding a train."
+      },
+      {
+        "id": "B",
+        "text": "A traveler is buying a ticket from a machine."
+      },
+      {
+        "id": "C",
+        "text": "The transit shelter is completely empty."
+      },
+      {
+        "id": "D",
+        "text": "Two commuters are comparing transit maps."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "两名通勤者手持纸本路线图，旁边也有大型路线图，显示他们正在比对交通信息；画面没有列车或售票机。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "两名通勤者正在比较交通路线图。",
+    "difficulty": "600",
+    "skillTags": [
+      "visual-literacy",
+      "context-evidence"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. Passengers are boarding a train. B. A traveler is buying a ticket from a machine. C. The transit shelter is completely empty. D. Two commuters are comparing transit maps.",
+    "audioTranslation": "两名通勤者正在比较交通路线图。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "visual-literacy",
+      "context-evidence"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/transit-map-ai-v4.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/transit-map-ai-v4.jpg"
+  },
+  {
+    "id": "ocean:P1-017",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A worker is measuring the width of a window frame."
+      },
+      {
+        "id": "B",
+        "text": "Some curtains are being hung."
+      },
+      {
+        "id": "C",
+        "text": "The glass is being cleaned."
+      },
+      {
+        "id": "D",
+        "text": "The window frame is being painted."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "工作人员将卷尺水平拉过窗框，正在量测宽度。画面中没有窗帘、清洁工具或油漆刷。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名工作人员正在测量窗框的宽度。",
+    "difficulty": "800",
+    "skillTags": [
+      "detail-observation",
+      "tool-purpose"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A worker is measuring the width of a window frame. B. Some curtains are being hung. C. The glass is being cleaned. D. The window frame is being painted.",
+    "audioTranslation": "一名工作人员正在测量窗框的宽度。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "detail-observation",
+      "tool-purpose",
+      "detail-discrimination",
+      "visual-precision"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/window-measure-ai-v4.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/window-measure-ai-v4.jpg"
+  },
+  {
+    "id": "ocean:P1-018",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Customers are being served at the tables."
+      },
+      {
+        "id": "B",
+        "text": "The tables have been covered with tablecloths."
+      },
+      {
+        "id": "C",
+        "text": "Several chairs have been stacked beside cafe tables."
+      },
+      {
+        "id": "D",
+        "text": "The awning has been folded above the entrance."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "数张椅子整齐堆叠在咖啡馆桌子旁。桌面没有桌巾或顾客，遮阳棚则是展开状态。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "几张椅子堆叠在咖啡馆桌子旁。",
+    "difficulty": "800",
+    "skillTags": [
+      "visual-literacy",
+      "object-state"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. Customers are being served at the tables. B. The tables have been covered with tablecloths. C. Several chairs have been stacked beside cafe tables. D. The awning has been folded above the entrance.",
+    "audioTranslation": "几张椅子堆叠在咖啡馆桌子旁。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "visual-literacy",
+      "object-state"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/cafe-chairs-ai-v4.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/cafe-chairs-ai-v4.jpg"
+  },
+  {
+    "id": "ocean:P1-019",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A receptionist is arranging flowers on a counter."
+      },
+      {
+        "id": "B",
+        "text": "A woman is tapping an access card on a turnstile reader."
+      },
+      {
+        "id": "C",
+        "text": "The glass doors are being cleaned."
+      },
+      {
+        "id": "D",
+        "text": "Some luggage is being carried through the lobby."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "女子将门禁卡靠近旋转闸门的读卡区。她没有整理花卉、清洁玻璃门或搬运行李。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名女子正在旋转闸门的读卡机上感应门禁卡。",
+    "difficulty": "600",
+    "skillTags": [
+      "detail-observation",
+      "tool-purpose",
+      "technology-context"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A receptionist is arranging flowers on a counter. B. A woman is tapping an access card on a turnstile reader. C. The glass doors are being cleaned. D. Some luggage is being carried through the lobby.",
+    "audioTranslation": "一名女子正在旋转闸门的读卡机上感应门禁卡。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "detail-observation",
+      "tool-purpose",
+      "technology-context"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/access-badge-ai-v5.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/access-badge-ai-v5.jpg"
+  },
+  {
+    "id": "ocean:P1-020",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The worker is scanning a shipping label."
+      },
+      {
+        "id": "B",
+        "text": "Several boxes are being placed on a shelf."
+      },
+      {
+        "id": "C",
+        "text": "A worker is sealing a package with tape."
+      },
+      {
+        "id": "D",
+        "text": "Packing material is being removed from a box."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "工作人员正用胶带台沿着纸箱顶部封箱；他没有扫描标签、把箱子上架或取出包材。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名工作人员正在用胶带封住包裹。",
+    "difficulty": "400",
+    "skillTags": [
+      "detail-observation",
+      "tool-purpose"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. The worker is scanning a shipping label. B. Several boxes are being placed on a shelf. C. A worker is sealing a package with tape. D. Packing material is being removed from a box.",
+    "audioTranslation": "一名工作人员正在用胶带封住包裹。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "detail-observation",
+      "tool-purpose"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/package-tape-ai-v5.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/package-tape-ai-v5.jpg"
+  },
+  {
+    "id": "ocean:P1-021",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A worker is adjusting a wall-mounted thermostat."
+      },
+      {
+        "id": "B",
+        "text": "A picture is being hung in a hallway."
+      },
+      {
+        "id": "C",
+        "text": "The wall is being painted."
+      },
+      {
+        "id": "D",
+        "text": "Some wiring is being removed from the ceiling."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "工作人员伸手按下墙上的恒温器控制面板。画面没有挂画、油漆或拆除天花板线路。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名工作人员正在调整壁挂式恒温器。",
+    "difficulty": "600",
+    "skillTags": [
+      "detail-observation",
+      "tool-purpose",
+      "workplace-context"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A worker is adjusting a wall-mounted thermostat. B. A picture is being hung in a hallway. C. The wall is being painted. D. Some wiring is being removed from the ceiling.",
+    "audioTranslation": "一名工作人员正在调整壁挂式恒温器。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "detail-observation",
+      "tool-purpose",
+      "workplace-context"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/thermostat-ai-v5.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/thermostat-ai-v5.jpg"
+  },
+  {
+    "id": "ocean:P1-022",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The chairs have been stacked beside the wall."
+      },
+      {
+        "id": "B",
+        "text": "Several people are watching a presentation."
+      },
+      {
+        "id": "C",
+        "text": "Tables are arranged around the edge of the room."
+      },
+      {
+        "id": "D",
+        "text": "Rows of chairs are facing a presentation screen."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "空教室中的椅子分列成数排，全部朝向前方的简报幕。椅子没有堆叠，现场也没有人或桌子。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一排排椅子面向简报幕。",
+    "difficulty": "800",
+    "skillTags": [
+      "visual-literacy",
+      "spatial-relation",
+      "object-state"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. The chairs have been stacked beside the wall. B. Several people are watching a presentation. C. Tables are arranged around the edge of the room. D. Rows of chairs are facing a presentation screen.",
+    "audioTranslation": "一排排椅子面向简报幕。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "visual-literacy",
+      "spatial-relation",
+      "object-state",
+      "detail-discrimination",
+      "visual-precision"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/training-room-ai-v5.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/training-room-ai-v5.jpg"
+  },
+  {
+    "id": "ocean:P1-023",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A bicycle is being loaded onto a vehicle."
+      },
+      {
+        "id": "B",
+        "text": "A commuter is fastening a bicycle to a rack."
+      },
+      {
+        "id": "C",
+        "text": "The bicycle's rear tire is being replaced."
+      },
+      {
+        "id": "D",
+        "text": "Several cyclists are riding past an office."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "通勤者将锁具环绕自行车车架与停车架，正在固定自行车；画面没有车辆、换胎或其他骑士。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名通勤者正在把自行车锁在停车架上。",
+    "difficulty": "600",
+    "skillTags": [
+      "detail-observation",
+      "tool-purpose",
+      "spatial-relation"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A bicycle is being loaded onto a vehicle. B. A commuter is fastening a bicycle to a rack. C. The bicycle's rear tire is being replaced. D. Several cyclists are riding past an office.",
+    "audioTranslation": "一名通勤者正在把自行车锁在停车架上。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "detail-observation",
+      "tool-purpose",
+      "spatial-relation"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/bicycle-lock-ai-v5.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/bicycle-lock-ai-v5.jpg"
+  },
+  {
+    "id": "ocean:P1-024",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A librarian is placing a book on a rolling cart."
+      },
+      {
+        "id": "B",
+        "text": "Books are being packed into cardboard boxes."
+      },
+      {
+        "id": "C",
+        "text": "A customer is reading at a table."
+      },
+      {
+        "id": "D",
+        "text": "The shelves are being moved across the room."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "图书馆员双手拿着书，正将它放到有轮子的书车上；画面没有纸箱、阅读桌或移动书架。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名图书馆员正在把书放到推车上。",
+    "difficulty": "400",
+    "skillTags": [
+      "detail-observation",
+      "workplace-context"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A librarian is placing a book on a rolling cart. B. Books are being packed into cardboard boxes. C. A customer is reading at a table. D. The shelves are being moved across the room.",
+    "audioTranslation": "一名图书馆员正在把书放到推车上。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "detail-observation",
+      "workplace-context"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/library-cart-ai-v5.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/library-cart-ai-v5.jpg"
+  },
+  {
+    "id": "ocean:P1-025",
+    "source": "ocean",
+    "part": 1,
+    "section": "listening",
+    "category": "听力",
+    "prompt": "Look at the picture and select the sentence that best describes it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A technician is carrying a speaker onto a stage."
+      },
+      {
+        "id": "B",
+        "text": "The floor is being cleaned with a machine."
+      },
+      {
+        "id": "C",
+        "text": "A cable is being connected to a wall outlet."
+      },
+      {
+        "id": "D",
+        "text": "A technician is coiling an electrical cable."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "技术人员双手整理多圈电缆，正在将它卷收。电缆没有接到插座，也没有人搬喇叭或清洁地面。"
+    ],
+    "sourceCategory": "图片描述",
+    "provenance": "default-original",
+    "answerTranslation": "一名技术人员正在卷收电缆。",
+    "difficulty": "800",
+    "skillTags": [
+      "detail-observation",
+      "tool-purpose",
+      "object-state"
+    ],
+    "translation": "请看图片，选出最符合画面的叙述。",
+    "audioText": "A. A technician is carrying a speaker onto a stage. B. The floor is being cleaned with a machine. C. A cable is being connected to a wall outlet. D. A technician is coiling an electrical cable.",
+    "audioTranslation": "一名技术人员正在卷收电缆。",
+    "imageAlt": "Part 1 question photograph.",
+    "imageOrigin": "ai-generated",
+    "imageGenerator": "OpenAI",
+    "imageLicense": "本专案原创模拟素材",
+    "tags": [
+      "part1",
+      "photo-description",
+      "listening",
+      "ai-generated",
+      "detail-observation",
+      "tool-purpose",
+      "object-state",
+      "detail-discrimination",
+      "visual-precision"
+    ],
+    "sourceNote": "Original Part 1 simulation item written for an AI-generated workplace image created for this project.",
+    "imagePath": "assets/part1/cable-coil-ai-v5.jpg",
+    "imageSourceLink": "https://github.com/laizhixingxingdeli/toeic-question-ocean-zh-cn/blob/bfdffa46d104fe3beafb6d0f38253b7812ab9b41/assets/part1/cable-coil-ai-v5.jpg"
+  }
+]

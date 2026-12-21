@@ -1,0 +1,5150 @@
+[
+  {
+    "id": "ocean:P6-001",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "repair"
+      },
+      {
+        "id": "B",
+        "text": "repairs"
+      },
+      {
+        "id": "C",
+        "text": "repaired"
+      },
+      {
+        "id": "D",
+        "text": "repairing"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "被动语态 can be repaired。"
+    ],
+    "sourceCategory": "电子邮件",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "To: All Staff\nSubject: Parking Area Maintenance\n\nThe north parking area will be closed on Saturday so that the surface can be _____. Employees working that day should use the visitor lot across the street.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G01",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-002",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "However"
+      },
+      {
+        "id": "B",
+        "text": "For example"
+      },
+      {
+        "id": "C",
+        "text": "Otherwise"
+      },
+      {
+        "id": "D",
+        "text": "Similarly"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前句说预计四点完成，后句补充可能更早，带有转折。"
+    ],
+    "sourceCategory": "电子邮件",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "To: All Staff\nSubject: Parking Area Maintenance\n\nThe work is expected to finish by 4 P.M. _____, the area may reopen earlier if weather conditions remain favorable.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G01",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-003",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "direct"
+      },
+      {
+        "id": "B",
+        "text": "direction"
+      },
+      {
+        "id": "C",
+        "text": "directly"
+      },
+      {
+        "id": "D",
+        "text": "directed"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "will be available to + 原形动词 direct。"
+    ],
+    "sourceCategory": "电子邮件",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "To: All Staff\nSubject: Parking Area Maintenance\n\nSecurity officers will be available to _____ drivers to the temporary parking area.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G01",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-004",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "cause"
+      },
+      {
+        "id": "B",
+        "text": "caused"
+      },
+      {
+        "id": "C",
+        "text": "causing"
+      },
+      {
+        "id": "D",
+        "text": "causes"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "may 后接原形动词。"
+    ],
+    "sourceCategory": "电子邮件",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "To: All Staff\nSubject: Parking Area Maintenance\n\nWe apologize for any inconvenience this work may _____.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G01",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-005",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "provide"
+      },
+      {
+        "id": "B",
+        "text": "provided"
+      },
+      {
+        "id": "C",
+        "text": "will provide"
+      },
+      {
+        "id": "D",
+        "text": "have provided"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "未来活动，使用 will provide。"
+    ],
+    "sourceCategory": "公司公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The annual employee health fair will take place in the main auditorium on August 12. Representatives from several local clinics _____ free basic screenings.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G02",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-006",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "by"
+      },
+      {
+        "id": "B",
+        "text": "at"
+      },
+      {
+        "id": "C",
+        "text": "from"
+      },
+      {
+        "id": "D",
+        "text": "among"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "截止日期使用 by。"
+    ],
+    "sourceCategory": "公司公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Employees who wish to participate should register online _____ August 8.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G02",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-007",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Although"
+      },
+      {
+        "id": "B",
+        "text": "Because of"
+      },
+      {
+        "id": "C",
+        "text": "Despite"
+      },
+      {
+        "id": "D",
+        "text": "Unless"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "后面是完整子句 the event is free，用 although。"
+    ],
+    "sourceCategory": "公司公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "_____ the event is free, advance registration is required because space is limited.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G02",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-008",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "register"
+      },
+      {
+        "id": "B",
+        "text": "registering"
+      },
+      {
+        "id": "C",
+        "text": "registered"
+      },
+      {
+        "id": "D",
+        "text": "registration"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "registered participants = 已报名的参加者。"
+    ],
+    "sourceCategory": "公司公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "A detailed schedule will be sent to all _____ participants.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G02",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-009",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "every"
+      },
+      {
+        "id": "B",
+        "text": "each of"
+      },
+      {
+        "id": "C",
+        "text": "all"
+      },
+      {
+        "id": "D",
+        "text": "another"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "every + 单数时间单位。"
+    ],
+    "sourceCategory": "顾客通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Thank you for purchasing a Bellmont air purifier. To ensure optimal performance, the filter should be replaced _____ six months.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G03",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-010",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "authorize"
+      },
+      {
+        "id": "B",
+        "text": "authorized"
+      },
+      {
+        "id": "C",
+        "text": "authority"
+      },
+      {
+        "id": "D",
+        "text": "authorization"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "authorized retailer = 授权零售商。"
+    ],
+    "sourceCategory": "顾客通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Replacement filters can be ordered through our website or from any _____ retailer.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G03",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-011",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "who"
+      },
+      {
+        "id": "B",
+        "text": "whose"
+      },
+      {
+        "id": "C",
+        "text": "whom"
+      },
+      {
+        "id": "D",
+        "text": "which"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "先行词 customers 是人，关系子句缺主词，用 who。"
+    ],
+    "sourceCategory": "顾客通知",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Customers _____ register their product online will receive maintenance reminders by e-mail.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G03",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-012",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "for"
+      },
+      {
+        "id": "B",
+        "text": "to"
+      },
+      {
+        "id": "C",
+        "text": "with"
+      },
+      {
+        "id": "D",
+        "text": "by"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "required for + 名词。"
+    ],
+    "sourceCategory": "顾客通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Please keep your receipt, as it may be required _____ warranty service.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G03",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-013",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "offered"
+      },
+      {
+        "id": "B",
+        "text": "offering"
+      },
+      {
+        "id": "C",
+        "text": "offer"
+      },
+      {
+        "id": "D",
+        "text": "offers"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "sessions offered this week = 本周提供的课程，过去分词修饰。"
+    ],
+    "sourceCategory": "内部备忘录",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Beginning next month, expense claims will be processed through the new FinanceTrack system. Employees are encouraged to attend one of the training sessions _____ this week.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G04",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-014",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "track"
+      },
+      {
+        "id": "B",
+        "text": "tracked"
+      },
+      {
+        "id": "C",
+        "text": "tracking"
+      },
+      {
+        "id": "D",
+        "text": "tracker"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "与 upload 平行，使用原形 track。"
+    ],
+    "sourceCategory": "内部备忘录",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "The sessions will explain how to upload receipts and _____ the status of a claim.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G04",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-015",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "before"
+      },
+      {
+        "id": "B",
+        "text": "during"
+      },
+      {
+        "id": "C",
+        "text": "until"
+      },
+      {
+        "id": "D",
+        "text": "among"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "before + V-ing。"
+    ],
+    "sourceCategory": "内部备忘录",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Managers should make sure that all team members have created an account _____ submitting their first claim.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G04",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-016",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "direct"
+      },
+      {
+        "id": "B",
+        "text": "directing"
+      },
+      {
+        "id": "C",
+        "text": "directed"
+      },
+      {
+        "id": "D",
+        "text": "direction"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "问题应被转交，用被动 be directed to。"
+    ],
+    "sourceCategory": "内部备忘录",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Questions regarding the new system should be _____ to the accounting department.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G04",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-017",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "prompt"
+      },
+      {
+        "id": "B",
+        "text": "promptly"
+      },
+      {
+        "id": "C",
+        "text": "promptness"
+      },
+      {
+        "id": "D",
+        "text": "prompted"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "修饰 begin，使用副词 promptly。"
+    ],
+    "sourceCategory": "活动通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The Riverside Business Association will host a networking breakfast on April 22. Guests are asked to arrive by 8:15 so that the program can begin _____.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G05",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-018",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "give"
+      },
+      {
+        "id": "B",
+        "text": "gave"
+      },
+      {
+        "id": "C",
+        "text": "given"
+      },
+      {
+        "id": "D",
+        "text": "giving"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "to 后接原形动词 give。"
+    ],
+    "sourceCategory": "活动通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The Riverside Business Association will host a networking breakfast on April 22. Each participant will have an opportunity to _____ a brief introduction.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G05",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-019",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because"
+      },
+      {
+        "id": "B",
+        "text": "Despite"
+      },
+      {
+        "id": "C",
+        "text": "During"
+      },
+      {
+        "id": "D",
+        "text": "Unless"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "后接完整子句 attendance is limited，使用 Because。"
+    ],
+    "sourceCategory": "活动通知",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "The Riverside Business Association will host a networking breakfast on April 22. _____ attendance is limited, reservations are strongly recommended.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G05",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-020",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "once"
+      },
+      {
+        "id": "B",
+        "text": "during"
+      },
+      {
+        "id": "C",
+        "text": "despite"
+      },
+      {
+        "id": "D",
+        "text": "meanwhile"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "once + 子句，表示「一旦……」。"
+    ],
+    "sourceCategory": "活动通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The Riverside Business Association will host a networking breakfast on April 22. Confirmation e-mails will be sent _____ registration is completed.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G05",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-021",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "perform"
+      },
+      {
+        "id": "B",
+        "text": "performed"
+      },
+      {
+        "id": "C",
+        "text": "performing"
+      },
+      {
+        "id": "D",
+        "text": "performance"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "更新是被执行，用被动 are performed。"
+    ],
+    "sourceCategory": "服务公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Our online banking service will be temporarily unavailable from midnight to 3 A.M. on Sunday while system updates are _____.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G06",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-022",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "before"
+      },
+      {
+        "id": "B",
+        "text": "among"
+      },
+      {
+        "id": "C",
+        "text": "through"
+      },
+      {
+        "id": "D",
+        "text": "unless"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "在维护开始前完成，用 before。"
+    ],
+    "sourceCategory": "服务公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Our online banking service will be temporarily unavailable from midnight to 3 A.M. on Sunday. Customers are advised to complete urgent transactions _____ the maintenance period begins.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G06",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-023",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "unless"
+      },
+      {
+        "id": "B",
+        "text": "because"
+      },
+      {
+        "id": "C",
+        "text": "although"
+      },
+      {
+        "id": "D",
+        "text": "therefore"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "unless = 除非。"
+    ],
+    "sourceCategory": "服务公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Our online banking service will be temporarily unavailable from midnight to 3 A.M. on Sunday. We expect all services to resume normally, _____ unexpected technical problems occur.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G06",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-024",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "patient"
+      },
+      {
+        "id": "B",
+        "text": "patience"
+      },
+      {
+        "id": "C",
+        "text": "patiently"
+      },
+      {
+        "id": "D",
+        "text": "patients"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "your 后接名词 patience。"
+    ],
+    "sourceCategory": "服务公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Our online banking service will be temporarily unavailable from midnight to 3 A.M. on Sunday. We appreciate your _____ during this scheduled maintenance.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G06",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-025",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "before"
+      },
+      {
+        "id": "B",
+        "text": "among"
+      },
+      {
+        "id": "C",
+        "text": "through"
+      },
+      {
+        "id": "D",
+        "text": "unless"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "before + V-ing 表示在抵达前。"
+    ],
+    "sourceCategory": "办公室通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The employee cafeteria will introduce a new mobile ordering system on Monday. Staff members can use the application to place orders _____ arriving at the cafeteria.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G07",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-026",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "receive"
+      },
+      {
+        "id": "B",
+        "text": "received"
+      },
+      {
+        "id": "C",
+        "text": "receiving"
+      },
+      {
+        "id": "D",
+        "text": "receipt"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "订单是被收到，用被动 are received。"
+    ],
+    "sourceCategory": "办公室通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The employee cafeteria will introduce a new mobile ordering system on Monday. Orders will be prepared in the sequence in which they are _____.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G07",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-027",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "However"
+      },
+      {
+        "id": "B",
+        "text": "Therefore"
+      },
+      {
+        "id": "C",
+        "text": "For example"
+      },
+      {
+        "id": "D",
+        "text": "Likewise"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "虽推出行动点餐，但仍收现金，语意转折。"
+    ],
+    "sourceCategory": "办公室通知",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "The employee cafeteria will introduce a new mobile ordering system on Monday. _____, cash payments will still be accepted at the counter.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G07",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-028",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word or phrase for the blank.",
+    "options": [
+      {
+        "id": "A",
+        "text": "available"
+      },
+      {
+        "id": "B",
+        "text": "availability"
+      },
+      {
+        "id": "C",
+        "text": "availably"
+      },
+      {
+        "id": "D",
+        "text": "avail"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "be available on 是正确结构。"
+    ],
+    "sourceCategory": "办公室通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The employee cafeteria will introduce a new mobile ordering system on Monday. Instructions for downloading the application are _____ on the employee portal.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G07",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-029",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "The company gym will close at 7 P.M. on Thursday so that new exercise equipment can be _____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "install"
+      },
+      {
+        "id": "B",
+        "text": "installed"
+      },
+      {
+        "id": "C",
+        "text": "installing"
+      },
+      {
+        "id": "D",
+        "text": "installation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "can be + 过去分词，表示设备被安装。"
+    ],
+    "sourceCategory": "员工通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The company gym will close at 7 P.M. on Thursday so that new exercise equipment can be _____. Members should remove all personal belongings from the lockers _____ Wednesday evening. _____ the closure, employees may use the fitness center at the West Avenue branch. Normal operating hours will _____ on Friday morning.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G08"
+  },
+  {
+    "id": "ocean:P6-030",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Members should remove all personal belongings from the lockers _____ Wednesday evening.",
+    "options": [
+      {
+        "id": "A",
+        "text": "by"
+      },
+      {
+        "id": "B",
+        "text": "among"
+      },
+      {
+        "id": "C",
+        "text": "during"
+      },
+      {
+        "id": "D",
+        "text": "from"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "by 表示最晚于星期三晚上。"
+    ],
+    "sourceCategory": "员工通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The company gym will close at 7 P.M. on Thursday so that new exercise equipment can be _____. Members should remove all personal belongings from the lockers _____ Wednesday evening. _____ the closure, employees may use the fitness center at the West Avenue branch. Normal operating hours will _____ on Friday morning.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G08"
+  },
+  {
+    "id": "ocean:P6-031",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "_____ the closure, employees may use the fitness center at the West Avenue branch.",
+    "options": [
+      {
+        "id": "A",
+        "text": "During"
+      },
+      {
+        "id": "B",
+        "text": "Despite"
+      },
+      {
+        "id": "C",
+        "text": "Unless"
+      },
+      {
+        "id": "D",
+        "text": "Therefore"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "During + 名词 the closure。"
+    ],
+    "sourceCategory": "员工通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The company gym will close at 7 P.M. on Thursday so that new exercise equipment can be _____. Members should remove all personal belongings from the lockers _____ Wednesday evening. _____ the closure, employees may use the fitness center at the West Avenue branch. Normal operating hours will _____ on Friday morning.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G08"
+  },
+  {
+    "id": "ocean:P6-032",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Normal operating hours will _____ on Friday morning.",
+    "options": [
+      {
+        "id": "A",
+        "text": "resume"
+      },
+      {
+        "id": "B",
+        "text": "resumes"
+      },
+      {
+        "id": "C",
+        "text": "resumed"
+      },
+      {
+        "id": "D",
+        "text": "resumption"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "will 后接原形 resume。"
+    ],
+    "sourceCategory": "员工通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The company gym will close at 7 P.M. on Thursday so that new exercise equipment can be _____. Members should remove all personal belongings from the lockers _____ Wednesday evening. _____ the closure, employees may use the fitness center at the West Avenue branch. Normal operating hours will _____ on Friday morning.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G08"
+  },
+  {
+    "id": "ocean:P6-033",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Customers who purchased the Model X electric kettle between March 1 and April 15 should stop _____ it immediately.",
+    "options": [
+      {
+        "id": "A",
+        "text": "use"
+      },
+      {
+        "id": "B",
+        "text": "used"
+      },
+      {
+        "id": "C",
+        "text": "using"
+      },
+      {
+        "id": "D",
+        "text": "to used"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "stop using 表示停止使用。"
+    ],
+    "sourceCategory": "产品召回",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Customers who purchased the Model X electric kettle between March 1 and April 15 should stop _____ it immediately. A small number of units may overheat _____ the water level is too low. Affected customers can return the kettle to any authorized store for a full _____. Additional information, including a list of serial numbers, is _____ on our website.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G09"
+  },
+  {
+    "id": "ocean:P6-034",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "A small number of units may overheat _____ the water level is too low.",
+    "options": [
+      {
+        "id": "A",
+        "text": "if"
+      },
+      {
+        "id": "B",
+        "text": "despite"
+      },
+      {
+        "id": "C",
+        "text": "during"
+      },
+      {
+        "id": "D",
+        "text": "because of"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "if + 完整子句，表示条件。"
+    ],
+    "sourceCategory": "产品召回",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Customers who purchased the Model X electric kettle between March 1 and April 15 should stop _____ it immediately. A small number of units may overheat _____ the water level is too low. Affected customers can return the kettle to any authorized store for a full _____. Additional information, including a list of serial numbers, is _____ on our website.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G09"
+  },
+  {
+    "id": "ocean:P6-035",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Affected customers can return the kettle to any authorized store for a full _____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "refund"
+      },
+      {
+        "id": "B",
+        "text": "refundable"
+      },
+      {
+        "id": "C",
+        "text": "refunding"
+      },
+      {
+        "id": "D",
+        "text": "refunded"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "full refund 是全额退款。"
+    ],
+    "sourceCategory": "产品召回",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Customers who purchased the Model X electric kettle between March 1 and April 15 should stop _____ it immediately. A small number of units may overheat _____ the water level is too low. Affected customers can return the kettle to any authorized store for a full _____. Additional information, including a list of serial numbers, is _____ on our website.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G09"
+  },
+  {
+    "id": "ocean:P6-036",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Additional information, including a list of serial numbers, is _____ on our website.",
+    "options": [
+      {
+        "id": "A",
+        "text": "available"
+      },
+      {
+        "id": "B",
+        "text": "availability"
+      },
+      {
+        "id": "C",
+        "text": "availably"
+      },
+      {
+        "id": "D",
+        "text": "avail"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "be available on 是正确结构。"
+    ],
+    "sourceCategory": "产品召回",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Customers who purchased the Model X electric kettle between March 1 and April 15 should stop _____ it immediately. A small number of units may overheat _____ the water level is too low. Affected customers can return the kettle to any authorized store for a full _____. Additional information, including a list of serial numbers, is _____ on our website.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G09"
+  },
+  {
+    "id": "ocean:P6-037",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "The annual staff picnic will be held at Lakeview Park on Saturday, June 21. Employees may bring immediate family members at no additional _____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "charge"
+      },
+      {
+        "id": "B",
+        "text": "charged"
+      },
+      {
+        "id": "C",
+        "text": "charging"
+      },
+      {
+        "id": "D",
+        "text": "charges"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "at no additional charge 是固定搭配。"
+    ],
+    "sourceCategory": "活动通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The annual staff picnic will be held at Lakeview Park on Saturday, June 21. Employees may bring immediate family members at no additional _____. Lunch and beverages will be provided, _____ participants are encouraged to bring sunscreen. Anyone planning to attend should complete the online form _____ June 13. In the event of heavy rain, the picnic will be _____ to the following Saturday.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G10"
+  },
+  {
+    "id": "ocean:P6-038",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Lunch and beverages will be provided, _____ participants are encouraged to bring sunscreen.",
+    "options": [
+      {
+        "id": "A",
+        "text": "but"
+      },
+      {
+        "id": "B",
+        "text": "because of"
+      },
+      {
+        "id": "C",
+        "text": "unless"
+      },
+      {
+        "id": "D",
+        "text": "therefore"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前后为转折，用 but。"
+    ],
+    "sourceCategory": "活动通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The annual staff picnic will be held at Lakeview Park on Saturday, June 21. Employees may bring immediate family members at no additional _____. Lunch and beverages will be provided, _____ participants are encouraged to bring sunscreen. Anyone planning to attend should complete the online form _____ June 13. In the event of heavy rain, the picnic will be _____ to the following Saturday.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G10"
+  },
+  {
+    "id": "ocean:P6-039",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Anyone planning to attend should complete the online form _____ June 13.",
+    "options": [
+      {
+        "id": "A",
+        "text": "by"
+      },
+      {
+        "id": "B",
+        "text": "among"
+      },
+      {
+        "id": "C",
+        "text": "through"
+      },
+      {
+        "id": "D",
+        "text": "during"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "截止日期使用 by。"
+    ],
+    "sourceCategory": "活动通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The annual staff picnic will be held at Lakeview Park on Saturday, June 21. Employees may bring immediate family members at no additional _____. Lunch and beverages will be provided, _____ participants are encouraged to bring sunscreen. Anyone planning to attend should complete the online form _____ June 13. In the event of heavy rain, the picnic will be _____ to the following Saturday.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G10"
+  },
+  {
+    "id": "ocean:P6-040",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "In the event of heavy rain, the picnic will be _____ to the following Saturday.",
+    "options": [
+      {
+        "id": "A",
+        "text": "postponed"
+      },
+      {
+        "id": "B",
+        "text": "postpone"
+      },
+      {
+        "id": "C",
+        "text": "postponing"
+      },
+      {
+        "id": "D",
+        "text": "postponement"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "活动被延期，用被动 be postponed。"
+    ],
+    "sourceCategory": "活动通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "The annual staff picnic will be held at Lakeview Park on Saturday, June 21. Employees may bring immediate family members at no additional _____. Lunch and beverages will be provided, _____ participants are encouraged to bring sunscreen. Anyone planning to attend should complete the online form _____ June 13. In the event of heavy rain, the picnic will be _____ to the following Saturday.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G10"
+  },
+  {
+    "id": "ocean:P6-041",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "The customer portal has been redesigned to make account information easier to _____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "locate"
+      },
+      {
+        "id": "B",
+        "text": "located"
+      },
+      {
+        "id": "C",
+        "text": "locating"
+      },
+      {
+        "id": "D",
+        "text": "location"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "make + O + adj + to V。"
+    ],
+    "sourceCategory": "系统通知",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "The customer portal has been redesigned to make account information easier to _____. Users can now download invoices, update contact details, and _____ service appointments online. Customers who experience difficulty signing in should first _____ their browser cache. If the problem continues, technical support can be reached _____ phone or e-mail.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G11"
+  },
+  {
+    "id": "ocean:P6-042",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Users can now download invoices, update contact details, and _____ service appointments online.",
+    "options": [
+      {
+        "id": "A",
+        "text": "schedule"
+      },
+      {
+        "id": "B",
+        "text": "scheduled"
+      },
+      {
+        "id": "C",
+        "text": "scheduling"
+      },
+      {
+        "id": "D",
+        "text": "scheduler"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "与 download、update 平行，用原形。"
+    ],
+    "sourceCategory": "系统通知",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "The customer portal has been redesigned to make account information easier to _____. Users can now download invoices, update contact details, and _____ service appointments online. Customers who experience difficulty signing in should first _____ their browser cache. If the problem continues, technical support can be reached _____ phone or e-mail.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G11"
+  },
+  {
+    "id": "ocean:P6-043",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Customers who experience difficulty signing in should first _____ their browser cache.",
+    "options": [
+      {
+        "id": "A",
+        "text": "clear"
+      },
+      {
+        "id": "B",
+        "text": "cleared"
+      },
+      {
+        "id": "C",
+        "text": "clearing"
+      },
+      {
+        "id": "D",
+        "text": "clarity"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "should 后接原形 clear。"
+    ],
+    "sourceCategory": "系统通知",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "The customer portal has been redesigned to make account information easier to _____. Users can now download invoices, update contact details, and _____ service appointments online. Customers who experience difficulty signing in should first _____ their browser cache. If the problem continues, technical support can be reached _____ phone or e-mail.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G11"
+  },
+  {
+    "id": "ocean:P6-044",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "If the problem continues, technical support can be reached _____ phone or e-mail.",
+    "options": [
+      {
+        "id": "A",
+        "text": "by"
+      },
+      {
+        "id": "B",
+        "text": "on"
+      },
+      {
+        "id": "C",
+        "text": "from"
+      },
+      {
+        "id": "D",
+        "text": "between"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "by phone / by e-mail。"
+    ],
+    "sourceCategory": "系统通知",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "The customer portal has been redesigned to make account information easier to _____. Users can now download invoices, update contact details, and _____ service appointments online. Customers who experience difficulty signing in should first _____ their browser cache. If the problem continues, technical support can be reached _____ phone or e-mail.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G11"
+  },
+  {
+    "id": "ocean:P6-045",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Employees who need weekend access must submit a request no later than Thursday _____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "afternoon"
+      },
+      {
+        "id": "B",
+        "text": "afternoons"
+      },
+      {
+        "id": "C",
+        "text": "afternoonly"
+      },
+      {
+        "id": "D",
+        "text": "afterward"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Thursday afternoon 是时间名词片语，表示周四下午。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Building Access Update\n\nEmployees who need weekend access must submit a request no later than Thursday _____. The facilities team will review each request and send a confirmation e-mail by Friday morning. Please note that temporary badges will be _____ only at the security desk in the main lobby. Staff members who forget their badges should not ask colleagues to let them into the building, as this would _____ company security policy. Additional instructions will be posted on the employee portal once the new system has been _____.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G12"
+  },
+  {
+    "id": "ocean:P6-046",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Please note that temporary badges will be _____ only at the security desk in the main lobby.",
+    "options": [
+      {
+        "id": "A",
+        "text": "issued"
+      },
+      {
+        "id": "B",
+        "text": "issuing"
+      },
+      {
+        "id": "C",
+        "text": "issue"
+      },
+      {
+        "id": "D",
+        "text": "issuer"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "临时识别证是被发放，用被动语态 issued。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Building Access Update\n\nEmployees who need weekend access must submit a request no later than Thursday _____. The facilities team will review each request and send a confirmation e-mail by Friday morning. Please note that temporary badges will be _____ only at the security desk in the main lobby. Staff members who forget their badges should not ask colleagues to let them into the building, as this would _____ company security policy. Additional instructions will be posted on the employee portal once the new system has been _____.",
+    "tags": [
+      "text-completion",
+      "passive"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G12"
+  },
+  {
+    "id": "ocean:P6-047",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Staff members who forget their badges should not ask colleagues to let them into the building, as this would _____ company security policy.",
+    "options": [
+      {
+        "id": "A",
+        "text": "violate"
+      },
+      {
+        "id": "B",
+        "text": "violating"
+      },
+      {
+        "id": "C",
+        "text": "violation"
+      },
+      {
+        "id": "D",
+        "text": "violated"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "would 后接原形动词 violate。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Building Access Update\n\nEmployees who need weekend access must submit a request no later than Thursday _____. The facilities team will review each request and send a confirmation e-mail by Friday morning. Please note that temporary badges will be _____ only at the security desk in the main lobby. Staff members who forget their badges should not ask colleagues to let them into the building, as this would _____ company security policy. Additional instructions will be posted on the employee portal once the new system has been _____.",
+    "tags": [
+      "text-completion",
+      "verb-form"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G12"
+  },
+  {
+    "id": "ocean:P6-048",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Additional instructions will be posted on the employee portal once the new system has been _____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "activated"
+      },
+      {
+        "id": "B",
+        "text": "active"
+      },
+      {
+        "id": "C",
+        "text": "actively"
+      },
+      {
+        "id": "D",
+        "text": "activation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "system has been activated 是现在完成被动语态。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Building Access Update\n\nEmployees who need weekend access must submit a request no later than Thursday _____. The facilities team will review each request and send a confirmation e-mail by Friday morning. Please note that temporary badges will be _____ only at the security desk in the main lobby. Staff members who forget their badges should not ask colleagues to let them into the building, as this would _____ company security policy. Additional instructions will be posted on the employee portal once the new system has been _____.",
+    "tags": [
+      "text-completion",
+      "passive"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G12"
+  },
+  {
+    "id": "ocean:P6-049",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "The company has selected Greenway Supplies as its new provider of recycled packaging _____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "materials"
+      },
+      {
+        "id": "B",
+        "text": "materially"
+      },
+      {
+        "id": "C",
+        "text": "material"
+      },
+      {
+        "id": "D",
+        "text": "materialize"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "packaging materials 表示包装材料，需用复数名词。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Vendor Notice\n\nThe company has selected Greenway Supplies as its new provider of recycled packaging _____. Beginning in May, purchasing teams should place all related orders through the Greenway online catalog. The change is expected to reduce shipping waste while keeping costs _____ to current levels. Department managers are encouraged to review the catalog before their next order cycle. Any product that is not listed may be requested by _____ a special-order form. Greenway has agreed to respond to such requests within two business days, which should help prevent supply _____.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G13"
+  },
+  {
+    "id": "ocean:P6-050",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "The change is expected to reduce shipping waste while keeping costs _____ to current levels.",
+    "options": [
+      {
+        "id": "A",
+        "text": "comparable"
+      },
+      {
+        "id": "B",
+        "text": "comparison"
+      },
+      {
+        "id": "C",
+        "text": "comparably"
+      },
+      {
+        "id": "D",
+        "text": "compare"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "keep + O + 形容词，使用 comparable 表示与目前水准相近。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Vendor Notice\n\nThe company has selected Greenway Supplies as its new provider of recycled packaging _____. Beginning in May, purchasing teams should place all related orders through the Greenway online catalog. The change is expected to reduce shipping waste while keeping costs _____ to current levels. Department managers are encouraged to review the catalog before their next order cycle. Any product that is not listed may be requested by _____ a special-order form. Greenway has agreed to respond to such requests within two business days, which should help prevent supply _____.",
+    "tags": [
+      "text-completion",
+      "word-form"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G13"
+  },
+  {
+    "id": "ocean:P6-051",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Any product that is not listed may be requested by _____ a special-order form.",
+    "options": [
+      {
+        "id": "A",
+        "text": "submitting"
+      },
+      {
+        "id": "B",
+        "text": "submit"
+      },
+      {
+        "id": "C",
+        "text": "submitted"
+      },
+      {
+        "id": "D",
+        "text": "submission"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "介词 by 后接动名词 submitting。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Vendor Notice\n\nThe company has selected Greenway Supplies as its new provider of recycled packaging _____. Beginning in May, purchasing teams should place all related orders through the Greenway online catalog. The change is expected to reduce shipping waste while keeping costs _____ to current levels. Department managers are encouraged to review the catalog before their next order cycle. Any product that is not listed may be requested by _____ a special-order form. Greenway has agreed to respond to such requests within two business days, which should help prevent supply _____.",
+    "tags": [
+      "text-completion",
+      "gerund"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G13"
+  },
+  {
+    "id": "ocean:P6-052",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Greenway has agreed to respond to such requests within two business days, which should help prevent supply _____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "shortages"
+      },
+      {
+        "id": "B",
+        "text": "shortly"
+      },
+      {
+        "id": "C",
+        "text": "shorten"
+      },
+      {
+        "id": "D",
+        "text": "short"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "prevent supply shortages 表示避免供应短缺。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Vendor Notice\n\nThe company has selected Greenway Supplies as its new provider of recycled packaging _____. Beginning in May, purchasing teams should place all related orders through the Greenway online catalog. The change is expected to reduce shipping waste while keeping costs _____ to current levels. Department managers are encouraged to review the catalog before their next order cycle. Any product that is not listed may be requested by _____ a special-order form. Greenway has agreed to respond to such requests within two business days, which should help prevent supply _____.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G13"
+  },
+  {
+    "id": "ocean:P6-053",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "The training department will offer a series of workshops designed to improve _____ communication.",
+    "options": [
+      {
+        "id": "A",
+        "text": "interdepartmental"
+      },
+      {
+        "id": "B",
+        "text": "interdepartmentally"
+      },
+      {
+        "id": "C",
+        "text": "department"
+      },
+      {
+        "id": "D",
+        "text": "departmentalize"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "修饰 communication 需用形容词 interdepartmental，表示跨部门的。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Workshop Announcement\n\nThe training department will offer a series of workshops designed to improve _____ communication. The first session will focus on writing concise project updates, while the second will address how to lead meetings with remote teams. Employees may register for either session or attend both. Because seating is limited, registration will close once each workshop has _____ capacity. Participants who complete both workshops will receive a certificate that can be added to their professional development _____. Managers are encouraged to approve requests whenever possible, as the workshops are expected to _____ collaboration across departments.",
+    "tags": [
+      "text-completion",
+      "word-form"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G14"
+  },
+  {
+    "id": "ocean:P6-054",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Because seating is limited, registration will close once each workshop has _____ capacity.",
+    "options": [
+      {
+        "id": "A",
+        "text": "reached"
+      },
+      {
+        "id": "B",
+        "text": "reach"
+      },
+      {
+        "id": "C",
+        "text": "reaching"
+      },
+      {
+        "id": "D",
+        "text": "reaches"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "has reached capacity 是现在完成式，表示名额已满。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Workshop Announcement\n\nThe training department will offer a series of workshops designed to improve _____ communication. The first session will focus on writing concise project updates, while the second will address how to lead meetings with remote teams. Employees may register for either session or attend both. Because seating is limited, registration will close once each workshop has _____ capacity. Participants who complete both workshops will receive a certificate that can be added to their professional development _____. Managers are encouraged to approve requests whenever possible, as the workshops are expected to _____ collaboration across departments.",
+    "tags": [
+      "text-completion",
+      "present-perfect"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G14"
+  },
+  {
+    "id": "ocean:P6-055",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Participants who complete both workshops will receive a certificate that can be added to their professional development _____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "records"
+      },
+      {
+        "id": "B",
+        "text": "recording"
+      },
+      {
+        "id": "C",
+        "text": "recorded"
+      },
+      {
+        "id": "D",
+        "text": "record"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "professional development records 指专业发展记录，需用名词复数。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Workshop Announcement\n\nThe training department will offer a series of workshops designed to improve _____ communication. The first session will focus on writing concise project updates, while the second will address how to lead meetings with remote teams. Employees may register for either session or attend both. Because seating is limited, registration will close once each workshop has _____ capacity. Participants who complete both workshops will receive a certificate that can be added to their professional development _____. Managers are encouraged to approve requests whenever possible, as the workshops are expected to _____ collaboration across departments.",
+    "tags": [
+      "text-completion"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G14"
+  },
+  {
+    "id": "ocean:P6-056",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Managers are encouraged to approve requests whenever possible, as the workshops are expected to _____ collaboration across departments.",
+    "options": [
+      {
+        "id": "A",
+        "text": "strengthen"
+      },
+      {
+        "id": "B",
+        "text": "strength"
+      },
+      {
+        "id": "C",
+        "text": "strongly"
+      },
+      {
+        "id": "D",
+        "text": "stronger"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "be expected to 后接原形动词 strengthen。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Workshop Announcement\n\nThe training department will offer a series of workshops designed to improve _____ communication. The first session will focus on writing concise project updates, while the second will address how to lead meetings with remote teams. Employees may register for either session or attend both. Because seating is limited, registration will close once each workshop has _____ capacity. Participants who complete both workshops will receive a certificate that can be added to their professional development _____. Managers are encouraged to approve requests whenever possible, as the workshops are expected to _____ collaboration across departments.",
+    "tags": [
+      "text-completion",
+      "verb-form"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G14"
+  },
+  {
+    "id": "ocean:P6-057",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "To improve energy efficiency, Northgate Systems will begin moving some artificial-intelligence workloads to a new _____ computing site next month.",
+    "options": [
+      {
+        "id": "A",
+        "text": "edge"
+      },
+      {
+        "id": "B",
+        "text": "edged"
+      },
+      {
+        "id": "C",
+        "text": "edging"
+      },
+      {
+        "id": "D",
+        "text": "edgewise"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "edge computing 是固定科技用语，表示边缘运算。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Internal Memo\n\nTo improve energy efficiency, Northgate Systems will begin moving some artificial-intelligence workloads to a new _____ computing site next month. The site is located closer to several major customers, which should reduce data-transfer delays. Before the migration begins, each department must identify applications that can be moved without _____ customer records. A temporary support desk will be available during the transition. Employees who experience unusual system slowdowns should report them _____ so the infrastructure team can respond quickly. The company expects the change to lower operating costs while maintaining _____ service quality.",
+    "tags": [
+      "text-completion",
+      "technology",
+      "vocabulary"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G15"
+  },
+  {
+    "id": "ocean:P6-058",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Before the migration begins, each department must identify applications that can be moved without _____ customer records.",
+    "options": [
+      {
+        "id": "A",
+        "text": "exposing"
+      },
+      {
+        "id": "B",
+        "text": "expose"
+      },
+      {
+        "id": "C",
+        "text": "exposed"
+      },
+      {
+        "id": "D",
+        "text": "exposure"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "without 是介词，后接动名词 exposing。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Internal Memo\n\nTo improve energy efficiency, Northgate Systems will begin moving some artificial-intelligence workloads to a new _____ computing site next month. The site is located closer to several major customers, which should reduce data-transfer delays. Before the migration begins, each department must identify applications that can be moved without _____ customer records. A temporary support desk will be available during the transition. Employees who experience unusual system slowdowns should report them _____ so the infrastructure team can respond quickly. The company expects the change to lower operating costs while maintaining _____ service quality.",
+    "tags": [
+      "text-completion",
+      "gerund",
+      "privacy"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G15"
+  },
+  {
+    "id": "ocean:P6-059",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Employees who experience unusual system slowdowns should report them _____ so the infrastructure team can respond quickly.",
+    "options": [
+      {
+        "id": "A",
+        "text": "immediately"
+      },
+      {
+        "id": "B",
+        "text": "immediate"
+      },
+      {
+        "id": "C",
+        "text": "immediacy"
+      },
+      {
+        "id": "D",
+        "text": "immediateness"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "修饰 report them 需用副词 immediately。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Internal Memo\n\nTo improve energy efficiency, Northgate Systems will begin moving some artificial-intelligence workloads to a new _____ computing site next month. The site is located closer to several major customers, which should reduce data-transfer delays. Before the migration begins, each department must identify applications that can be moved without _____ customer records. A temporary support desk will be available during the transition. Employees who experience unusual system slowdowns should report them _____ so the infrastructure team can respond quickly. The company expects the change to lower operating costs while maintaining _____ service quality.",
+    "tags": [
+      "text-completion",
+      "adverb"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G15"
+  },
+  {
+    "id": "ocean:P6-060",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "The company expects the change to lower operating costs while maintaining _____ service quality.",
+    "options": [
+      {
+        "id": "A",
+        "text": "consistent"
+      },
+      {
+        "id": "B",
+        "text": "consistently"
+      },
+      {
+        "id": "C",
+        "text": "consistency"
+      },
+      {
+        "id": "D",
+        "text": "consist"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "service quality 是名词片语，前方需用形容词 consistent 修饰。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Internal Memo\n\nTo improve energy efficiency, Northgate Systems will begin moving some artificial-intelligence workloads to a new _____ computing site next month. The site is located closer to several major customers, which should reduce data-transfer delays. Before the migration begins, each department must identify applications that can be moved without _____ customer records. A temporary support desk will be available during the transition. Employees who experience unusual system slowdowns should report them _____ so the infrastructure team can respond quickly. The company expects the change to lower operating costs while maintaining _____ service quality.",
+    "tags": [
+      "text-completion",
+      "word-form",
+      "adjective"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G15"
+  },
+  {
+    "id": "ocean:P6-061",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Cascade Labs will begin a two-week trial of an AI meeting assistant that creates _____ summaries after online meetings.",
+    "options": [
+      {
+        "id": "A",
+        "text": "concise"
+      },
+      {
+        "id": "B",
+        "text": "concisely"
+      },
+      {
+        "id": "C",
+        "text": "conciseness"
+      },
+      {
+        "id": "D",
+        "text": "conciser"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "summaries 是名词，前面需用形容词 concise 修饰。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Notice to Employees\n\nCascade Labs will begin a two-week trial of an AI meeting assistant that creates _____ summaries after online meetings. Employees may use the tool only for meetings in which all participants have _____ their consent. Recordings will be deleted automatically unless a project manager _____ a longer retention period. Please review the usage guide carefully _____ scheduling your first AI-assisted meeting.",
+    "tags": [
+      "text-completion",
+      "word-form",
+      "ai",
+      "meetings"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G16"
+  },
+  {
+    "id": "ocean:P6-062",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Employees may use the tool only for meetings in which all participants have _____ their consent.",
+    "options": [
+      {
+        "id": "A",
+        "text": "given"
+      },
+      {
+        "id": "B",
+        "text": "giving"
+      },
+      {
+        "id": "C",
+        "text": "give"
+      },
+      {
+        "id": "D",
+        "text": "gives"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "have 后接过去分词形成现在完成式；give consent 的过去分词是 given。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Notice to Employees\n\nCascade Labs will begin a two-week trial of an AI meeting assistant that creates _____ summaries after online meetings. Employees may use the tool only for meetings in which all participants have _____ their consent. Recordings will be deleted automatically unless a project manager _____ a longer retention period. Please review the usage guide carefully _____ scheduling your first AI-assisted meeting.",
+    "tags": [
+      "text-completion",
+      "present-perfect",
+      "privacy"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G16"
+  },
+  {
+    "id": "ocean:P6-063",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Recordings will be deleted automatically unless a project manager _____ a longer retention period.",
+    "options": [
+      {
+        "id": "A",
+        "text": "requests"
+      },
+      {
+        "id": "B",
+        "text": "requesting"
+      },
+      {
+        "id": "C",
+        "text": "request"
+      },
+      {
+        "id": "D",
+        "text": "requested"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "unless 子句主词是 a project manager，现在简单式第三人称单数用 requests。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Notice to Employees\n\nCascade Labs will begin a two-week trial of an AI meeting assistant that creates _____ summaries after online meetings. Employees may use the tool only for meetings in which all participants have _____ their consent. Recordings will be deleted automatically unless a project manager _____ a longer retention period. Please review the usage guide carefully _____ scheduling your first AI-assisted meeting.",
+    "tags": [
+      "text-completion",
+      "verb-form",
+      "retention"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G16"
+  },
+  {
+    "id": "ocean:P6-064",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Please review the usage guide carefully _____ scheduling your first AI-assisted meeting.",
+    "options": [
+      {
+        "id": "A",
+        "text": "before"
+      },
+      {
+        "id": "B",
+        "text": "despite"
+      },
+      {
+        "id": "C",
+        "text": "rather"
+      },
+      {
+        "id": "D",
+        "text": "until"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "句意是「排定第一次 AI 辅助会议前先阅读指南」，before 最符合语意。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Notice to Employees\n\nCascade Labs will begin a two-week trial of an AI meeting assistant that creates _____ summaries after online meetings. Employees may use the tool only for meetings in which all participants have _____ their consent. Recordings will be deleted automatically unless a project manager _____ a longer retention period. Please review the usage guide carefully _____ scheduling your first AI-assisted meeting.",
+    "tags": [
+      "text-completion",
+      "connector",
+      "ai"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G16"
+  },
+  {
+    "id": "ocean:P6-065",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "The customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records.",
+    "options": [
+      {
+        "id": "A",
+        "text": "actual"
+      },
+      {
+        "id": "B",
+        "text": "actually"
+      },
+      {
+        "id": "C",
+        "text": "actuality"
+      },
+      {
+        "id": "D",
+        "text": "actualize"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "client records 是名词片语，前面需要形容词 actual。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for wider use.",
+    "tags": [
+      "text-completion",
+      "word-form",
+      "data-governance"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G17"
+  },
+  {
+    "id": "ocean:P6-066",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers.",
+    "options": [
+      {
+        "id": "A",
+        "text": "individual"
+      },
+      {
+        "id": "B",
+        "text": "individually"
+      },
+      {
+        "id": "C",
+        "text": "individuality"
+      },
+      {
+        "id": "D",
+        "text": "individualize"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "customers 是名词，前面需要形容词 individual，表示个别客户。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for wider use.",
+    "tags": [
+      "text-completion",
+      "adjective",
+      "privacy"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G17"
+  },
+  {
+    "id": "ocean:P6-067",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns.",
+    "options": [
+      {
+        "id": "A",
+        "text": "since"
+      },
+      {
+        "id": "B",
+        "text": "despite"
+      },
+      {
+        "id": "C",
+        "text": "instead"
+      },
+      {
+        "id": "D",
+        "text": "until"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "后半句说明原因：模型可能产生不真实的购买模式，因此用 since。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for wider use.",
+    "tags": [
+      "text-completion",
+      "connector",
+      "since"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G17"
+  },
+  {
+    "id": "ocean:P6-068",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "A review meeting will be held next Friday to decide whether the data set is ready for _____ use.",
+    "options": [
+      {
+        "id": "A",
+        "text": "wider"
+      },
+      {
+        "id": "B",
+        "text": "widely"
+      },
+      {
+        "id": "C",
+        "text": "widen"
+      },
+      {
+        "id": "D",
+        "text": "width"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "use 是名词，前面需用形容词 wider 修饰，表示更广泛的使用。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Project Notice\n\nThe customer analytics group will launch a synthetic-data project to test new dashboards without using _____ client records. The project is intended to help analysts experiment with report layouts while protecting privacy. Before the data set is released, the legal department must confirm that the fields cannot be traced back to _____ customers. Team members should document any assumptions they make, _____ the model may produce unrealistic purchasing patterns. A review meeting will be held next Friday to decide whether the data set is ready for wider use.",
+    "tags": [
+      "text-completion",
+      "word-form",
+      "adjective"
+    ],
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G17"
+  },
+  {
+    "id": "ocean:P6-069",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Beginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness.",
+    "options": [
+      {
+        "id": "A",
+        "text": "monitor"
+      },
+      {
+        "id": "B",
+        "text": "monitoring"
+      },
+      {
+        "id": "C",
+        "text": "monitored"
+      },
+      {
+        "id": "D",
+        "text": "monitorable"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "to 后面接原形动词，monitor 表示监控。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in October.",
+    "tags": [
+      "text-completion",
+      "verb-form",
+      "food-logistics"
+    ],
+    "sourceNote": "Original passage based on workplace logistics and quality control.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G18"
+  },
+  {
+    "id": "ocean:P6-070",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Drivers must scan each label _____ unloading the shipment at a store.",
+    "options": [
+      {
+        "id": "A",
+        "text": "before"
+      },
+      {
+        "id": "B",
+        "text": "despite"
+      },
+      {
+        "id": "C",
+        "text": "unless"
+      },
+      {
+        "id": "D",
+        "text": "therefore"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "语意是卸货前要扫描标签，使用 before。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in October.",
+    "tags": [
+      "text-completion",
+      "connector",
+      "before"
+    ],
+    "sourceNote": "Original passage based on workplace logistics and quality control.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G18"
+  },
+  {
+    "id": "ocean:P6-071",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves.",
+    "options": [
+      {
+        "id": "A",
+        "text": "immediately"
+      },
+      {
+        "id": "B",
+        "text": "immediate"
+      },
+      {
+        "id": "C",
+        "text": "immediacy"
+      },
+      {
+        "id": "D",
+        "text": "immensity"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "placed 是动词片语的一部分，需用副词 immediately 修饰。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in October.",
+    "tags": [
+      "text-completion",
+      "adverb",
+      "quality-control"
+    ],
+    "sourceNote": "Original passage based on workplace logistics and quality control.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G18"
+  },
+  {
+    "id": "ocean:P6-072",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "The operations team will review the trial results in _____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "October"
+      },
+      {
+        "id": "B",
+        "text": "selected"
+      },
+      {
+        "id": "C",
+        "text": "unsafe"
+      },
+      {
+        "id": "D",
+        "text": "freshness"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "文末句需要时间名词，in October 表示在十月。"
+    ],
+    "sourceCategory": "短文填空",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "passage": "Internal Announcement\n\nBeginning next month, Meridian Foods will test smart temperature labels on selected refrigerated shipments to _____ product freshness. The labels change color if a package has been exposed to unsafe temperatures for more than twenty minutes. Drivers must scan each label _____ unloading the shipment at a store. If a label indicates a possible issue, the shipment should be set aside for inspection rather than _____ placed on shelves. The operations team will review the trial results in October.",
+    "tags": [
+      "text-completion",
+      "date",
+      "detail"
+    ],
+    "sourceNote": "Original passage based on workplace logistics and quality control.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G18"
+  },
+  {
+    "id": "ocean:P6-G16-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "scheduled"
+      },
+      {
+        "id": "B",
+        "text": "scheduling"
+      },
+      {
+        "id": "C",
+        "text": "schedule"
+      },
+      {
+        "id": "D",
+        "text": "scheduler"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "be scheduled to V 表示预定做某事，符合系统维护公告语境。"
+    ],
+    "sourceCategory": "系统维护通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (1) 的最佳答案。",
+    "passage": "To all sales staff,\n\nThe client database is (1) _____ to be unavailable from 8 P.M. to 10 P.M. on Thursday while the IT team installs a security update. During this period, please avoid entering new customer records. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should resume by Friday morning.",
+    "tags": [
+      "part6",
+      "announcement",
+      "word-form"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G29",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G16-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "while"
+      },
+      {
+        "id": "B",
+        "text": "despite"
+      },
+      {
+        "id": "C",
+        "text": "unless"
+      },
+      {
+        "id": "D",
+        "text": "throughout"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "while 引导时间子句，表示 IT 团队安装更新期间数据库不可用。"
+    ],
+    "sourceCategory": "系统维护通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (2) 的最佳答案。",
+    "passage": "To all sales staff,\n\nThe client database is (1) scheduled to be unavailable from 8 P.M. to 10 P.M. on Thursday (2) _____ the IT team installs a security update. During this period, please avoid entering new customer records. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should resume by Friday morning.",
+    "tags": [
+      "part6",
+      "announcement",
+      "connector"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G29",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G16-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best sentence for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "This will prevent incomplete data from being saved."
+      },
+      {
+        "id": "B",
+        "text": "The sales team won an award last year."
+      },
+      {
+        "id": "C",
+        "text": "Customers should visit the cafeteria first."
+      },
+      {
+        "id": "D",
+        "text": "A replacement projector has already arrived."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前句要求不要输入新客户资料，后句说可先存到暂用表格，因此此句说明避免不完整资料被存储最连贯。"
+    ],
+    "sourceCategory": "系统维护通知",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "选出空格 (3) 的最佳句子。",
+    "passage": "To all sales staff,\n\nThe client database is scheduled to be unavailable from 8 P.M. to 10 P.M. on Thursday while the IT team installs a security update. During this period, please avoid entering new customer records. (3) _____. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should resume by Friday morning.",
+    "tags": [
+      "part6",
+      "sentence-insertion",
+      "coherence"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G29",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G16-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "resume"
+      },
+      {
+        "id": "B",
+        "text": "reserve"
+      },
+      {
+        "id": "C",
+        "text": "remove"
+      },
+      {
+        "id": "D",
+        "text": "replace"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "resume 表示恢复，normal access should resume 表示正常存取应会恢复。"
+    ],
+    "sourceCategory": "系统维护通知",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (4) 的最佳答案。",
+    "passage": "To all sales staff,\n\nThe client database is scheduled to be unavailable from 8 P.M. to 10 P.M. on Thursday while the IT team installs a security update. During this period, please avoid entering new customer records. This will prevent incomplete data from being saved. If you receive urgent information from a client, save it in the temporary spreadsheet attached to this message. The database will be checked again after the update is complete, and normal access should (4) _____ by Friday morning.",
+    "tags": [
+      "part6",
+      "vocabulary",
+      "announcement"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G29",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G17-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "recently"
+      },
+      {
+        "id": "B",
+        "text": "recent"
+      },
+      {
+        "id": "C",
+        "text": "recency"
+      },
+      {
+        "id": "D",
+        "text": "recents"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "空格修饰 purchased，应使用副词 recently。"
+    ],
+    "sourceCategory": "产品保固信件",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (1) 的最佳答案。",
+    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you (1) _____ purchased a Model X500 air purifier from our online store. The warranty covers replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. Once we receive it, a service representative will contact you within one business day.",
+    "tags": [
+      "part6",
+      "email",
+      "adverb"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G30",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G17-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "covers"
+      },
+      {
+        "id": "B",
+        "text": "covering"
+      },
+      {
+        "id": "C",
+        "text": "to cover"
+      },
+      {
+        "id": "D",
+        "text": "coverage"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "主词 The warranty 是单数，句子需要现在式动词 covers。"
+    ],
+    "sourceCategory": "产品保固信件",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (2) 的最佳答案。",
+    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you recently purchased a Model X500 air purifier from our online store. The warranty (2) _____ replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. Once we receive it, a service representative will contact you within one business day.",
+    "tags": [
+      "part6",
+      "email",
+      "verb"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G30",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G17-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best sentence for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "This information is required before we can arrange a repair."
+      },
+      {
+        "id": "B",
+        "text": "The product is available in three colors."
+      },
+      {
+        "id": "C",
+        "text": "Our office will move to a new location."
+      },
+      {
+        "id": "D",
+        "text": "You may download the restaurant menu online."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前句要求寄序号照片以确认购买，接着说需要这些信息才能安排维修最连贯。"
+    ],
+    "sourceCategory": "产品保固信件",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "选出空格 (3) 的最佳句子。",
+    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you recently purchased a Model X500 air purifier from our online store. The warranty covers replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. (3) _____. Once we receive it, a service representative will contact you within one business day.",
+    "tags": [
+      "part6",
+      "sentence-insertion",
+      "email"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G30",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G17-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "within"
+      },
+      {
+        "id": "B",
+        "text": "among"
+      },
+      {
+        "id": "C",
+        "text": "between"
+      },
+      {
+        "id": "D",
+        "text": "onto"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "within one business day 表示一个工作天内，是常见客服回复用语。"
+    ],
+    "sourceCategory": "产品保固信件",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (4) 的最佳答案。",
+    "passage": "Dear Ms. Chen,\n\nThank you for contacting Meridia Appliances. Our records show that you recently purchased a Model X500 air purifier from our online store. The warranty covers replacement parts for two years, but it does not include damage caused by improper installation. Please send us a photograph of the serial number label so that we can verify your purchase. This information is required before we can arrange a repair. Once we receive it, a service representative will contact you (4) _____ one business day.",
+    "tags": [
+      "part6",
+      "preposition",
+      "email"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G30",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G18-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "participation"
+      },
+      {
+        "id": "B",
+        "text": "participate"
+      },
+      {
+        "id": "C",
+        "text": "participant"
+      },
+      {
+        "id": "D",
+        "text": "participating"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "空格前有形容词 mandatory，后面需要名词 participation，表示强制参与。"
+    ],
+    "sourceCategory": "人力资源公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (1) 的最佳答案。",
+    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory (1) _____ in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be anonymous, and results will be shared only in summary form. Supervisors who complete the survey by Wednesday will receive early access to the new coaching toolkit.",
+    "tags": [
+      "part6",
+      "notice",
+      "word-form"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G31",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G18-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "anonymous"
+      },
+      {
+        "id": "B",
+        "text": "anonymously"
+      },
+      {
+        "id": "C",
+        "text": "anonymity"
+      },
+      {
+        "id": "D",
+        "text": "anonymize"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "be 动词后需要形容词 anonymous，表示回复将匿名。"
+    ],
+    "sourceCategory": "人力资源公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (2) 的最佳答案。",
+    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory participation in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be (2) _____, and results will be shared only in summary form. Supervisors who complete the survey by Wednesday will receive early access to the new coaching toolkit.",
+    "tags": [
+      "part6",
+      "notice",
+      "adjective"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G31",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G18-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best sentence for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "This approach is intended to encourage honest feedback."
+      },
+      {
+        "id": "B",
+        "text": "The toolkit can be purchased in the lobby."
+      },
+      {
+        "id": "C",
+        "text": "The finance team will issue travel vouchers."
+      },
+      {
+        "id": "D",
+        "text": "A larger projector will be installed today."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前句说回复匿名、结果只以摘要分享，后句补充此做法是为鼓励诚实回馈，最合逻辑。"
+    ],
+    "sourceCategory": "人力资源公告",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "选出空格 (3) 的最佳句子。",
+    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory participation in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be anonymous, and results will be shared only in summary form. (3) _____. Supervisors who complete the survey by Wednesday will receive early access to the new coaching toolkit.",
+    "tags": [
+      "part6",
+      "sentence-insertion",
+      "coherence"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G31",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G18-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "access"
+      },
+      {
+        "id": "B",
+        "text": "accessed"
+      },
+      {
+        "id": "C",
+        "text": "accessible"
+      },
+      {
+        "id": "D",
+        "text": "accessing"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "receive early access to... 是固定搭配，表示提早取得使用权。"
+    ],
+    "sourceCategory": "人力资源公告",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (4) 的最佳答案。",
+    "passage": "Human Resources Notice\n\nAll supervisors are reminded that mandatory participation in the leadership survey begins next Monday. The survey takes about ten minutes to complete and asks about communication, scheduling, and employee development. Responses will be anonymous, and results will be shared only in summary form. This approach is intended to encourage honest feedback. Supervisors who complete the survey by Wednesday will receive early (4) _____ to the new coaching toolkit.",
+    "tags": [
+      "part6",
+      "collocation",
+      "notice"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G31",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G19-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "pleased"
+      },
+      {
+        "id": "B",
+        "text": "pleasing"
+      },
+      {
+        "id": "C",
+        "text": "pleasure"
+      },
+      {
+        "id": "D",
+        "text": "please"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "We are pleased to announce... 是正式通知常见开头，表示很高兴宣布。"
+    ],
+    "sourceCategory": "活动邀请",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (1) 的最佳答案。",
+    "passage": "Dear Colleagues,\n\nWe are (1) _____ to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program will focus on sustainable packaging and faster delivery tracking. Because seating is limited, each department may send no more than two representatives. Please register by May 30 so that we can prepare name badges and meal vouchers.",
+    "tags": [
+      "part6",
+      "invitation",
+      "word-form"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G19",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G19-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "will focus"
+      },
+      {
+        "id": "B",
+        "text": "focused"
+      },
+      {
+        "id": "C",
+        "text": "to focus"
+      },
+      {
+        "id": "D",
+        "text": "focusing"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "This year's program 是主词，后面需要未来式动词 will focus。"
+    ],
+    "sourceCategory": "活动邀请",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (2) 的最佳答案。",
+    "passage": "Dear Colleagues,\n\nWe are pleased to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program (2) _____ on sustainable packaging and faster delivery tracking. Because seating is limited, each department may send no more than two representatives. Please register by May 30 so that we can prepare name badges and meal vouchers.",
+    "tags": [
+      "part6",
+      "verb",
+      "future"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G19",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G19-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best sentence for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Several logistics experts will also join a panel discussion."
+      },
+      {
+        "id": "B",
+        "text": "The cafeteria will be closed for renovations."
+      },
+      {
+        "id": "C",
+        "text": "Employees should archive old survey files."
+      },
+      {
+        "id": "D",
+        "text": "The printer warranty expired last month."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前文谈论坛议程，加入 logistics experts 的 panel discussion 与活动内容相关，衔接最自然。"
+    ],
+    "sourceCategory": "活动邀请",
+    "provenance": "default-original",
+    "difficulty": "800",
+    "translation": "选出空格 (3) 的最佳句子。",
+    "passage": "Dear Colleagues,\n\nWe are pleased to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program will focus on sustainable packaging and faster delivery tracking. (3) _____. Because seating is limited, each department may send no more than two representatives. Please register by May 30 so that we can prepare name badges and meal vouchers.",
+    "tags": [
+      "part6",
+      "sentence-insertion",
+      "event"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G19",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G19-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best answer for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "so that"
+      },
+      {
+        "id": "B",
+        "text": "even if"
+      },
+      {
+        "id": "C",
+        "text": "rather than"
+      },
+      {
+        "id": "D",
+        "text": "as soon"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "so that 表示目的：请先注册，以便准备名牌与餐券。"
+    ],
+    "sourceCategory": "活动邀请",
+    "provenance": "default-original",
+    "difficulty": "600",
+    "translation": "选出空格 (4) 的最佳答案。",
+    "passage": "Dear Colleagues,\n\nWe are pleased to announce that the annual supplier forum will be held at the Harbor Conference Center on June 18. This year's program will focus on sustainable packaging and faster delivery tracking. Several logistics experts will also join a panel discussion. Because seating is limited, each department may send no more than two representatives. Please register by May 30 (4) _____ we can prepare name badges and meal vouchers.",
+    "tags": [
+      "part6",
+      "connector",
+      "purpose"
+    ],
+    "sourceNote": "Original TOEIC-style Part 6 set for v2.8 large-bank expansion.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G19",
+    "materialPerQuestion": true
+  },
+  {
+    "id": "ocean:P6-G28-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Select the best sentence for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "The team therefore paused the process before any files were removed."
+      },
+      {
+        "id": "B",
+        "text": "Storage prices are listed on the vendor's public website."
+      },
+      {
+        "id": "C",
+        "text": "Several departments requested larger filing cabinets."
+      },
+      {
+        "id": "D",
+        "text": "The legal office moved to another floor."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前句指出受法律保留的文件夹被错列入删除伫列，后句以 Accordingly 说停用自动删除；暂停程序最能衔接因果。"
+    ],
+    "sourceCategory": "资料保留政策",
+    "provenance": "explicit-original",
+    "translation": "选出最适合填入第 (1) 空格的句子。",
+    "difficulty": "800",
+    "passage": "INTERNAL NOTICE\n\nLast quarter, the records team tested automatic deletion for files that had reached the end of their retention period. The pilot reduced storage costs, but one folder subject to a legal hold was mistakenly placed in the deletion queue. _____ (1) Accordingly, automatic deletion will remain disabled while the team adds a second verification step.\n\nDuring the next trial, the system will generate a review list rather than delete files immediately. _____ (2) Department managers will have two business days to report any exception. To make those reviews more _____ (3), each entry will display the policy that determines its proposed deletion date. If the next trial produces no unresolved exceptions, a broader launch _____ (4) for October.",
+    "tags": [
+      "part6",
+      "records-management",
+      "legal-hold",
+      "governance"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G28"
+  },
+  {
+    "id": "ocean:P6-G28-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Select the best sentence for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "The list will then be sent to the relevant department managers."
+      },
+      {
+        "id": "B",
+        "text": "The files were printed in alphabetical order."
+      },
+      {
+        "id": "C",
+        "text": "The vendor has opened a new regional office."
+      },
+      {
+        "id": "D",
+        "text": "The launch event attracted several reporters."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "下一句说部门主管有两个工作天回报例外，因此前句必须先交代审查清单会送交这些主管。"
+    ],
+    "sourceCategory": "资料保留政策",
+    "provenance": "explicit-original",
+    "translation": "选出最适合填入第 (2) 空格的句子。",
+    "difficulty": "800",
+    "passage": "INTERNAL NOTICE\n\nLast quarter, the records team tested automatic deletion for files that had reached the end of their retention period. The pilot reduced storage costs, but one folder subject to a legal hold was mistakenly placed in the deletion queue. _____ (1) Accordingly, automatic deletion will remain disabled while the team adds a second verification step.\n\nDuring the next trial, the system will generate a review list rather than delete files immediately. _____ (2) Department managers will have two business days to report any exception. To make those reviews more _____ (3), each entry will display the policy that determines its proposed deletion date. If the next trial produces no unresolved exceptions, a broader launch _____ (4) for October.",
+    "tags": [
+      "part6",
+      "records-management",
+      "legal-hold",
+      "governance"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G28"
+  },
+  {
+    "id": "ocean:P6-G28-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "inform"
+      },
+      {
+        "id": "B",
+        "text": "information"
+      },
+      {
+        "id": "C",
+        "text": "informative"
+      },
+      {
+        "id": "D",
+        "text": "informatively"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "make + 受词 + 形容词，空格作 reviews 的受词补语，应用 informative 表示「更具信息性」。"
+    ],
+    "sourceCategory": "资料保留政策",
+    "provenance": "explicit-original",
+    "translation": "选出最适合填入第 (3) 空格的字。",
+    "difficulty": "800",
+    "passage": "INTERNAL NOTICE\n\nLast quarter, the records team tested automatic deletion for files that had reached the end of their retention period. The pilot reduced storage costs, but one folder subject to a legal hold was mistakenly placed in the deletion queue. _____ (1) Accordingly, automatic deletion will remain disabled while the team adds a second verification step.\n\nDuring the next trial, the system will generate a review list rather than delete files immediately. _____ (2) Department managers will have two business days to report any exception. To make those reviews more _____ (3), each entry will display the policy that determines its proposed deletion date. If the next trial produces no unresolved exceptions, a broader launch _____ (4) for October.",
+    "tags": [
+      "part6",
+      "records-management",
+      "legal-hold",
+      "governance"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G28"
+  },
+  {
+    "id": "ocean:P6-G28-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best phrase for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "will schedule"
+      },
+      {
+        "id": "B",
+        "text": "has scheduled"
+      },
+      {
+        "id": "C",
+        "text": "will be scheduled"
+      },
+      {
+        "id": "D",
+        "text": "scheduling"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "launch 是被安排，且条件成立后属未来结果，应用未来被动 will be scheduled。"
+    ],
+    "sourceCategory": "资料保留政策",
+    "provenance": "explicit-original",
+    "translation": "选出最适合填入第 (4) 空格的片语。",
+    "difficulty": "800",
+    "passage": "INTERNAL NOTICE\n\nLast quarter, the records team tested automatic deletion for files that had reached the end of their retention period. The pilot reduced storage costs, but one folder subject to a legal hold was mistakenly placed in the deletion queue. _____ (1) Accordingly, automatic deletion will remain disabled while the team adds a second verification step.\n\nDuring the next trial, the system will generate a review list rather than delete files immediately. _____ (2) Department managers will have two business days to report any exception. To make those reviews more _____ (3), each entry will display the policy that determines its proposed deletion date. If the next trial produces no unresolved exceptions, a broader launch _____ (4) for October.",
+    "tags": [
+      "part6",
+      "records-management",
+      "legal-hold",
+      "governance"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场情境与题型结构自行撰写，未复制 ETS、abceed 或猎顿英语题文。",
+    "sourceNote": "Original high-difficulty TOEIC-style simulation items for v4.4. No third-party question text, audio, answer, or explanation was copied.",
+    "formatType": "part6-text-completion",
+    "groupId": "ocean:p6:P6-G28"
+  },
+  {
+    "id": "ocean:P6-G32-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "interest"
+      },
+      {
+        "id": "B",
+        "text": "interests"
+      },
+      {
+        "id": "C",
+        "text": "interested"
+      },
+      {
+        "id": "D",
+        "text": "interesting"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "be interested in 是固定搭配，表示员工「对管理自动化工具有兴趣」。interesting 用来形容事物令人感兴趣。"
+    ],
+    "sourceCategory": "培训课程邮件",
+    "provenance": "explicit-original",
+    "translation": "选出最适合第 (1) 空格的字。",
+    "difficulty": "800",
+    "passage": "To: Project Leads\nFrom: Learning and Development\nSubject: Responsible Automation Workshops\n\nNext month, we will offer several workshops for employees who are (1) _____ in managing automated workplace tools. The sessions will help participants (2) _____ a stronger understanding of approval limits, data handling, and human review. (3) _____, each workshop includes a short case study based on a realistic customer request. (4) _____ Registration closes five business days before each session.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "training",
+      "automation-governance"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场文件与题型结构自行撰写；参考公开题型版面，但未复制任何外部题文、选项或解析。",
+    "sourceNote": "Original TOEIC-style Part 6 and Part 7 items for v4.5. Public examples informed format boundaries only; all text and answers are original.",
+    "groupId": "ocean:p6:P6-G32"
+  },
+  {
+    "id": "ocean:P6-G32-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "develop"
+      },
+      {
+        "id": "B",
+        "text": "raise"
+      },
+      {
+        "id": "C",
+        "text": "open"
+      },
+      {
+        "id": "D",
+        "text": "complete"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "develop an understanding 是自然搭配，表示培养或加深理解；其余动词不与 understanding 形成合适语意。"
+    ],
+    "sourceCategory": "培训课程邮件",
+    "provenance": "explicit-original",
+    "translation": "选出最适合第 (2) 空格的字。",
+    "difficulty": "800",
+    "passage": "To: Project Leads\nFrom: Learning and Development\nSubject: Responsible Automation Workshops\n\nNext month, we will offer several workshops for employees who are (1) _____ in managing automated workplace tools. The sessions will help participants (2) _____ a stronger understanding of approval limits, data handling, and human review. (3) _____, each workshop includes a short case study based on a realistic customer request. (4) _____ Registration closes five business days before each session.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "training",
+      "automation-governance"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场文件与题型结构自行撰写；参考公开题型版面，但未复制任何外部题文、选项或解析。",
+    "sourceNote": "Original TOEIC-style Part 6 and Part 7 items for v4.5. Public examples informed format boundaries only; all text and answers are original.",
+    "groupId": "ocean:p6:P6-G32"
+  },
+  {
+    "id": "ocean:P6-G32-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best phrase for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "In addition"
+      },
+      {
+        "id": "B",
+        "text": "Even so"
+      },
+      {
+        "id": "C",
+        "text": "For example"
+      },
+      {
+        "id": "D",
+        "text": "On the contrary"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前句列出课程目的，后句再补充每堂课都有案例，因此使用表示追加信息的 In addition。"
+    ],
+    "sourceCategory": "培训课程邮件",
+    "provenance": "explicit-original",
+    "translation": "选出最适合第 (3) 空格的片语。",
+    "difficulty": "800",
+    "passage": "To: Project Leads\nFrom: Learning and Development\nSubject: Responsible Automation Workshops\n\nNext month, we will offer several workshops for employees who are (1) _____ in managing automated workplace tools. The sessions will help participants (2) _____ a stronger understanding of approval limits, data handling, and human review. (3) _____, each workshop includes a short case study based on a realistic customer request. (4) _____ Registration closes five business days before each session.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "training",
+      "automation-governance"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场文件与题型结构自行撰写；参考公开题型版面，但未复制任何外部题文、选项或解析。",
+    "sourceNote": "Original TOEIC-style Part 6 and Part 7 items for v4.5. Public examples informed format boundaries only; all text and answers are original.",
+    "groupId": "ocean:p6:P6-G32"
+  },
+  {
+    "id": "ocean:P6-G32-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best sentence for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Employees should select the session most relevant to their current responsibilities."
+      },
+      {
+        "id": "B",
+        "text": "The former office cafeteria was renovated last winter."
+      },
+      {
+        "id": "C",
+        "text": "All customer requests were approved without review."
+      },
+      {
+        "id": "D",
+        "text": "The instructor has canceled every workshop this year."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前文介绍多场工作坊，后文接续报名期限；建议员工依职责选场次，最能衔接课程选择与报名。"
+    ],
+    "sourceCategory": "培训课程邮件",
+    "provenance": "explicit-original",
+    "translation": "选出最适合第 (4) 空格的句子。",
+    "difficulty": "800",
+    "passage": "To: Project Leads\nFrom: Learning and Development\nSubject: Responsible Automation Workshops\n\nNext month, we will offer several workshops for employees who are (1) _____ in managing automated workplace tools. The sessions will help participants (2) _____ a stronger understanding of approval limits, data handling, and human review. (3) _____, each workshop includes a short case study based on a realistic customer request. (4) _____ Registration closes five business days before each session.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "training",
+      "automation-governance"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场文件与题型结构自行撰写；参考公开题型版面，但未复制任何外部题文、选项或解析。",
+    "sourceNote": "Original TOEIC-style Part 6 and Part 7 items for v4.5. Public examples informed format boundaries only; all text and answers are original.",
+    "groupId": "ocean:p6:P6-G32"
+  },
+  {
+    "id": "ocean:P6-G33-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "adopted"
+      },
+      {
+        "id": "B",
+        "text": "adopting"
+      },
+      {
+        "id": "C",
+        "text": "adoption"
+      },
+      {
+        "id": "D",
+        "text": "adoptable"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "has 后需接过去分词形成现在完成式，故选 adopted，表示团队已采用修订程序。"
+    ],
+    "sourceCategory": "服务持续性公告",
+    "provenance": "explicit-original",
+    "translation": "选出最适合第 (1) 空格的字。",
+    "difficulty": "800",
+    "passage": "SERVICE CONTINUITY UPDATE\n\nFollowing a review of last month's payment outage, the operations team has (1) _____ a revised recovery procedure. The backup environment will now be tested every Wednesday (2) _____ transaction volume is normally lower at that time. (3) _____ Before each test begins, store managers will receive a notice identifying which reports may be delayed. Managers should download any urgent reports (4) _____ the maintenance window opens.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "business-continuity",
+      "payment-system"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场文件与题型结构自行撰写；参考公开题型版面，但未复制任何外部题文、选项或解析。",
+    "sourceNote": "Original TOEIC-style Part 6 and Part 7 items for v4.5. Public examples informed format boundaries only; all text and answers are original.",
+    "groupId": "ocean:p6:P6-G33"
+  },
+  {
+    "id": "ocean:P6-G33-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "because"
+      },
+      {
+        "id": "B",
+        "text": "unless"
+      },
+      {
+        "id": "C",
+        "text": "despite"
+      },
+      {
+        "id": "D",
+        "text": "whereas"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "后半句「该时段交易量通常较低」是选在星期三测试的原因，因此使用 because。"
+    ],
+    "sourceCategory": "服务持续性公告",
+    "provenance": "explicit-original",
+    "translation": "选出最适合第 (2) 空格的字。",
+    "difficulty": "800",
+    "passage": "SERVICE CONTINUITY UPDATE\n\nFollowing a review of last month's payment outage, the operations team has (1) _____ a revised recovery procedure. The backup environment will now be tested every Wednesday (2) _____ transaction volume is normally lower at that time. (3) _____ Before each test begins, store managers will receive a notice identifying which reports may be delayed. Managers should download any urgent reports (4) _____ the maintenance window opens.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "business-continuity",
+      "payment-system"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场文件与题型结构自行撰写；参考公开题型版面，但未复制任何外部题文、选项或解析。",
+    "sourceNote": "Original TOEIC-style Part 6 and Part 7 items for v4.5. Public examples informed format boundaries only; all text and answers are original.",
+    "groupId": "ocean:p6:P6-G33"
+  },
+  {
+    "id": "ocean:P6-G33-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best sentence for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "This schedule is intended to reduce disruption while still verifying that recovery tools work."
+      },
+      {
+        "id": "B",
+        "text": "Several stores have requested new exterior signs."
+      },
+      {
+        "id": "C",
+        "text": "The accounting department will recruit interns next spring."
+      },
+      {
+        "id": "D",
+        "text": "Customers can exchange unopened products within thirty days."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前文说明低流量时段测试，后文交代测试前通知；此句总结新时程兼顾降低干扰与验证复原工具，逻辑完整。"
+    ],
+    "sourceCategory": "服务持续性公告",
+    "provenance": "explicit-original",
+    "translation": "选出最适合第 (3) 空格的句子。",
+    "difficulty": "800",
+    "passage": "SERVICE CONTINUITY UPDATE\n\nFollowing a review of last month's payment outage, the operations team has (1) _____ a revised recovery procedure. The backup environment will now be tested every Wednesday (2) _____ transaction volume is normally lower at that time. (3) _____ Before each test begins, store managers will receive a notice identifying which reports may be delayed. Managers should download any urgent reports (4) _____ the maintenance window opens.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "business-continuity",
+      "payment-system"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场文件与题型结构自行撰写；参考公开题型版面，但未复制任何外部题文、选项或解析。",
+    "sourceNote": "Original TOEIC-style Part 6 and Part 7 items for v4.5. Public examples informed format boundaries only; all text and answers are original.",
+    "groupId": "ocean:p6:P6-G33"
+  },
+  {
+    "id": "ocean:P6-G33-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "before"
+      },
+      {
+        "id": "B",
+        "text": "during"
+      },
+      {
+        "id": "C",
+        "text": "although"
+      },
+      {
+        "id": "D",
+        "text": "beside"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "急用报表应在维护时段开始前下载，因此选 before。"
+    ],
+    "sourceCategory": "服务持续性公告",
+    "provenance": "explicit-original",
+    "translation": "选出最适合第 (4) 空格的字。",
+    "difficulty": "800",
+    "passage": "SERVICE CONTINUITY UPDATE\n\nFollowing a review of last month's payment outage, the operations team has (1) _____ a revised recovery procedure. The backup environment will now be tested every Wednesday (2) _____ transaction volume is normally lower at that time. (3) _____ Before each test begins, store managers will receive a notice identifying which reports may be delayed. Managers should download any urgent reports (4) _____ the maintenance window opens.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "business-continuity",
+      "payment-system"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "本站依托业职场文件与题型结构自行撰写；参考公开题型版面，但未复制任何外部题文、选项或解析。",
+    "sourceNote": "Original TOEIC-style Part 6 and Part 7 items for v4.5. Public examples informed format boundaries only; all text and answers are original.",
+    "groupId": "ocean:p6:P6-G33"
+  },
+  {
+    "id": "ocean:P6-G34-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "submit"
+      },
+      {
+        "id": "B",
+        "text": "submitted"
+      },
+      {
+        "id": "C",
+        "text": "submission"
+      },
+      {
+        "id": "D",
+        "text": "submitting"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "has 后接过去分词形成现在完成式，因此选 submitted。"
+    ],
+    "sourceCategory": "合约续约通知",
+    "provenance": "explicit-original",
+    "translation": "采购人员必须确认供应商已提交所有必要的保险证明。",
+    "difficulty": "800",
+    "passage": "To: Procurement Team\nFrom: Contract Compliance\nSubject: Supplier Renewal Checks\n\nBefore extending any supplier agreement, procurement staff must verify that the vendor has (1) _____ all required insurance certificates. If a certificate is due to expire within sixty days, the vendor should submit an updated copy (2) _____ the renewal is approved. (3) _____ This additional review prevents a contract from being extended while essential coverage is inactive. Staff members who identify a discrepancy should record it in the contract portal and (4) _____ the legal team immediately.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "contract",
+      "compliance",
+      "sentence-insertion"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "依 TOEIC 公开题型结构自行撰写，未复制外部付费或未授权题目。",
+    "sourceNote": "Original v4.7 Part 6 and Part 7 items. Answers, evidence spans, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G34"
+  },
+  {
+    "id": "ocean:P6-G34-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "before"
+      },
+      {
+        "id": "B",
+        "text": "despite"
+      },
+      {
+        "id": "C",
+        "text": "unless"
+      },
+      {
+        "id": "D",
+        "text": "whereas"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "更新证明必须在续约获准之前提交，before 最符合流程顺序。"
+    ],
+    "sourceCategory": "合约续约通知",
+    "provenance": "explicit-original",
+    "translation": "若证明即将到期，供应商应在续约获准前提交更新版本。",
+    "difficulty": "800",
+    "passage": "To: Procurement Team\nFrom: Contract Compliance\nSubject: Supplier Renewal Checks\n\nBefore extending any supplier agreement, procurement staff must verify that the vendor has (1) _____ all required insurance certificates. If a certificate is due to expire within sixty days, the vendor should submit an updated copy (2) _____ the renewal is approved. (3) _____ This additional review prevents a contract from being extended while essential coverage is inactive. Staff members who identify a discrepancy should record it in the contract portal and (4) _____ the legal team immediately.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "contract",
+      "compliance",
+      "sentence-insertion"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "依 TOEIC 公开题型结构自行撰写，未复制外部付费或未授权题目。",
+    "sourceNote": "Original v4.7 Part 6 and Part 7 items. Answers, evidence spans, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G34"
+  },
+  {
+    "id": "ocean:P6-G34-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best sentence for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "The compliance analyst must then compare the new policy dates with the proposed contract term."
+      },
+      {
+        "id": "B",
+        "text": "The office cafeteria introduced a seasonal menu last week."
+      },
+      {
+        "id": "C",
+        "text": "Most suppliers deliver paper invoices by regular mail."
+      },
+      {
+        "id": "D",
+        "text": "The legal team has moved to another floor of the building."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前句要求新保单，后句以 This additional review 承接日期比对作业，只有 A 能形成完整指涉。"
+    ],
+    "sourceCategory": "合约续约通知",
+    "provenance": "explicit-original",
+    "translation": "接着，法遵分析师必须将新保单日期与预定合约期间进行比对。",
+    "difficulty": "800",
+    "passage": "To: Procurement Team\nFrom: Contract Compliance\nSubject: Supplier Renewal Checks\n\nBefore extending any supplier agreement, procurement staff must verify that the vendor has (1) _____ all required insurance certificates. If a certificate is due to expire within sixty days, the vendor should submit an updated copy (2) _____ the renewal is approved. (3) _____ This additional review prevents a contract from being extended while essential coverage is inactive. Staff members who identify a discrepancy should record it in the contract portal and (4) _____ the legal team immediately.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "contract",
+      "compliance",
+      "sentence-insertion"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "依 TOEIC 公开题型结构自行撰写，未复制外部付费或未授权题目。",
+    "sourceNote": "Original v4.7 Part 6 and Part 7 items. Answers, evidence spans, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G34"
+  },
+  {
+    "id": "ocean:P6-G34-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "notify"
+      },
+      {
+        "id": "B",
+        "text": "notice"
+      },
+      {
+        "id": "C",
+        "text": "notification"
+      },
+      {
+        "id": "D",
+        "text": "notified"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "and 连接 record 与原形动词 notify，形成平行结构。"
+    ],
+    "sourceCategory": "合约续约通知",
+    "provenance": "explicit-original",
+    "translation": "发现差异的人员应记录问题并立即通知法务团队。",
+    "difficulty": "800",
+    "passage": "To: Procurement Team\nFrom: Contract Compliance\nSubject: Supplier Renewal Checks\n\nBefore extending any supplier agreement, procurement staff must verify that the vendor has (1) _____ all required insurance certificates. If a certificate is due to expire within sixty days, the vendor should submit an updated copy (2) _____ the renewal is approved. (3) _____ This additional review prevents a contract from being extended while essential coverage is inactive. Staff members who identify a discrepancy should record it in the contract portal and (4) _____ the legal team immediately.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "contract",
+      "compliance",
+      "sentence-insertion"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "依 TOEIC 公开题型结构自行撰写，未复制外部付费或未授权题目。",
+    "sourceNote": "Original v4.7 Part 6 and Part 7 items. Answers, evidence spans, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G34"
+  },
+  {
+    "id": "ocean:P6-G35-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best phrase for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "shut down"
+      },
+      {
+        "id": "B",
+        "text": "looked after"
+      },
+      {
+        "id": "C",
+        "text": "turned over"
+      },
+      {
+        "id": "D",
+        "text": "brought forward"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "设备为接受检查而暂时停机，be shut down 是正确被动搭配。"
+    ],
+    "sourceCategory": "设备维护备忘录",
+    "provenance": "explicit-original",
+    "translation": "该设备将于周四晚间暂时关闭，以便检查感应器。",
+    "difficulty": "800",
+    "passage": "FACILITIES MEMORANDUM\n\nTechnicians have observed irregular temperature readings from the east-wing cooling unit. The unit will be temporarily (1) _____ on Thursday evening so that its sensors can be inspected. Although the backup unit can support the current workload, engineers recommend moving nonurgent batch jobs to after midnight, (2) _____ demand is normally lowest. (3) _____ Supervisors should therefore confirm that every team has (4) _____ the revised processing schedule before 3:00 P.M. on Thursday.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "maintenance",
+      "operations",
+      "sentence-insertion"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "依 TOEIC 公开题型结构自行撰写，未复制外部付费或未授权题目。",
+    "sourceNote": "Original v4.7 Part 6 and Part 7 items. Answers, evidence spans, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G35"
+  },
+  {
+    "id": "ocean:P6-G35-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "when"
+      },
+      {
+        "id": "B",
+        "text": "although"
+      },
+      {
+        "id": "C",
+        "text": "because of"
+      },
+      {
+        "id": "D",
+        "text": "until"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "空格后是完整子句 demand is normally lowest，when 表示需求最低的时间。"
+    ],
+    "sourceCategory": "设备维护备忘录",
+    "provenance": "explicit-original",
+    "translation": "工程师建议将非紧急批次工作移到午夜后，也就是需求通常最低的时段。",
+    "difficulty": "800",
+    "passage": "FACILITIES MEMORANDUM\n\nTechnicians have observed irregular temperature readings from the east-wing cooling unit. The unit will be temporarily (1) _____ on Thursday evening so that its sensors can be inspected. Although the backup unit can support the current workload, engineers recommend moving nonurgent batch jobs to after midnight, (2) _____ demand is normally lowest. (3) _____ Supervisors should therefore confirm that every team has (4) _____ the revised processing schedule before 3:00 P.M. on Thursday.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "maintenance",
+      "operations",
+      "sentence-insertion"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "依 TOEIC 公开题型结构自行撰写，未复制外部付费或未授权题目。",
+    "sourceNote": "Original v4.7 Part 6 and Part 7 items. Answers, evidence spans, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G35"
+  },
+  {
+    "id": "ocean:P6-G35-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best sentence for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "No customer-facing interruption is expected, but processing may take slightly longer during the inspection."
+      },
+      {
+        "id": "B",
+        "text": "The company picnic will be held beside the west parking area."
+      },
+      {
+        "id": "C",
+        "text": "Several employees have requested larger computer monitors."
+      },
+      {
+        "id": "D",
+        "text": "The supplier's annual report was published in three languages."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "文章主轴是冷却设备检查及作业排程；A 同时交代不影响客户与处理可能变慢，能衔接后句的 therefore。"
+    ],
+    "sourceCategory": "设备维护备忘录",
+    "provenance": "explicit-original",
+    "translation": "预计不会中断客户服务，但检查期间的处理时间可能稍微延长。",
+    "difficulty": "800",
+    "passage": "FACILITIES MEMORANDUM\n\nTechnicians have observed irregular temperature readings from the east-wing cooling unit. The unit will be temporarily (1) _____ on Thursday evening so that its sensors can be inspected. Although the backup unit can support the current workload, engineers recommend moving nonurgent batch jobs to after midnight, (2) _____ demand is normally lowest. (3) _____ Supervisors should therefore confirm that every team has (4) _____ the revised processing schedule before 3:00 P.M. on Thursday.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "maintenance",
+      "operations",
+      "sentence-insertion"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "依 TOEIC 公开题型结构自行撰写，未复制外部付费或未授权题目。",
+    "sourceNote": "Original v4.7 Part 6 and Part 7 items. Answers, evidence spans, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G35"
+  },
+  {
+    "id": "ocean:P6-G35-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "received"
+      },
+      {
+        "id": "B",
+        "text": "receiving"
+      },
+      {
+        "id": "C",
+        "text": "receipt"
+      },
+      {
+        "id": "D",
+        "text": "receptive"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "has 后接过去分词 received；receive the revised schedule 表示收到修订后的排程。"
+    ],
+    "sourceCategory": "设备维护备忘录",
+    "provenance": "explicit-original",
+    "translation": "主管应确认每个团队都已收到修订后的处理排程。",
+    "difficulty": "800",
+    "passage": "FACILITIES MEMORANDUM\n\nTechnicians have observed irregular temperature readings from the east-wing cooling unit. The unit will be temporarily (1) _____ on Thursday evening so that its sensors can be inspected. Although the backup unit can support the current workload, engineers recommend moving nonurgent batch jobs to after midnight, (2) _____ demand is normally lowest. (3) _____ Supervisors should therefore confirm that every team has (4) _____ the revised processing schedule before 3:00 P.M. on Thursday.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "maintenance",
+      "operations",
+      "sentence-insertion"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "依 TOEIC 公开题型结构自行撰写，未复制外部付费或未授权题目。",
+    "sourceNote": "Original v4.7 Part 6 and Part 7 items. Answers, evidence spans, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G35"
+  },
+  {
+    "id": "ocean:P6-G36-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "evaluate"
+      },
+      {
+        "id": "B",
+        "text": "evaluation"
+      },
+      {
+        "id": "C",
+        "text": "evaluated"
+      },
+      {
+        "id": "D",
+        "text": "evaluator"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "is intended to 后接原形动词，evaluate 表示评估工具是否能达成目的。"
+    ],
+    "sourceCategory": "会议记录工具试行",
+    "provenance": "explicit-original",
+    "translation": "此试行旨在评估该工具能否减少例行行政工作。",
+    "difficulty": "800",
+    "passage": "To: Project Coordinators\nFrom: Digital Workplace Team\nSubject: Meeting-Notes Pilot\n\nNext month, twelve project teams will test a tool that creates draft meeting notes. The pilot is intended to (1) _____ whether the tool can reduce routine administrative work without omitting important decisions. Team leaders must review every draft (2) _____ it is shared with participants. (3) _____ For that reason, confidential client names should not be entered during the trial. At the end of each week, participants will complete a short survey and provide (4) _____ on any corrections they made.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "technology",
+      "pilot-program",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G36"
+  },
+  {
+    "id": "ocean:P6-G36-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "before"
+      },
+      {
+        "id": "B",
+        "text": "during"
+      },
+      {
+        "id": "C",
+        "text": "despite"
+      },
+      {
+        "id": "D",
+        "text": "unless"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "草稿必须先经主管检查，之后才能分享；before 符合流程顺序。"
+    ],
+    "sourceCategory": "会议记录工具试行",
+    "provenance": "explicit-original",
+    "translation": "每份草稿在分享给与会者前都必须由团队主管审阅。",
+    "difficulty": "800",
+    "passage": "To: Project Coordinators\nFrom: Digital Workplace Team\nSubject: Meeting-Notes Pilot\n\nNext month, twelve project teams will test a tool that creates draft meeting notes. The pilot is intended to (1) _____ whether the tool can reduce routine administrative work without omitting important decisions. Team leaders must review every draft (2) _____ it is shared with participants. (3) _____ For that reason, confidential client names should not be entered during the trial. At the end of each week, participants will complete a short survey and provide (4) _____ on any corrections they made.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "technology",
+      "pilot-program",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G36"
+  },
+  {
+    "id": "ocean:P6-G36-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best sentence for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "The trial version stores its files on a temporary external server."
+      },
+      {
+        "id": "B",
+        "text": "Several teams moved their weekly meetings to Friday afternoon."
+      },
+      {
+        "id": "C",
+        "text": "The company cafeteria now accepts mobile payments."
+      },
+      {
+        "id": "D",
+        "text": "Printed agendas will remain available beside each conference room."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "后句 For that reason 警告不可输入客户姓名，必须承接资料暂存于外部服务器的风险。"
+    ],
+    "sourceCategory": "会议记录工具试行",
+    "provenance": "explicit-original",
+    "translation": "试用版本会将文件存储在临时的外部服务器上。",
+    "difficulty": "800",
+    "passage": "To: Project Coordinators\nFrom: Digital Workplace Team\nSubject: Meeting-Notes Pilot\n\nNext month, twelve project teams will test a tool that creates draft meeting notes. The pilot is intended to (1) _____ whether the tool can reduce routine administrative work without omitting important decisions. Team leaders must review every draft (2) _____ it is shared with participants. (3) _____ For that reason, confidential client names should not be entered during the trial. At the end of each week, participants will complete a short survey and provide (4) _____ on any corrections they made.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "technology",
+      "pilot-program",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G36"
+  },
+  {
+    "id": "ocean:P6-G36-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "feedback"
+      },
+      {
+        "id": "B",
+        "text": "permission"
+      },
+      {
+        "id": "C",
+        "text": "attendance"
+      },
+      {
+        "id": "D",
+        "text": "equipment"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "provide feedback on corrections 是自然搭配，表示针对修改内容提供回馈。"
+    ],
+    "sourceCategory": "会议记录工具试行",
+    "provenance": "explicit-original",
+    "translation": "参与者每周将针对所做的修正提供回馈。",
+    "difficulty": "800",
+    "passage": "To: Project Coordinators\nFrom: Digital Workplace Team\nSubject: Meeting-Notes Pilot\n\nNext month, twelve project teams will test a tool that creates draft meeting notes. The pilot is intended to (1) _____ whether the tool can reduce routine administrative work without omitting important decisions. Team leaders must review every draft (2) _____ it is shared with participants. (3) _____ For that reason, confidential client names should not be entered during the trial. At the end of each week, participants will complete a short survey and provide (4) _____ on any corrections they made.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "technology",
+      "pilot-program",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G36"
+  },
+  {
+    "id": "ocean:P6-G37-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "returned"
+      },
+      {
+        "id": "B",
+        "text": "returning"
+      },
+      {
+        "id": "C",
+        "text": "returns"
+      },
+      {
+        "id": "D",
+        "text": "return"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "Containers 是被归还的物品，must be 后接过去分词 returned。"
+    ],
+    "sourceCategory": "循环包材回收通知",
+    "provenance": "explicit-original",
+    "translation": "容器必须在七天内归还。",
+    "difficulty": "800",
+    "passage": "REUSABLE SHIPPING CONTAINER NOTICE\n\nBeginning September 1, selected orders will arrive in reusable insulated containers. After unpacking an order, customers should remove the delivery label and place the empty container in the building lobby. Containers must be (1) _____ within seven days so that they can be cleaned and used again. (2) _____, a replacement fee may be added to the customer's next invoice. (3) _____ Customers can scan the code on the container to see the next scheduled collection time. Questions about a missed pickup should be reported (4) _____ through the support portal.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "sustainability",
+      "logistics",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G37"
+  },
+  {
+    "id": "ocean:P6-G37-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Otherwise"
+      },
+      {
+        "id": "B",
+        "text": "Similarly"
+      },
+      {
+        "id": "C",
+        "text": "Meanwhile"
+      },
+      {
+        "id": "D",
+        "text": "For example"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前句提出七天内归还的条件，后句说明不照做的结果，因此用 Otherwise。"
+    ],
+    "sourceCategory": "循环包材回收通知",
+    "provenance": "explicit-original",
+    "translation": "否则，顾客下张发票可能会被加收替换费。",
+    "difficulty": "800",
+    "passage": "REUSABLE SHIPPING CONTAINER NOTICE\n\nBeginning September 1, selected orders will arrive in reusable insulated containers. After unpacking an order, customers should remove the delivery label and place the empty container in the building lobby. Containers must be (1) _____ within seven days so that they can be cleaned and used again. (2) _____, a replacement fee may be added to the customer's next invoice. (3) _____ Customers can scan the code on the container to see the next scheduled collection time. Questions about a missed pickup should be reported (4) _____ through the support portal.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "sustainability",
+      "logistics",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G37"
+  },
+  {
+    "id": "ocean:P6-G37-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best sentence for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pickup vehicles visit each participating building twice a week."
+      },
+      {
+        "id": "B",
+        "text": "Insulated bags are available in three additional colors."
+      },
+      {
+        "id": "C",
+        "text": "The accounting office closes at 4:30 on Fridays."
+      },
+      {
+        "id": "D",
+        "text": "Customers may include promotional samples in the containers."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "后句提到查看 next scheduled collection time，前面必须先交代回收车定期到访。"
+    ],
+    "sourceCategory": "循环包材回收通知",
+    "provenance": "explicit-original",
+    "translation": "回收车每周会到各参与大楼两次。",
+    "difficulty": "800",
+    "passage": "REUSABLE SHIPPING CONTAINER NOTICE\n\nBeginning September 1, selected orders will arrive in reusable insulated containers. After unpacking an order, customers should remove the delivery label and place the empty container in the building lobby. Containers must be (1) _____ within seven days so that they can be cleaned and used again. (2) _____, a replacement fee may be added to the customer's next invoice. (3) _____ Customers can scan the code on the container to see the next scheduled collection time. Questions about a missed pickup should be reported (4) _____ through the support portal.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "sustainability",
+      "logistics",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G37"
+  },
+  {
+    "id": "ocean:P6-G37-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "promptly"
+      },
+      {
+        "id": "B",
+        "text": "prompt"
+      },
+      {
+        "id": "C",
+        "text": "promptness"
+      },
+      {
+        "id": "D",
+        "text": "prompted"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "空格修饰 reported，应使用副词 promptly。"
+    ],
+    "sourceCategory": "循环包材回收通知",
+    "provenance": "explicit-original",
+    "translation": "未成功取件的问题应立即通过支援入口回报。",
+    "difficulty": "800",
+    "passage": "REUSABLE SHIPPING CONTAINER NOTICE\n\nBeginning September 1, selected orders will arrive in reusable insulated containers. After unpacking an order, customers should remove the delivery label and place the empty container in the building lobby. Containers must be (1) _____ within seven days so that they can be cleaned and used again. (2) _____, a replacement fee may be added to the customer's next invoice. (3) _____ Customers can scan the code on the container to see the next scheduled collection time. Questions about a missed pickup should be reported (4) _____ through the support portal.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "sustainability",
+      "logistics",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G37"
+  },
+  {
+    "id": "ocean:P6-G38-Q1",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (1).",
+    "options": [
+      {
+        "id": "A",
+        "text": "consistently"
+      },
+      {
+        "id": "B",
+        "text": "consistent"
+      },
+      {
+        "id": "C",
+        "text": "consistency"
+      },
+      {
+        "id": "D",
+        "text": "consist"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "修饰动词 serve 应使用副词 consistently，表示稳定一致地提供服务。"
+    ],
+    "sourceCategory": "客服时段调整",
+    "provenance": "explicit-original",
+    "translation": "为了更稳定地服务顾客，客服中心将新增早班。",
+    "difficulty": "800",
+    "passage": "INTERNAL MEMORANDUM\n\nCall volume has increased sharply between 7:00 and 9:00 A.M. since the company expanded same-day delivery. To serve customers more (1) _____, the support center will begin an early shift on Monday. The change is temporary (2) _____ management needs four weeks of call data before approving a permanent schedule. (3) _____ Employees assigned to the early shift will finish at 3:30 P.M. rather than 5:30 P.M. Anyone who cannot work the revised hours should (4) _____ a scheduling request by Wednesday.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "customer-service",
+      "staffing",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G38"
+  },
+  {
+    "id": "ocean:P6-G38-Q2",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (2).",
+    "options": [
+      {
+        "id": "A",
+        "text": "because"
+      },
+      {
+        "id": "B",
+        "text": "although"
+      },
+      {
+        "id": "C",
+        "text": "unless"
+      },
+      {
+        "id": "D",
+        "text": "whereas"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "后半句说明调整暂时性的原因，因此选 because。"
+    ],
+    "sourceCategory": "客服时段调整",
+    "provenance": "explicit-original",
+    "translation": "这项变动是暂时的，因为管理层需要四周的通话资料。",
+    "difficulty": "800",
+    "passage": "INTERNAL MEMORANDUM\n\nCall volume has increased sharply between 7:00 and 9:00 A.M. since the company expanded same-day delivery. To serve customers more (1) _____, the support center will begin an early shift on Monday. The change is temporary (2) _____ management needs four weeks of call data before approving a permanent schedule. (3) _____ Employees assigned to the early shift will finish at 3:30 P.M. rather than 5:30 P.M. Anyone who cannot work the revised hours should (4) _____ a scheduling request by Wednesday.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "customer-service",
+      "staffing",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G38"
+  },
+  {
+    "id": "ocean:P6-G38-Q3",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best sentence for blank (3).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supervisors will rotate the assignment so that no employee works every early shift."
+      },
+      {
+        "id": "B",
+        "text": "The delivery fleet recently added two electric vans."
+      },
+      {
+        "id": "C",
+        "text": "Customer invoices are printed at a separate facility."
+      },
+      {
+        "id": "D",
+        "text": "The annual picnic has been postponed because of rain."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "前后都在说明早班安排；A 交代轮替方式，并自然衔接早班员工的下班时间。"
+    ],
+    "sourceCategory": "客服时段调整",
+    "provenance": "explicit-original",
+    "translation": "主管将轮替安排，因此不会有员工必须负责每一个早班。",
+    "difficulty": "800",
+    "passage": "INTERNAL MEMORANDUM\n\nCall volume has increased sharply between 7:00 and 9:00 A.M. since the company expanded same-day delivery. To serve customers more (1) _____, the support center will begin an early shift on Monday. The change is temporary (2) _____ management needs four weeks of call data before approving a permanent schedule. (3) _____ Employees assigned to the early shift will finish at 3:30 P.M. rather than 5:30 P.M. Anyone who cannot work the revised hours should (4) _____ a scheduling request by Wednesday.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "customer-service",
+      "staffing",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G38"
+  },
+  {
+    "id": "ocean:P6-G38-Q4",
+    "source": "ocean",
+    "part": 6,
+    "section": "reading",
+    "category": "阅读",
+    "prompt": "Choose the best word for blank (4).",
+    "options": [
+      {
+        "id": "A",
+        "text": "submit"
+      },
+      {
+        "id": "B",
+        "text": "submitted"
+      },
+      {
+        "id": "C",
+        "text": "submission"
+      },
+      {
+        "id": "D",
+        "text": "submitting"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "should 后接原形动词 submit；submit a request 是固定搭配。"
+    ],
+    "sourceCategory": "客服时段调整",
+    "provenance": "explicit-original",
+    "translation": "无法配合新时段者应在星期三前提出排班申请。",
+    "difficulty": "800",
+    "passage": "INTERNAL MEMORANDUM\n\nCall volume has increased sharply between 7:00 and 9:00 A.M. since the company expanded same-day delivery. To serve customers more (1) _____, the support center will begin an early shift on Monday. The change is temporary (2) _____ management needs four weeks of call data before approving a permanent schedule. (3) _____ Employees assigned to the early shift will finish at 3:30 P.M. rather than 5:30 P.M. Anyone who cannot work the revised hours should (4) _____ a scheduling request by Wednesday.",
+    "formatType": "part6-text-completion",
+    "tags": [
+      "part6",
+      "human-reviewed",
+      "part6",
+      "customer-service",
+      "staffing",
+      "sentence-insertion",
+      "v5-guide-set"
+    ],
+    "sourceType": "original",
+    "sourceLabel": "本站原创模拟",
+    "sourceProvider": "TOEIC Question Ocean",
+    "sourceDetail": "参考 TOEIC 公开题型与免费练习页的情境分类自行撰写，未复制外部题干或选项。",
+    "sourceNote": "Original v5.0 Part 6 and Part 7 guided sets. Answers, evidence, and distractors were manually reviewed.",
+    "groupId": "ocean:p6:P6-G38"
+  }
+]

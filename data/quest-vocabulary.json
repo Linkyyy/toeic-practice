@@ -1,0 +1,3817 @@
+[
+  {
+    "id": "quest:z1-reimburse",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Please submit your receipts by Friday so that the accounting team can ____ you for your travel expenses.",
+    "options": [
+      {
+        "id": "A",
+        "text": "reimburse"
+      },
+      {
+        "id": "B",
+        "text": "reinforce"
+      },
+      {
+        "id": "C",
+        "text": "remind"
+      },
+      {
+        "id": "D",
+        "text": "replace"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "reimburse 是「報銷」。你先自掏腰包墊錢，公司之後把錢還給你。記法：re-（回來）＋ burse（錢包，和 purse 同源），把錢放回你的錢包。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "reimburse",
+    "vocabularyZh": "報銷、償還",
+    "hint": "你先自己墊了旅費，交收據之後，會計部門要對你做什麼？",
+    "zone": 1,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z1-invoice",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "We have attached the ____ for last month's consulting services; payment is due within 30 days.",
+    "options": [
+      {
+        "id": "A",
+        "text": "invitation"
+      },
+      {
+        "id": "B",
+        "text": "invoice"
+      },
+      {
+        "id": "C",
+        "text": "inventory"
+      },
+      {
+        "id": "D",
+        "text": "investment"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "invoice 是「請款單」。賣方寄給買方，上面列出該付多少錢、何時要付。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "invoice",
+    "vocabularyZh": "請款單、發票",
+    "hint": "句子後半提到 payment is due：這是廠商寄來「請你付錢」的那張單子。",
+    "zone": 1,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z1-deadline",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "All employees must complete the online safety training before the ____ of March 31.",
+    "options": [
+      {
+        "id": "A",
+        "text": "outline"
+      },
+      {
+        "id": "B",
+        "text": "headline"
+      },
+      {
+        "id": "C",
+        "text": "deadline"
+      },
+      {
+        "id": "D",
+        "text": "guideline"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "deadline 是「截止期限」。後面接日期，表示最晚要在那天前完成。記法：dead（死）＋ line（線），過了這條線就來不及了。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "deadline",
+    "vocabularyZh": "截止期限",
+    "hint": "後面接 of March 31，這是「最晚要完成」的那一天。",
+    "zone": 1,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z1-budget",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The marketing team was asked to reduce costs because the project had gone over ____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "budget"
+      },
+      {
+        "id": "B",
+        "text": "capacity"
+      },
+      {
+        "id": "C",
+        "text": "average"
+      },
+      {
+        "id": "D",
+        "text": "deadline"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "budget 是「預算」。go over budget 就是「超出預算」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "budget",
+    "vocabularyZh": "預算",
+    "hint": "線索在 reduce costs：錢花得比原本規劃的還多。",
+    "zone": 1,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z1-renovation",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The third-floor cafeteria will be closed for ____ from Monday through Friday next week.",
+    "options": [
+      {
+        "id": "A",
+        "text": "renovation"
+      },
+      {
+        "id": "B",
+        "text": "reservation"
+      },
+      {
+        "id": "C",
+        "text": "recreation"
+      },
+      {
+        "id": "D",
+        "text": "resignation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "renovation 是「整修」。closed for renovation 是公告常見說法。記法：re-（再）＋ nov（新，和 new 同源），讓空間重新變新。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "renovation",
+    "vocabularyZh": "整修",
+    "hint": "餐廳要關閉一整週，是為了把空間重新整修。",
+    "zone": 1,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z1-approve",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The board of directors is expected to ____ the merger proposal at tomorrow's session.",
+    "options": [
+      {
+        "id": "A",
+        "text": "approach"
+      },
+      {
+        "id": "B",
+        "text": "appoint"
+      },
+      {
+        "id": "C",
+        "text": "approve"
+      },
+      {
+        "id": "D",
+        "text": "appeal"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "approve 是「核准」。approve a proposal / a budget 是固定搭配。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "approve",
+    "vocabularyZh": "核准",
+    "hint": "董事會對一份提案能做的事：點頭說「可以」。",
+    "zone": 1,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z1-reminder",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "This is a friendly ____ that parking permits must be renewed by the end of the month.",
+    "options": [
+      {
+        "id": "A",
+        "text": "remainder"
+      },
+      {
+        "id": "B",
+        "text": "reminder"
+      },
+      {
+        "id": "C",
+        "text": "receipt"
+      },
+      {
+        "id": "D",
+        "text": "refund"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "reminder 是「提醒通知」，由 remind（提醒）＋ -er 而來；長得很像的 remainder 是「剩下的部分」。a friendly reminder 是公告常見的開頭。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "reminder",
+    "vocabularyZh": "提醒",
+    "hint": "這則公告的目的，是要大家別忘了在月底前換停車證。",
+    "zone": 1,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z1-expense",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Employees may claim a client dinner as a business ____ only if the client actually attended.",
+    "options": [
+      {
+        "id": "A",
+        "text": "expense"
+      },
+      {
+        "id": "B",
+        "text": "expansion"
+      },
+      {
+        "id": "C",
+        "text": "expertise"
+      },
+      {
+        "id": "D",
+        "text": "experiment"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "expense 是「費用、開銷」。business expense 就是因公產生、可以申請報銷的花費。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "expense",
+    "vocabularyZh": "費用、開銷",
+    "hint": "可以向公司申請、跟「花費」有關的名詞。注意 claim … as a business ___。",
+    "zone": 1,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z1-receipt",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Please keep the original ____ for every purchase; photocopies will not be accepted for reimbursement.",
+    "options": [
+      {
+        "id": "A",
+        "text": "recipe"
+      },
+      {
+        "id": "B",
+        "text": "receipt"
+      },
+      {
+        "id": "C",
+        "text": "reception"
+      },
+      {
+        "id": "D",
+        "text": "recipient"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "receipt 是「收據」，p 不發音。recipe 是食譜，recipient 是收件人。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "receipt",
+    "vocabularyZh": "收據",
+    "hint": "買完東西後店員交給你、證明你付過錢的那張紙。",
+    "zone": 1,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z1-refund",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "If the item arrives damaged, you can return it within 14 days for a full ____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "refund"
+      },
+      {
+        "id": "B",
+        "text": "refill"
+      },
+      {
+        "id": "C",
+        "text": "reform"
+      },
+      {
+        "id": "D",
+        "text": "remark"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "refund 是「退款」。full refund 就是全額退款。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "refund",
+    "vocabularyZh": "退款",
+    "hint": "東西退回去，付出去的錢也「回到」你手上。",
+    "zone": 1,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z1-audit",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "An external accounting firm will conduct an ____ of our financial records next month.",
+    "options": [
+      {
+        "id": "A",
+        "text": "audience"
+      },
+      {
+        "id": "B",
+        "text": "audit"
+      },
+      {
+        "id": "C",
+        "text": "audition"
+      },
+      {
+        "id": "D",
+        "text": "author"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "audit 是「稽核、查帳」。conduct an audit 是固定搭配。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "audit",
+    "vocabularyZh": "稽核、查帳",
+    "hint": "外部會計師事務所來「檢查帳目」。跟聽眾、試鏡都無關。",
+    "zone": 1,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z1-extension",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Would it be possible to request a two-day ____ on the report deadline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "expansion"
+      },
+      {
+        "id": "B",
+        "text": "extension"
+      },
+      {
+        "id": "C",
+        "text": "exception"
+      },
+      {
+        "id": "D",
+        "text": "expression"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "extension 是「延期、展延」。request an extension 是請求寬限的禮貌說法。記法：ex-（向外）＋ tend（伸展）；expansion 是規模變大。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "extension",
+    "vocabularyZh": "延長、展期",
+    "hint": "你想把交報告的期限「往後延」兩天，不是把規模變大。",
+    "zone": 1,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "你來不及在週五前交出報告，要寫信請主管多給兩天。哪個字最適合？"
+  },
+  {
+    "id": "quest:z1-estimate",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Based on the floor plan, our rough ____ for the project is about $12,000.",
+    "options": [
+      {
+        "id": "A",
+        "text": "estimate"
+      },
+      {
+        "id": "B",
+        "text": "establish"
+      },
+      {
+        "id": "C",
+        "text": "esteem"
+      },
+      {
+        "id": "D",
+        "text": "estate"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "estimate 當名詞是「估價、估計」。rough estimate 是粗估；正式報價常用 quote。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "estimate",
+    "vocabularyZh": "估價、估計",
+    "hint": "rough ___：還沒正式報價前，先給的「大概數字」。",
+    "zone": 1,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "客戶想知道辦公室重新裝潢大概要花多少錢，請你先回信給一個粗估金額。哪個字最適合？"
+  },
+  {
+    "id": "quest:z1-overdue",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "This is a courtesy reminder that invoice #2047 is now two weeks ____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "overdue"
+      },
+      {
+        "id": "B",
+        "text": "overall"
+      },
+      {
+        "id": "C",
+        "text": "overtime"
+      },
+      {
+        "id": "D",
+        "text": "overseas"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "overdue 是「逾期未付的」。two weeks overdue 就是逾期兩週。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "overdue",
+    "vocabularyZh": "逾期未付的",
+    "hint": "已經「超過付款日」，錢還沒付。",
+    "zone": 1,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "有一張請款單已經過了付款期限，你要寫信禮貌地提醒客戶。哪個字最適合？"
+  },
+  {
+    "id": "quest:z1-affect",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The new overtime policy will not ____ employees who work part-time.",
+    "options": [
+      {
+        "id": "A",
+        "text": "effect"
+      },
+      {
+        "id": "B",
+        "text": "affect"
+      },
+      {
+        "id": "C",
+        "text": "effort"
+      },
+      {
+        "id": "D",
+        "text": "afford"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "affect 是動詞「影響」；effect 通常是名詞「效果」，例如 have an effect on。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "affect",
+    "vocabularyZh": "影響（動詞）",
+    "hint": "這格在 will not 後面，需要動詞。口訣：A 開頭是 Action（動作）。",
+    "zone": 1,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z1-lend",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Could you ____ me your laptop charger until the afternoon meeting ends?",
+    "options": [
+      {
+        "id": "A",
+        "text": "rent"
+      },
+      {
+        "id": "B",
+        "text": "owe"
+      },
+      {
+        "id": "C",
+        "text": "borrow"
+      },
+      {
+        "id": "D",
+        "text": "lend"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "lend 是「借出」（lend me＋東西）；borrow 是「借入」（borrow＋東西＋from you）。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "lend",
+    "vocabularyZh": "借出",
+    "hint": "東西是從「你」流向「我」。借出去和借進來是不同的字。",
+    "zone": 1,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z1-compliment",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The client paid our design team a ____ on the clarity of the presentation slides.",
+    "options": [
+      {
+        "id": "A",
+        "text": "complement"
+      },
+      {
+        "id": "B",
+        "text": "compliment"
+      },
+      {
+        "id": "C",
+        "text": "compartment"
+      },
+      {
+        "id": "D",
+        "text": "commitment"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "compliment 是「稱讚」，pay someone a compliment；complement 是「補足、相輔相成」。記法：有 i 的那個是 I like it！（我稱讚你）"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "compliment",
+    "vocabularyZh": "稱讚",
+    "hint": "客戶對簡報很滿意，是在「稱讚」你們，不是在「補足」什麼。",
+    "zone": 1,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z1-raise",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The landlord has decided to ____ the office rent by five percent starting in January.",
+    "options": [
+      {
+        "id": "A",
+        "text": "raise"
+      },
+      {
+        "id": "B",
+        "text": "rise"
+      },
+      {
+        "id": "C",
+        "text": "arise"
+      },
+      {
+        "id": "D",
+        "text": "arouse"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "raise 是及物動詞（raise＋東西）；rise 是自己上升，例如 Prices rise。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "raise",
+    "vocabularyZh": "調高（及物）",
+    "hint": "空格後面有受詞 the office rent。哪一個字後面「需要」接東西？",
+    "zone": 1,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z1-principal",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Cost reduction was the ____ reason for moving the factory overseas.",
+    "options": [
+      {
+        "id": "A",
+        "text": "principle"
+      },
+      {
+        "id": "B",
+        "text": "practical"
+      },
+      {
+        "id": "C",
+        "text": "principal"
+      },
+      {
+        "id": "D",
+        "text": "particular"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "principal 是「主要的」；principle 是名詞「原則」。the principal reason 是主要原因。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "principal",
+    "vocabularyZh": "主要的",
+    "hint": "這格修飾 reason，需要形容詞「主要的」。另一個長得像的字只能當名詞。",
+    "zone": 1,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z1-personnel",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Please contact the ____ department if you have questions about your employment contract.",
+    "options": [
+      {
+        "id": "A",
+        "text": "personal"
+      },
+      {
+        "id": "B",
+        "text": "personable"
+      },
+      {
+        "id": "C",
+        "text": "personnel"
+      },
+      {
+        "id": "D",
+        "text": "personality"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "personnel 是「人事、員工」；personal 是「個人的」。personnel department 就是人事部。記法：兩個 n、重音在最後。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "personnel",
+    "vocabularyZh": "人事、全體員工",
+    "hint": "處理僱用合約的部門，這個字指的是「一群員工」，不是「個人的」。",
+    "zone": 1,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z2-postpone",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Due to the director's absence, the budget meeting has been ____ until next Tuesday.",
+    "options": [
+      {
+        "id": "A",
+        "text": "postponed"
+      },
+      {
+        "id": "B",
+        "text": "proposed"
+      },
+      {
+        "id": "C",
+        "text": "promoted"
+      },
+      {
+        "id": "D",
+        "text": "possessed"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "postpone 是「延期」。常見搭配 postpone … until＋新的時間。記法：post-（之後）＋ pone（放），把事情往後放。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "postpone",
+    "vocabularyZh": "延期",
+    "hint": "主管不在，會議改到下週二才開。注意句中的 until。",
+    "zone": 2,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z2-attendee",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Each ____ will receive a name badge and a conference program at the registration desk.",
+    "options": [
+      {
+        "id": "A",
+        "text": "attendance"
+      },
+      {
+        "id": "B",
+        "text": "attendant"
+      },
+      {
+        "id": "C",
+        "text": "attendee"
+      },
+      {
+        "id": "D",
+        "text": "attention"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "attendee 是「出席者」。attendance 是出席這件事，attendant 是服務人員。記法：字尾 -ee 指「人」，像 employee、interviewee。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "attendee",
+    "vocabularyZh": "出席者",
+    "hint": "在報到台領名牌和議程的，是來參加會議的人，不是現場的工作人員。",
+    "zone": 2,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z2-agenda",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Please review the attached ____ before the meeting so that we can cover every item on time.",
+    "options": [
+      {
+        "id": "A",
+        "text": "agency"
+      },
+      {
+        "id": "B",
+        "text": "agreement"
+      },
+      {
+        "id": "C",
+        "text": "appendix"
+      },
+      {
+        "id": "D",
+        "text": "agenda"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "agenda 是「議程」。item on the agenda 就是議程上的討論事項。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "agenda",
+    "vocabularyZh": "議程",
+    "hint": "開會前發的那張清單，寫著今天要討論哪幾個 item。",
+    "zone": 2,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z2-reschedule",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The client asked us to ____ the product demo from Tuesday to Thursday afternoon.",
+    "options": [
+      {
+        "id": "A",
+        "text": "reschedule"
+      },
+      {
+        "id": "B",
+        "text": "reserve"
+      },
+      {
+        "id": "C",
+        "text": "resume"
+      },
+      {
+        "id": "D",
+        "text": "resolve"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "reschedule 是「重新安排時間」。和 postpone 不同，它不一定是延後，也可能提前。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "reschedule",
+    "vocabularyZh": "重新安排時間",
+    "hint": "不是取消，而是「換一個新的時間」再排一次。",
+    "zone": 2,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z2-venue",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The annual sales conference has a new ____ this year: the Grand Harbor Hotel in Kaohsiung.",
+    "options": [
+      {
+        "id": "A",
+        "text": "venue"
+      },
+      {
+        "id": "B",
+        "text": "value"
+      },
+      {
+        "id": "C",
+        "text": "venture"
+      },
+      {
+        "id": "D",
+        "text": "version"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "venue 是「（活動的）場地、地點」。conference venue 就是會議場地。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "venue",
+    "vocabularyZh": "場地、地點",
+    "hint": "冒號後面接一間飯店的名字：活動「舉辦的地方」。",
+    "zone": 2,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z2-minutes",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Ms. Lin will take the ____ during the meeting and email them to everyone afterward.",
+    "options": [
+      {
+        "id": "A",
+        "text": "minutes"
+      },
+      {
+        "id": "B",
+        "text": "moments"
+      },
+      {
+        "id": "C",
+        "text": "memos"
+      },
+      {
+        "id": "D",
+        "text": "margins"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "minutes 在會議情境是「會議紀錄」。take the minutes 就是做會議紀錄。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "minutes",
+    "vocabularyZh": "會議紀錄",
+    "hint": "開會時有人負責「做紀錄」。這個字也可以指時間單位。",
+    "zone": 2,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z2-adjourn",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Since every item on the agenda had been covered, the chair ____ the meeting at 4 p.m.",
+    "options": [
+      {
+        "id": "A",
+        "text": "adjourned"
+      },
+      {
+        "id": "B",
+        "text": "adjusted"
+      },
+      {
+        "id": "C",
+        "text": "adopted"
+      },
+      {
+        "id": "D",
+        "text": "admitted"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "adjourn 是「（會議）休會、散會」。adjust 是調整，admit 是承認。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "adjourn",
+    "vocabularyZh": "休會、散會",
+    "hint": "議程都討論完了，主席宣布會議「結束」。",
+    "zone": 2,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z2-summarize",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Could you ____ the main points of yesterday's discussion in a short email?",
+    "options": [
+      {
+        "id": "A",
+        "text": "summarize"
+      },
+      {
+        "id": "B",
+        "text": "sympathize"
+      },
+      {
+        "id": "C",
+        "text": "specialize"
+      },
+      {
+        "id": "D",
+        "text": "subsidize"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "summarize 是「總結、摘要」。summarize the main points 是常見搭配。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "summarize",
+    "vocabularyZh": "總結、摘要",
+    "hint": "把很長的討論「濃縮成重點」。和 summary 同源。",
+    "zone": 2,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z2-facilitate",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "An outside consultant was hired to ____ the planning workshop and keep the discussion on track.",
+    "options": [
+      {
+        "id": "A",
+        "text": "facilitate"
+      },
+      {
+        "id": "B",
+        "text": "fabricate"
+      },
+      {
+        "id": "C",
+        "text": "fascinate"
+      },
+      {
+        "id": "D",
+        "text": "falsify"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "facilitate 是「促進、讓事情更順利」。facilitator 就是引導討論的主持人。記法：字根 facil- 和 facile（容易的）同源。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "facilitate",
+    "vocabularyZh": "促進、主持（討論）",
+    "hint": "外部顧問負責主持工作坊，讓討論「順利進行」、不離題。",
+    "zone": 2,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z2-conference",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Registration for the three-day international marketing ____ closes on May 10.",
+    "options": [
+      {
+        "id": "A",
+        "text": "conference"
+      },
+      {
+        "id": "B",
+        "text": "confidence"
+      },
+      {
+        "id": "C",
+        "text": "consequence"
+      },
+      {
+        "id": "D",
+        "text": "convenience"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "conference 是「研討會、大型會議」。confidence 是信心，convenience 是方便。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "conference",
+    "vocabularyZh": "研討會、大型會議",
+    "hint": "三天的國際行銷「大型會議」，需要先報名。",
+    "zone": 2,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z2-punctual",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Participants are asked to be ____ because the training session will start exactly at 9 a.m.",
+    "options": [
+      {
+        "id": "A",
+        "text": "punctual"
+      },
+      {
+        "id": "B",
+        "text": "practical"
+      },
+      {
+        "id": "C",
+        "text": "potential"
+      },
+      {
+        "id": "D",
+        "text": "partial"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "punctual 是「準時的」。be punctual 就是要準時到。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "punctual",
+    "vocabularyZh": "準時的",
+    "hint": "活動九點整開始，所以請大家「不要遲到」。",
+    "zone": 2,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z2-available",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "I am ____ on Wednesday afternoon if that works for your schedule.",
+    "options": [
+      {
+        "id": "A",
+        "text": "avoidable"
+      },
+      {
+        "id": "B",
+        "text": "valuable"
+      },
+      {
+        "id": "C",
+        "text": "available"
+      },
+      {
+        "id": "D",
+        "text": "variable"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "available 用在人身上是「有空」，用在東西上是「有貨、可取得」。記法：字根 avail 是「可用」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "available",
+    "vocabularyZh": "有空的",
+    "hint": "主管問你哪個時段可以開會，你想說「我那個時段有空」。",
+    "zone": 2,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "主管傳訊息問你下週哪個時段可以開專案會議。你要回覆，哪個字最適合？"
+  },
+  {
+    "id": "quest:z2-confirm",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "I am writing to ____ your appointment at 10 a.m. next Monday.",
+    "options": [
+      {
+        "id": "A",
+        "text": "conform"
+      },
+      {
+        "id": "B",
+        "text": "confine"
+      },
+      {
+        "id": "C",
+        "text": "consult"
+      },
+      {
+        "id": "D",
+        "text": "confirm"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "confirm 是「確認」。conform 是「遵守、符合」，只差一個字母別選錯。記法：firm 是「穩固」，confirm 就是把約好的事變得更確定。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "confirm",
+    "vocabularyZh": "確認",
+    "hint": "客戶已經約好時間，你要回覆對方「沒問題，就這樣定了」。",
+    "zone": 2,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "客戶來信預約下週一早上拜訪。你要回信告訴對方時間沒問題，哪個字最適合？"
+  },
+  {
+    "id": "quest:z2-clarify",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Could you please ____ which conference room we will be using this afternoon?",
+    "options": [
+      {
+        "id": "A",
+        "text": "clarify"
+      },
+      {
+        "id": "B",
+        "text": "classify"
+      },
+      {
+        "id": "C",
+        "text": "qualify"
+      },
+      {
+        "id": "D",
+        "text": "certify"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "clarify 是「釐清、說明清楚」。Could you clarify …? 是禮貌請對方說明的句型。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "clarify",
+    "vocabularyZh": "釐清、說明清楚",
+    "hint": "你想請對方「說清楚」。和 clear（清楚的）同源。",
+    "zone": 2,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "主管的會議通知只寫了「下午開會」，沒寫在哪間會議室。你要回信問清楚，哪個字最適合？"
+  },
+  {
+    "id": "quest:z2-proceed",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "After the short break, we will ____ with the second half of the presentation.",
+    "options": [
+      {
+        "id": "A",
+        "text": "precede"
+      },
+      {
+        "id": "B",
+        "text": "proceed"
+      },
+      {
+        "id": "C",
+        "text": "process"
+      },
+      {
+        "id": "D",
+        "text": "produce"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "proceed (with) 是「繼續進行」；precede 是「在…之前發生」，例如 A lunch will precede the meeting。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "proceed",
+    "vocabularyZh": "繼續進行",
+    "hint": "後面接 with：休息完「繼續進行」。長得很像的另一個字是「在…之前」。",
+    "zone": 2,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z2-adopt",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The committee voted to ____ the new travel policy, which will replace the old rules next quarter.",
+    "options": [
+      {
+        "id": "A",
+        "text": "adapt"
+      },
+      {
+        "id": "B",
+        "text": "adopt"
+      },
+      {
+        "id": "C",
+        "text": "adept"
+      },
+      {
+        "id": "D",
+        "text": "adore"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "adopt 是「採用、採納」；adapt 是「改編、適應」，例如 adapt to a new schedule。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "adopt",
+    "vocabularyZh": "採用、採納",
+    "hint": "委員會投票決定「採用」一項政策。只差一個母音的那個字是「調整、適應」。",
+    "zone": 2,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z2-ensure",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Please test the projector before the meeting to ____ that everything works properly.",
+    "options": [
+      {
+        "id": "A",
+        "text": "ensure"
+      },
+      {
+        "id": "B",
+        "text": "enlarge"
+      },
+      {
+        "id": "C",
+        "text": "endure"
+      },
+      {
+        "id": "D",
+        "text": "unsure"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "ensure 是「確保」；enlarge 是「放大」，endure 是「忍受」。另一個常考的 insure 是「投保」，別混淆。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "ensure",
+    "vocabularyZh": "確保",
+    "hint": "後面接 that 子句，意思是「確保」某件事一定會發生。",
+    "zone": 2,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z2-stationery",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Pens, notepads, and other ____ for the workshop are stored in the cabinet next to the meeting room.",
+    "options": [
+      {
+        "id": "A",
+        "text": "stationary"
+      },
+      {
+        "id": "B",
+        "text": "stationery"
+      },
+      {
+        "id": "C",
+        "text": "station"
+      },
+      {
+        "id": "D",
+        "text": "statement"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "stationery 是「文具」；stationary 是形容詞「靜止不動的」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "stationery",
+    "vocabularyZh": "文具",
+    "hint": "前面有 other，這格需要名詞「文具」；長得像的那個字是形容詞「靜止的」。",
+    "zone": 2,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z2-accept",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "We are pleased to ____ your invitation to speak at the annual conference.",
+    "options": [
+      {
+        "id": "A",
+        "text": "except"
+      },
+      {
+        "id": "B",
+        "text": "accept"
+      },
+      {
+        "id": "C",
+        "text": "expect"
+      },
+      {
+        "id": "D",
+        "text": "access"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "accept 是動詞「接受」；except 是介系詞「除了」，例如 everyone except Tom。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "accept",
+    "vocabularyZh": "接受",
+    "hint": "收到演講邀請，很高興地「答應」。長得像的另一個字是「除了…之外」。",
+    "zone": 2,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z2-quite",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The meeting room on the fifth floor is ____ small, so it can only hold six people.",
+    "options": [
+      {
+        "id": "A",
+        "text": "quiet"
+      },
+      {
+        "id": "B",
+        "text": "quite"
+      },
+      {
+        "id": "C",
+        "text": "quit"
+      },
+      {
+        "id": "D",
+        "text": "quote"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "quite 是副詞「相當、頗」；quiet 是形容詞「安靜的」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "quite",
+    "vocabularyZh": "相當、頗",
+    "hint": "修飾後面的 small，表示「頗為」小。另一個字是「安靜的」。",
+    "zone": 2,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z3-candidate",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "We are pleased to inform you that you are one of three ____ selected for the final interview.",
+    "options": [
+      {
+        "id": "A",
+        "text": "colleagues"
+      },
+      {
+        "id": "B",
+        "text": "consumers"
+      },
+      {
+        "id": "C",
+        "text": "candidates"
+      },
+      {
+        "id": "D",
+        "text": "contractors"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": [
+      "candidate 是「應徵者」。錄取之後才會變成 colleague（同事）。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "candidate",
+    "vocabularyZh": "應徵者、候選人",
+    "hint": "進入最後面試、還在被挑選、尚未錄取的人叫什麼？",
+    "zone": 3,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z3-recruit",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "We are planning to ____ ten new engineers to support the expansion of our Taichung office.",
+    "options": [
+      {
+        "id": "A",
+        "text": "recruit"
+      },
+      {
+        "id": "B",
+        "text": "recover"
+      },
+      {
+        "id": "C",
+        "text": "reduce"
+      },
+      {
+        "id": "D",
+        "text": "retire"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "recruit 是「招募（新員工）」。recruitment 是名詞「招聘」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "recruit",
+    "vocabularyZh": "招募",
+    "hint": "公司擴編，需要「找新人進來」。",
+    "zone": 3,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z3-qualified",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Only ____ applicants with at least three years of experience will be invited for an interview.",
+    "options": [
+      {
+        "id": "A",
+        "text": "qualified"
+      },
+      {
+        "id": "B",
+        "text": "quantified"
+      },
+      {
+        "id": "C",
+        "text": "quarterly"
+      },
+      {
+        "id": "D",
+        "text": "questioned"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "qualified 是「有資格的、合格的」。qualified applicants 就是符合條件的應徵者。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "qualified",
+    "vocabularyZh": "有資格的、合格的",
+    "hint": "有三年以上經驗、「符合條件」的應徵者。",
+    "zone": 3,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z3-promote",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Mr. Huang was ____ to sales manager after five years of excellent performance.",
+    "options": [
+      {
+        "id": "A",
+        "text": "promoted"
+      },
+      {
+        "id": "B",
+        "text": "prompted"
+      },
+      {
+        "id": "C",
+        "text": "protected"
+      },
+      {
+        "id": "D",
+        "text": "provided"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "be promoted to＋職位 是「被升職為…」。promotion 是名詞「升遷」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "promote",
+    "vocabularyZh": "升職",
+    "hint": "表現好了五年，職位「往上升」。注意後面接 to＋職稱。",
+    "zone": 3,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z3-resign",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Ms. Chen has decided to ____ from her position at the end of the month to start her own business.",
+    "options": [
+      {
+        "id": "A",
+        "text": "resign"
+      },
+      {
+        "id": "B",
+        "text": "reside"
+      },
+      {
+        "id": "C",
+        "text": "resist"
+      },
+      {
+        "id": "D",
+        "text": "restore"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "resign (from) 是「辭職」。resignation 是名詞「辭呈」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "resign",
+    "vocabularyZh": "辭職",
+    "hint": "後面接 from her position：要「離開」這個職位去創業。",
+    "zone": 3,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z3-orientation",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "All new employees must attend a half-day ____ session on their first day.",
+    "options": [
+      {
+        "id": "A",
+        "text": "orientation"
+      },
+      {
+        "id": "B",
+        "text": "organization"
+      },
+      {
+        "id": "C",
+        "text": "obligation"
+      },
+      {
+        "id": "D",
+        "text": "occupation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "orientation 是「新人訓練、說明會」。orientation session 是入職時的介紹課程。記法：orient 是「定方向」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "orientation",
+    "vocabularyZh": "新人訓練、說明會",
+    "hint": "新人第一天參加的課程，幫你「認識環境、找到方向」。",
+    "zone": 3,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z3-payroll",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Salaries are processed through the company's ____ system on the last working day of each month.",
+    "options": [
+      {
+        "id": "A",
+        "text": "payroll"
+      },
+      {
+        "id": "B",
+        "text": "payload"
+      },
+      {
+        "id": "C",
+        "text": "payoff"
+      },
+      {
+        "id": "D",
+        "text": "pavement"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "payroll 是「薪資名冊、薪資作業」。payroll system 就是薪資系統。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "payroll",
+    "vocabularyZh": "薪資名冊、薪資作業",
+    "hint": "公司每個月「發薪水」用的名冊與作業。",
+    "zone": 3,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z3-evaluate",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Managers will ____ each team member's performance during the annual review in December.",
+    "options": [
+      {
+        "id": "A",
+        "text": "evaluate"
+      },
+      {
+        "id": "B",
+        "text": "evacuate"
+      },
+      {
+        "id": "C",
+        "text": "evaporate"
+      },
+      {
+        "id": "D",
+        "text": "elevate"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "evaluate 是「評估」。performance evaluation 是績效考核。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "evaluate",
+    "vocabularyZh": "評估",
+    "hint": "年度考核時，主管要「打分數」看每個人的表現。",
+    "zone": 3,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z3-vacancy",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "There is currently a ____ in the accounting team, and we hope to fill it by next month.",
+    "options": [
+      {
+        "id": "A",
+        "text": "vacancy"
+      },
+      {
+        "id": "B",
+        "text": "vacation"
+      },
+      {
+        "id": "C",
+        "text": "vaccine"
+      },
+      {
+        "id": "D",
+        "text": "variety"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "vacancy 是「職缺、空缺」。fill a vacancy 就是補上職缺；vacation 是假期。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "vacancy",
+    "vocabularyZh": "職缺、空缺",
+    "hint": "後面說「希望下個月補上」：有一個「空出來的位子」。",
+    "zone": 3,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z3-mentor",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Each new hire will be paired with an experienced ____ who can answer questions about daily work.",
+    "options": [
+      {
+        "id": "A",
+        "text": "mentor"
+      },
+      {
+        "id": "B",
+        "text": "monitor"
+      },
+      {
+        "id": "C",
+        "text": "mentee"
+      },
+      {
+        "id": "D",
+        "text": "motor"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "mentor 是「導師、指導者」。公司常見的 mentor program 就是導師制度。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "mentor",
+    "vocabularyZh": "導師、指導者",
+    "hint": "帶新人、分享經驗的「資深前輩」。",
+    "zone": 3,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z3-overtime",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Employees who work ____ on weekends will receive one and a half times their regular pay.",
+    "options": [
+      {
+        "id": "A",
+        "text": "overtime"
+      },
+      {
+        "id": "B",
+        "text": "overview"
+      },
+      {
+        "id": "C",
+        "text": "overlap"
+      },
+      {
+        "id": "D",
+        "text": "overhead"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "overtime 是「加班」。work overtime 就是加班，overtime pay 是加班費。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "overtime",
+    "vocabularyZh": "加班",
+    "hint": "週末「超過正常工時」的工作，薪水會多給。",
+    "zone": 3,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z3-strength",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "My greatest ____ is that I stay calm and organized under pressure.",
+    "options": [
+      {
+        "id": "A",
+        "text": "strength"
+      },
+      {
+        "id": "B",
+        "text": "strategy"
+      },
+      {
+        "id": "C",
+        "text": "structure"
+      },
+      {
+        "id": "D",
+        "text": "stretch"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "strength 是「優點、長處」，相對的 weakness 是缺點。What is your greatest strength? 是面試常見題。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "strength",
+    "vocabularyZh": "優點、長處",
+    "hint": "面試官問的是你的「強項」。和 strong 同源。",
+    "zone": 3,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "面試官問：「你最大的優點是什麼？」你要用英文回答。哪個字最適合？"
+  },
+  {
+    "id": "quest:z3-background",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "I have a ____ in marketing, and I completed an internship at a design agency.",
+    "options": [
+      {
+        "id": "A",
+        "text": "background"
+      },
+      {
+        "id": "B",
+        "text": "backlog"
+      },
+      {
+        "id": "C",
+        "text": "backup"
+      },
+      {
+        "id": "D",
+        "text": "backbone"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "background 是「背景、學經歷」。have a background in＋領域 是自我介紹常用說法。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "background",
+    "vocabularyZh": "背景、學經歷",
+    "hint": "你在某個領域的「學經歷」。",
+    "zone": 3,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "面試官請你簡單介紹自己。你想說「我有行銷背景」，哪個字最適合？"
+  },
+  {
+    "id": "quest:z3-flexible",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "I am ____ about working hours and can start as early as next Monday.",
+    "options": [
+      {
+        "id": "A",
+        "text": "flexible"
+      },
+      {
+        "id": "B",
+        "text": "feasible"
+      },
+      {
+        "id": "C",
+        "text": "fragile"
+      },
+      {
+        "id": "D",
+        "text": "familiar"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "flexible 是「有彈性的、可變通的」。be flexible about … 表示在某方面可以配合。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "flexible",
+    "vocabularyZh": "有彈性的",
+    "hint": "可以「隨情況調整」，不死板。",
+    "zone": 3,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "面試官問你能不能配合不同的上班時間。你想表示「我可以彈性配合」，哪個字最適合？"
+  },
+  {
+    "id": "quest:z3-advice",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The HR manager gave me some useful ____ on how to prepare for the interview.",
+    "options": [
+      {
+        "id": "A",
+        "text": "advise"
+      },
+      {
+        "id": "B",
+        "text": "advice"
+      },
+      {
+        "id": "C",
+        "text": "advance"
+      },
+      {
+        "id": "D",
+        "text": "adverse"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "advice 是名詞「建議」（不可數）；advise 是動詞「建議」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "advice",
+    "vocabularyZh": "建議（名詞）",
+    "hint": "前面有 some useful，這格需要「名詞」。兩個字只差 c 和 s。",
+    "zone": 3,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z3-lose",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "If you ____ your employee ID card, please report it to the security office immediately.",
+    "options": [
+      {
+        "id": "A",
+        "text": "loose"
+      },
+      {
+        "id": "B",
+        "text": "lose"
+      },
+      {
+        "id": "C",
+        "text": "loss"
+      },
+      {
+        "id": "D",
+        "text": "lease"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "lose 是動詞「遺失」；loose 是形容詞「鬆的」；loss 是名詞「損失」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "lose",
+    "vocabularyZh": "遺失",
+    "hint": "這格要動詞「弄丟」。多一個 o 的那個字是「鬆的」。",
+    "zone": 3,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z3-further",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "If you have any ____ questions about the job offer, please do not hesitate to contact me.",
+    "options": [
+      {
+        "id": "A",
+        "text": "farther"
+      },
+      {
+        "id": "B",
+        "text": "further"
+      },
+      {
+        "id": "C",
+        "text": "father"
+      },
+      {
+        "id": "D",
+        "text": "feather"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "further 表示「進一步的、更多的」；farther 多用在實際距離，例如 walk farther。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "further",
+    "vocabularyZh": "進一步的",
+    "hint": "不是實際「距離」比較遠，而是「其他、更多的」問題。",
+    "zone": 3,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z3-counseling",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The company provides free career ____ for employees who want to change departments.",
+    "options": [
+      {
+        "id": "A",
+        "text": "council"
+      },
+      {
+        "id": "B",
+        "text": "counseling"
+      },
+      {
+        "id": "C",
+        "text": "consoling"
+      },
+      {
+        "id": "D",
+        "text": "concealing"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "counseling 是「諮商、輔導」，career counseling 就是職涯諮詢；council 是「議會、委員會」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "counseling",
+    "vocabularyZh": "諮商、輔導",
+    "hint": "公司提供的「職涯諮詢」服務。長得像的另一個字是「議會、委員會」。",
+    "zone": 3,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z3-prospective",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The HR team will give ____ employees a tour of the office before their final interview.",
+    "options": [
+      {
+        "id": "A",
+        "text": "perspective"
+      },
+      {
+        "id": "B",
+        "text": "prospective"
+      },
+      {
+        "id": "C",
+        "text": "progressive"
+      },
+      {
+        "id": "D",
+        "text": "protective"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "prospective 是「預期的、可能成為的」，prospective employees 是準員工；perspective 是名詞「觀點」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "prospective",
+    "vocabularyZh": "未來可能成為的",
+    "hint": "還在面試、「將來可能成為」員工的人。另一個字是「觀點」。",
+    "zone": 3,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z3-assistance",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "If you need ____ completing the onboarding forms, please ask the front desk.",
+    "options": [
+      {
+        "id": "A",
+        "text": "assistants"
+      },
+      {
+        "id": "B",
+        "text": "assistance"
+      },
+      {
+        "id": "C",
+        "text": "assignment"
+      },
+      {
+        "id": "D",
+        "text": "assurance"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "assistance 是「協助」（不可數）；assistants 是 assistant（助理）的複數。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "assistance",
+    "vocabularyZh": "協助",
+    "hint": "需要的是「幫忙」這件事，不是「助理們」。兩個字發音幾乎一樣。",
+    "zone": 3,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z4-negotiate",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Our purchasing manager will meet the supplier next week to ____ a lower price for bulk orders.",
+    "options": [
+      {
+        "id": "A",
+        "text": "navigate"
+      },
+      {
+        "id": "B",
+        "text": "negotiate"
+      },
+      {
+        "id": "C",
+        "text": "nominate"
+      },
+      {
+        "id": "D",
+        "text": "notify"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "negotiate 是「協商」。negotiate a price / a contract 都是多益常見搭配。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "negotiate",
+    "vocabularyZh": "協商、談判",
+    "hint": "雙方坐下來「談條件」，談到彼此都能接受的價格。",
+    "zone": 4,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z4-warranty",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "All laptops purchased this month come with a two-year ____ covering parts and repairs.",
+    "options": [
+      {
+        "id": "A",
+        "text": "warranty"
+      },
+      {
+        "id": "B",
+        "text": "warning"
+      },
+      {
+        "id": "C",
+        "text": "warehouse"
+      },
+      {
+        "id": "D",
+        "text": "withdrawal"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "warranty 是「保固」。two-year warranty 就是兩年保固。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "warranty",
+    "vocabularyZh": "保固",
+    "hint": "買電子產品時，壞掉可以免費維修的那份保障。",
+    "zone": 4,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z4-shipment",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "We apologize for the delay; your ____ is expected to arrive at the warehouse by Thursday.",
+    "options": [
+      {
+        "id": "A",
+        "text": "statement"
+      },
+      {
+        "id": "B",
+        "text": "shipment"
+      },
+      {
+        "id": "C",
+        "text": "settlement"
+      },
+      {
+        "id": "D",
+        "text": "supplement"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "shipment 是「貨件」。ship（運送）加上 -ment 變成名詞。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "shipment",
+    "vocabularyZh": "出貨、貨件",
+    "hint": "會「抵達倉庫」、而且因為延誤要道歉的，是什麼東西？",
+    "zone": 4,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z4-discount",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Members can enjoy a 15 percent ____ on all products during the anniversary sale.",
+    "options": [
+      {
+        "id": "A",
+        "text": "discount"
+      },
+      {
+        "id": "B",
+        "text": "discover"
+      },
+      {
+        "id": "C",
+        "text": "discard"
+      },
+      {
+        "id": "D",
+        "text": "disclose"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "discount 是「折扣」。a 15 percent discount on … 是常見說法。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "discount",
+    "vocabularyZh": "折扣",
+    "hint": "週年慶期間，會員買東西可以「少付一些錢」。",
+    "zone": 4,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z4-inquiry",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Thank you for your ____ about our catering services; a price list is attached.",
+    "options": [
+      {
+        "id": "A",
+        "text": "inquiry"
+      },
+      {
+        "id": "B",
+        "text": "injury"
+      },
+      {
+        "id": "C",
+        "text": "industry"
+      },
+      {
+        "id": "D",
+        "text": "interview"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "inquiry 是「詢問」。Thank you for your inquiry 是回覆客戶詢問的標準開頭。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "inquiry",
+    "vocabularyZh": "詢問",
+    "hint": "客戶寫信來「問問題」，你回信先道謝。",
+    "zone": 4,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z4-survey",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Please take five minutes to complete our customer satisfaction ____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "survey"
+      },
+      {
+        "id": "B",
+        "text": "surgery"
+      },
+      {
+        "id": "C",
+        "text": "surface"
+      },
+      {
+        "id": "D",
+        "text": "surplus"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "survey 是「問卷、調查」。customer satisfaction survey 是顧客滿意度調查。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "survey",
+    "vocabularyZh": "問卷、調查",
+    "hint": "花五分鐘「填答」的那份東西。",
+    "zone": 4,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z4-launch",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The marketing team is preparing a social media campaign to ____ the new smartwatch in June.",
+    "options": [
+      {
+        "id": "A",
+        "text": "launch"
+      },
+      {
+        "id": "B",
+        "text": "lunch"
+      },
+      {
+        "id": "C",
+        "text": "laugh"
+      },
+      {
+        "id": "D",
+        "text": "lounge"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "launch 是「推出（新產品）」。product launch 是產品發表。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "launch",
+    "vocabularyZh": "推出（新產品）",
+    "hint": "新產品六月要「正式上市」。",
+    "zone": 4,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z4-competitor",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Our main ____ has just lowered its prices, so we need to review our pricing strategy.",
+    "options": [
+      {
+        "id": "A",
+        "text": "competitor"
+      },
+      {
+        "id": "B",
+        "text": "compartment"
+      },
+      {
+        "id": "C",
+        "text": "completion"
+      },
+      {
+        "id": "D",
+        "text": "composer"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "competitor 是「競爭對手」。competition 是名詞「競爭」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "competitor",
+    "vocabularyZh": "競爭對手",
+    "hint": "也在賣類似產品、跟我們「搶客人」的公司。",
+    "zone": 4,
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "id": "quest:z4-brochure",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Free ____ describing our new product line are available at the front desk.",
+    "options": [
+      {
+        "id": "A",
+        "text": "brochures"
+      },
+      {
+        "id": "B",
+        "text": "branches"
+      },
+      {
+        "id": "C",
+        "text": "brokers"
+      },
+      {
+        "id": "D",
+        "text": "bruises"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "brochure 是「宣傳小冊子」。公司常把介紹產品的 brochure 放在櫃檯或展場讓客人拿。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "brochure",
+    "vocabularyZh": "宣傳小冊子",
+    "hint": "放在櫃檯、可以免費拿的「介紹手冊」。",
+    "zone": 4,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z4-feedback",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "We value your ____ and will use your comments to improve our online ordering system.",
+    "options": [
+      {
+        "id": "A",
+        "text": "feedback"
+      },
+      {
+        "id": "B",
+        "text": "feature"
+      },
+      {
+        "id": "C",
+        "text": "fee"
+      },
+      {
+        "id": "D",
+        "text": "fiction"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "feedback 是「回饋意見」（不可數）。We value your feedback 是常見客服用語。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "feedback",
+    "vocabularyZh": "回饋意見",
+    "hint": "顧客給的「意見」，可以拿來改善服務。",
+    "zone": 4,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z4-subscription",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Your annual ____ to Business Weekly will expire on March 31 unless you renew it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "subscription"
+      },
+      {
+        "id": "B",
+        "text": "prescription"
+      },
+      {
+        "id": "C",
+        "text": "description"
+      },
+      {
+        "id": "D",
+        "text": "subtraction"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "subscription 是「訂閱」。subscribe to 是動詞，renew a subscription 是續訂。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "subscription",
+    "vocabularyZh": "訂閱",
+    "hint": "雜誌「每期寄給你」的服務到期了，需要續訂（renew）。",
+    "zone": 4,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z4-apologize",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "We sincerely ____ for the inconvenience and will send a replacement immediately.",
+    "options": [
+      {
+        "id": "A",
+        "text": "apologize"
+      },
+      {
+        "id": "B",
+        "text": "appreciate"
+      },
+      {
+        "id": "C",
+        "text": "announce"
+      },
+      {
+        "id": "D",
+        "text": "approve"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "apologize for＋事情，是客訴回信的標準開場；appreciate 是「感謝」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "apologize",
+    "vocabularyZh": "道歉",
+    "hint": "客戶正在生氣。回信的第一步是感謝，還是說對不起？",
+    "zone": 4,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "客戶來信：「我們訂的投影機送到時鏡頭已經裂了，這讓人無法接受。」你要回信，哪個字最適合？"
+  },
+  {
+    "id": "quest:z4-appreciate",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "We truly ____ the time you took to share your suggestions with us.",
+    "options": [
+      {
+        "id": "A",
+        "text": "appreciate"
+      },
+      {
+        "id": "B",
+        "text": "apologize"
+      },
+      {
+        "id": "C",
+        "text": "appoint"
+      },
+      {
+        "id": "D",
+        "text": "appeal"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "appreciate＋事物 是「感謝」，例如 appreciate your help；thank 後面則接人。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "appreciate",
+    "vocabularyZh": "感謝、重視",
+    "hint": "對方花時間給建議，你要表達「謝意」。後面直接接 the time。",
+    "zone": 4,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "客戶填完問卷，還寫了很多改善建議。你要回信道謝，哪個字最適合？"
+  },
+  {
+    "id": "quest:z4-recommend",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Given your budget, I would ____ the Basic Plan, which includes all the essential features.",
+    "options": [
+      {
+        "id": "A",
+        "text": "recommend"
+      },
+      {
+        "id": "B",
+        "text": "recognize"
+      },
+      {
+        "id": "C",
+        "text": "recover"
+      },
+      {
+        "id": "D",
+        "text": "remind"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "recommend 是「推薦、建議」。I would recommend … 是給客戶建議時禮貌的說法。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "recommend",
+    "vocabularyZh": "推薦、建議",
+    "hint": "幫客戶挑方案，說出你覺得「最適合」的那個。",
+    "zone": 4,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "客戶問你：預算有限，哪個方案比較適合他們？你要給出建議，哪個字最適合？"
+  },
+  {
+    "id": "quest:z4-elicit",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The survey questions are designed to ____ honest opinions from customers.",
+    "options": [
+      {
+        "id": "A",
+        "text": "illicit"
+      },
+      {
+        "id": "B",
+        "text": "elicit"
+      },
+      {
+        "id": "C",
+        "text": "elect"
+      },
+      {
+        "id": "D",
+        "text": "eclipse"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "elicit 是動詞「引出、誘出（回應）」；illicit 是形容詞「非法的」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "elicit",
+    "vocabularyZh": "引出（回應）",
+    "hint": "問卷想「引導出」顧客的真實想法。長得像的另一個字是「非法的」。",
+    "zone": 4,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z4-access",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Premium members have ____ to exclusive discounts and early product releases.",
+    "options": [
+      {
+        "id": "A",
+        "text": "excess"
+      },
+      {
+        "id": "B",
+        "text": "access"
+      },
+      {
+        "id": "C",
+        "text": "assess"
+      },
+      {
+        "id": "D",
+        "text": "success"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "have access to … 是「可以使用、取得」；excess 是「過量」；assess 是「評估」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "access",
+    "vocabularyZh": "取得、使用（的權利）",
+    "hint": "後面接 to：會員「可以享有」專屬優惠。",
+    "zone": 4,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z4-economical",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Buying in bulk is the most ____ option for small restaurants that want to cut costs.",
+    "options": [
+      {
+        "id": "A",
+        "text": "economic"
+      },
+      {
+        "id": "B",
+        "text": "economical"
+      },
+      {
+        "id": "C",
+        "text": "economist"
+      },
+      {
+        "id": "D",
+        "text": "ecological"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "economical 是「節省的、划算的」；economic 是「經濟的」，例如 economic growth（經濟成長）。多益問「省錢的選擇」一律用 economical。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "economical",
+    "vocabularyZh": "節省的、划算的",
+    "hint": "想省錢的餐廳：最「省錢」的選擇。另一個字是「經濟（學）上的」。",
+    "zone": 4,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z4-respectively",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The new phone and the tablet will be released in May and August, ____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "respectfully"
+      },
+      {
+        "id": "B",
+        "text": "respectively"
+      },
+      {
+        "id": "C",
+        "text": "respectably"
+      },
+      {
+        "id": "D",
+        "text": "reportedly"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "respectively 是「分別地」，依前面提到的順序對應；respectfully 是「恭敬地」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "respectively",
+    "vocabularyZh": "分別地",
+    "hint": "手機、平板依序對應五月、八月：「各自」對應。",
+    "zone": 4,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z4-discreet",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Our sales staff are trained to be ____ when handling clients' personal information.",
+    "options": [
+      {
+        "id": "A",
+        "text": "discrete"
+      },
+      {
+        "id": "B",
+        "text": "discreet"
+      },
+      {
+        "id": "C",
+        "text": "distant"
+      },
+      {
+        "id": "D",
+        "text": "desperate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "discreet 是「謹慎的、低調的」；discrete 是「分離的、不連續的」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "discreet",
+    "vocabularyZh": "謹慎的、低調的",
+    "hint": "處理客戶個資要「小心、不張揚」。另一種拼法的意思是「分開的、個別的」。",
+    "zone": 4,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z4-sensitive",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Price-____ customers often compare several stores before making a purchase.",
+    "options": [
+      {
+        "id": "A",
+        "text": "sensible"
+      },
+      {
+        "id": "B",
+        "text": "sensitive"
+      },
+      {
+        "id": "C",
+        "text": "sensory"
+      },
+      {
+        "id": "D",
+        "text": "sentimental"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "sensitive 是「敏感的」，price-sensitive 就是對價格敏感；sensible 是「明智的、合理的」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "sensitive",
+    "vocabularyZh": "敏感的",
+    "hint": "對價格「很在意」的顧客，會先比價。",
+    "zone": 4,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z5-itinerary",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The travel agency will e-mail you a detailed ____ listing your flights and hotel reservations.",
+    "options": [
+      {
+        "id": "A",
+        "text": "inventory"
+      },
+      {
+        "id": "B",
+        "text": "identity"
+      },
+      {
+        "id": "C",
+        "text": "incentive"
+      },
+      {
+        "id": "D",
+        "text": "itinerary"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": [
+      "itinerary 是「行程表」。出差前拿到的航班與住宿安排就是它。記法：字根 itiner- 是「旅程」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "itinerary",
+    "vocabularyZh": "行程表",
+    "hint": "旅行社寄來的這份文件，列出你的航班和飯店訂房。",
+    "zone": 5,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z5-boarding",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Passengers must present their ____ pass and passport at the gate.",
+    "options": [
+      {
+        "id": "A",
+        "text": "boarding"
+      },
+      {
+        "id": "B",
+        "text": "bordering"
+      },
+      {
+        "id": "C",
+        "text": "boasting"
+      },
+      {
+        "id": "D",
+        "text": "bonding"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "boarding pass 是「登機證」。board 當動詞是「登上（飛機、船）」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "boarding",
+    "vocabularyZh": "登機",
+    "hint": "在登機門要出示的那張「上飛機用」的證。",
+    "zone": 5,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z5-luggage",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Each passenger may bring one piece of carry-on ____ weighing no more than 7 kilograms.",
+    "options": [
+      {
+        "id": "A",
+        "text": "luggage"
+      },
+      {
+        "id": "B",
+        "text": "language"
+      },
+      {
+        "id": "C",
+        "text": "leverage"
+      },
+      {
+        "id": "D",
+        "text": "lineage"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "luggage 是「行李」（不可數），carry-on luggage 是手提行李；美式也常說 baggage。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "luggage",
+    "vocabularyZh": "行李",
+    "hint": "上飛機能隨身帶的「包包、箱子」，有重量限制。",
+    "zone": 5,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z5-depart",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Your flight to Tokyo ____ from Taoyuan Airport at 8:15 a.m., so please arrive two hours early.",
+    "options": [
+      {
+        "id": "A",
+        "text": "departs"
+      },
+      {
+        "id": "B",
+        "text": "deposits"
+      },
+      {
+        "id": "C",
+        "text": "depends"
+      },
+      {
+        "id": "D",
+        "text": "deserves"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "depart 是「出發、離開」。depart from＋地點 是常見說法。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "depart",
+    "vocabularyZh": "出發、離開",
+    "hint": "班機從桃園機場「起飛離開」。名詞是 departure。",
+    "zone": 5,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z5-accommodation",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The conference fee includes three nights of ____ at a hotel near the convention center.",
+    "options": [
+      {
+        "id": "A",
+        "text": "accommodation"
+      },
+      {
+        "id": "B",
+        "text": "accumulation"
+      },
+      {
+        "id": "C",
+        "text": "acceleration"
+      },
+      {
+        "id": "D",
+        "text": "accusation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "accommodation 是「住宿」。出差時 travel and accommodation 常一起出現。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "accommodation",
+    "vocabularyZh": "住宿",
+    "hint": "會議費用包含三晚在飯店「睡覺的地方」。",
+    "zone": 5,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z5-fare",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Children under 6 ride for free, and students receive a 20 percent discount on the regular ____.",
+    "options": [
+      {
+        "id": "A",
+        "text": "fare"
+      },
+      {
+        "id": "B",
+        "text": "fair"
+      },
+      {
+        "id": "C",
+        "text": "fade"
+      },
+      {
+        "id": "D",
+        "text": "fame"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "fare 是「（車、船、機）票價」；fair 是「公平的」或「展覽會」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "fare",
+    "vocabularyZh": "（車、船、機）票價",
+    "hint": "搭交通工具要付的「錢」。跟發音一樣的「公平的」不同。",
+    "zone": 5,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z5-customs",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "All international passengers must go through ____ before leaving the arrival hall.",
+    "options": [
+      {
+        "id": "A",
+        "text": "customs"
+      },
+      {
+        "id": "B",
+        "text": "customers"
+      },
+      {
+        "id": "C",
+        "text": "costumes"
+      },
+      {
+        "id": "D",
+        "text": "cushions"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "customs 是「海關」；customer 是顧客，costume 是戲服。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "customs",
+    "vocabularyZh": "海關",
+    "hint": "入境時要通過的「檢查行李的關口」。這個字要加 s。",
+    "zone": 5,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z5-destination",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Please write your final ____ and the purpose of your trip on the travel request form.",
+    "options": [
+      {
+        "id": "A",
+        "text": "destination"
+      },
+      {
+        "id": "B",
+        "text": "description"
+      },
+      {
+        "id": "C",
+        "text": "decoration"
+      },
+      {
+        "id": "D",
+        "text": "dedication"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "destination 是「目的地」。final destination 是最終目的地。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "destination",
+    "vocabularyZh": "目的地",
+    "hint": "出差最後要「抵達的地方」。",
+    "zone": 5,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z5-delay",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Due to heavy fog, all morning flights to Kinmen have been ____ by at least two hours.",
+    "options": [
+      {
+        "id": "A",
+        "text": "delayed"
+      },
+      {
+        "id": "B",
+        "text": "delivered"
+      },
+      {
+        "id": "C",
+        "text": "deleted"
+      },
+      {
+        "id": "D",
+        "text": "declined"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "delay 是「延誤、耽擱」。be delayed by＋時間 表示晚了多久。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "delay",
+    "vocabularyZh": "延誤",
+    "hint": "因為大霧，班機「晚了」兩小時。",
+    "zone": 5,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z5-upgrade",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "As a frequent flyer, you have been ____ to business class at no extra cost.",
+    "options": [
+      {
+        "id": "A",
+        "text": "upgraded"
+      },
+      {
+        "id": "B",
+        "text": "updated"
+      },
+      {
+        "id": "C",
+        "text": "uploaded"
+      },
+      {
+        "id": "D",
+        "text": "upset"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "upgrade 是「升級、升等」。update 是更新資料，upload 是上傳檔案。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "upgrade",
+    "vocabularyZh": "升級、升等",
+    "hint": "常客「免費換到」更好的商務艙。",
+    "zone": 5,
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "quest:z5-shuttle",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "A free ____ bus runs between the hotel and the airport every 30 minutes.",
+    "options": [
+      {
+        "id": "A",
+        "text": "shuttle"
+      },
+      {
+        "id": "B",
+        "text": "shuffle"
+      },
+      {
+        "id": "C",
+        "text": "subtle"
+      },
+      {
+        "id": "D",
+        "text": "settle"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "shuttle bus 是「接駁車」。shuttle 指固定路線來回往返的交通工具。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "shuttle",
+    "vocabularyZh": "接駁車",
+    "hint": "固定在飯店和機場之間「來回跑」的車。",
+    "zone": 5,
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "id": "quest:z5-reserve",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "I would like to ____ a table for six at 7 p.m. next Wednesday.",
+    "options": [
+      {
+        "id": "A",
+        "text": "reserve"
+      },
+      {
+        "id": "B",
+        "text": "preserve"
+      },
+      {
+        "id": "C",
+        "text": "deserve"
+      },
+      {
+        "id": "D",
+        "text": "observe"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "reserve 是「預訂」，reserve a table / a room 都很常用；preserve 是保存。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "reserve",
+    "vocabularyZh": "預訂",
+    "hint": "打電話給餐廳「先留位子」。名詞是 reservation。",
+    "zone": 5,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "下週有日本客戶來訪，主管請你先打電話給餐廳訂位。哪個字最適合？"
+  },
+  {
+    "id": "quest:z5-arrange",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "We will ____ for a driver to pick you up at the airport when you arrive.",
+    "options": [
+      {
+        "id": "A",
+        "text": "arrange"
+      },
+      {
+        "id": "B",
+        "text": "argue"
+      },
+      {
+        "id": "C",
+        "text": "arrest"
+      },
+      {
+        "id": "D",
+        "text": "attend"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "arrange for someone to do something 是「安排某人做某事」。arrangement 是名詞「安排」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "arrange",
+    "vocabularyZh": "安排",
+    "hint": "後面接 for＋人＋to…：事先「把事情準備好」。",
+    "zone": 5,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "客戶下飛機後要直接到公司開會，你要寫信告訴對方：我們會派車去接。哪個字最適合？"
+  },
+  {
+    "id": "quest:z5-inform",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "I am writing to ____ you that my return flight has been changed to Friday evening.",
+    "options": [
+      {
+        "id": "A",
+        "text": "inform"
+      },
+      {
+        "id": "B",
+        "text": "invite"
+      },
+      {
+        "id": "C",
+        "text": "involve"
+      },
+      {
+        "id": "D",
+        "text": "insist"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": [
+      "inform someone that … 是「通知某人某事」。I am writing to inform you that … 是商務信件常見開頭。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "inform",
+    "vocabularyZh": "通知",
+    "hint": "寫信是為了「告訴」主管一件事，後面接 you that…。",
+    "zone": 5,
+    "tags": [
+      "interviewer"
+    ],
+    "context": "你出差到一半，回程班機臨時改了時間。你要寫信告訴主管新的抵達時間，哪個字最適合？"
+  },
+  {
+    "id": "quest:z5-abroad",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Ms. Wu often travels ____ to meet suppliers in Vietnam and Thailand.",
+    "options": [
+      {
+        "id": "A",
+        "text": "aboard"
+      },
+      {
+        "id": "B",
+        "text": "abroad"
+      },
+      {
+        "id": "C",
+        "text": "about"
+      },
+      {
+        "id": "D",
+        "text": "abound"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "abroad 是「到國外、在國外」；aboard 是「在船上、在飛機上」，例如 Welcome aboard。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "abroad",
+    "vocabularyZh": "到國外",
+    "hint": "去越南、泰國：到「別的國家」。另一個字是「在（交通工具）上」。",
+    "zone": 5,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z5-formerly",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The hotel, ____ known as the Seaside Inn, reopened last month after a full renovation.",
+    "options": [
+      {
+        "id": "A",
+        "text": "formally"
+      },
+      {
+        "id": "B",
+        "text": "formerly"
+      },
+      {
+        "id": "C",
+        "text": "formula"
+      },
+      {
+        "id": "D",
+        "text": "forcefully"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "formerly 是「以前、從前」；formally 是「正式地」，例如 dress formally。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "formerly",
+    "vocabularyZh": "以前、從前",
+    "hint": "這間飯店「過去」叫做 Seaside Inn。另一個字是「正式地」。",
+    "zone": 5,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z5-latter",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "We compared two hotels; the former is cheaper, but the ____ is closer to the conference center.",
+    "options": [
+      {
+        "id": "A",
+        "text": "later"
+      },
+      {
+        "id": "B",
+        "text": "latter"
+      },
+      {
+        "id": "C",
+        "text": "ladder"
+      },
+      {
+        "id": "D",
+        "text": "letter"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "the latter 是「後者」（相對 the former 前者）；later 是「之後、較晚」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "latter",
+    "vocabularyZh": "後者",
+    "hint": "前面提到兩個選項，這裡指「第二個」。想想 the former（前者）的相反。",
+    "zone": 5,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z5-altogether",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "The trip will cost about NT$40,000 ____, including flights, hotel, and meals.",
+    "options": [
+      {
+        "id": "A",
+        "text": "all together"
+      },
+      {
+        "id": "B",
+        "text": "altogether"
+      },
+      {
+        "id": "C",
+        "text": "already"
+      },
+      {
+        "id": "D",
+        "text": "all ready"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "altogether 是「總共、完全」；all together 是「全部一起」，例如 We went there all together。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "altogether",
+    "vocabularyZh": "總共",
+    "hint": "這裡要表達機票、飯店、餐費「加起來總共」多少錢；另一種寫法是「大家一起」的意思。",
+    "zone": 5,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z5-lay",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Please ____ your laptop flat in the tray when you go through the security check.",
+    "options": [
+      {
+        "id": "A",
+        "text": "lie"
+      },
+      {
+        "id": "B",
+        "text": "lay"
+      },
+      {
+        "id": "C",
+        "text": "lain"
+      },
+      {
+        "id": "D",
+        "text": "lied"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "lay 是及物動詞「放置」（lay＋東西）；lie 是不及物動詞「躺、位於」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "lay",
+    "vocabularyZh": "放置（及物）",
+    "hint": "後面有受詞 your laptop：把東西「平放」。另一個字後面不能接受詞。",
+    "zone": 5,
+    "tags": [
+      "professor"
+    ]
+  },
+  {
+    "id": "quest:z5-whether",
+    "source": "quest",
+    "part": 5,
+    "section": "reading",
+    "category": "词汇",
+    "prompt": "Please let me know ____ you need a hotel room for the night before the conference.",
+    "options": [
+      {
+        "id": "A",
+        "text": "weather"
+      },
+      {
+        "id": "B",
+        "text": "whether"
+      },
+      {
+        "id": "C",
+        "text": "wither"
+      },
+      {
+        "id": "D",
+        "text": "whither"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": [
+      "whether 是「是否」，let me know whether … 是常見句型；weather 是「天氣」。"
+    ],
+    "subtype": "supplementary-vocabulary",
+    "vocabulary": "whether",
+    "vocabularyZh": "是否",
+    "hint": "問你「要不要」訂房。發音和「天氣」一樣。",
+    "zone": 5,
+    "tags": [
+      "professor"
+    ]
+  }
+]

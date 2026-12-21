@@ -203,15 +203,15 @@ dialog[data-fullscreen]::backdrop {
 }
 
 .theme-preview {
-  flex: 1;
   position: relative;
   display: block;
-  min-width: 0;
-  height: 28px;
+  width: min(100% - 14px, 120px);
+  aspect-ratio: 16 / 10;
+  margin: 0 auto 6px;
   overflow: hidden;
   border: 1px solid var(--line-strong);
-  border-radius: 5px;
-  background: linear-gradient(to bottom, var(--surface) 37%, var(--line) 37% 41%, var(--surface-muted) 41%);
+  border-radius: 7px;
+  background: linear-gradient(to bottom, var(--surface) 38%, var(--line) 38% 40%, var(--surface-muted) 40%);
 }
 .theme-preview-line,
 .theme-preview-action {
@@ -220,15 +220,16 @@ dialog[data-fullscreen]::backdrop {
   border-radius: 2px;
 }
 .theme-preview-line {
-  top: 17%;
+  top: 16%;
   width: 46%;
-  height: 2px;
+  height: 7%;
   background: var(--ink);
 }
 .theme-preview-action {
-  top: 58%;
+  top: 59%;
   width: 42%;
-  height: 6px;
+  height: 21%;
+  border-radius: 4px;
   background: var(--accent-solid);
 }
 
